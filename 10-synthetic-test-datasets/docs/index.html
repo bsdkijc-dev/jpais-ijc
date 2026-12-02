@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPAIS-IJC Micro-Agent 011 — S0 Synthetic Legal Dataset Factory</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1e293b; }
+    .banner { background: #fef3c7; border-left: 4px solid #d97706; padding: 0.75rem 1rem; margin-bottom: 1.5rem; font-weight: 600; }
+    h1, h2 { color: #0f172a; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; text-align: left; }
+    th { background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <div class="banner">S0_SYNTHETIC — SYNTHETIC FICTIONAL TEST DATA — NOT ACTUAL COURT DECISIONS</div>
+  <h1>JPAIS-IJC Micro-Agent 011: Synthetic Legal Dataset Factory</h1>
+  <p>Offline-first, deterministic, zero-cost synthetic legal dataset factory (<code>S0_SYNTHETIC</code>) supporting access-to-justice AI testing across labor wage theft, agrarian tenure, microfinance consumer protection, social assistance disputes, and <em>prodeo</em> fee-waiver proceedings—with zero real PII.</p>
+
+  <h2>Economic Justice Tracks &amp; 10 Linked Domains</h2>
+  <table>
+    <thead><tr><th>Domain</th><th>ID Prefix</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Judgment Corpus</td><td><code>SYN-JDG-*</code></td><td>Structured fictional decisions with mandatory watermark</td></tr>
+      <tr><td>Metadata</td><td><code>SYN-META-*</code></td><td>Clean + controlled-noise normalization pairs</td></tr>
+      <tr><td>Legal Annotations</td><td><code>SYN-ANN-*</code></td><td>Separates <code>PARTY_ALLEGATION</code> from <code>JUDICIAL_FINDING</code></td></tr>
+      <tr><td>Taxonomy</td><td><code>SYN-TAX-*</code></td><td>SKOS-compatible <code>TEST_ONLY_CONCEPT</code> hierarchies</td></tr>
+      <tr><td>Case Classification</td><td><code>SYN-CLS-*</code></td><td>Imbalanced legal-aid train/val/test splits</td></tr>
+      <tr><td>Knowledge Graph</td><td><code>SYN-GRAPH-*</code></td><td>Directed nodes &amp; edges with synthetic provenance</td></tr>
+      <tr><td>Sovereign Memory</td><td><code>SYN-MEM-*</code></td><td>Multi-hop, temporal, and abstention test queries</td></tr>
+      <tr><td>Retrieval Benchmark</td><td><code>SYN-QRY-*</code></td><td>Graded relevance (0–3) passage pairs</td></tr>
+      <tr><td>Answer Grounding</td><td><code>SYN-GRD-*</code></td><td>Citation verification &amp; allegation-conflation checks</td></tr>
+      <tr><td>Judicial Transparency</td><td><code>SYN-TRN-*</code></td><td>Data dictionaries &amp; human-approval workflow fixtures</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Release Governance Gate</h2>
+  <p>All external releases to GitHub (<code>bsdkijc-dev</code>) and Kaggle (<code>judicialcollege</code>) require <code>human_approvals.decision == 'APPROVED'</code> and verified SHA-256 digests in <code>database/jpais_synthetic.db</code>.</p>
+</body>
+</html>

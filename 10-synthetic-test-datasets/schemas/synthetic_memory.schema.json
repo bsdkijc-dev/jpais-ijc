@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticMemory",
+  "type": "object",
+  "required": ["memory_id", "judgment_id", "classification", "query_type", "memory_content", "test_query", "expected_answer"],
+  "properties": {
+    "memory_id": { "type": "string", "pattern": "^SYN-MEM-[A-Z0-9-]+$" },
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "query_type": { "type": "string", "enum": ["multi_hop", "temporal", "comparative", "ambiguous", "no_answer"] },
+    "memory_content": { "type": "string", "minLength": 10 },
+    "test_query": { "type": "string", "minLength": 5 },
+    "expected_answer": { "type": "string", "minLength": 3 }
+  }
+}

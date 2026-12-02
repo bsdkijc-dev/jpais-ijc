@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticJudgment",
+  "type": "object",
+  "required": [
+    "judgment_id", "case_id", "court_id", "classification", "watermark",
+    "economic_justice_track", "complexity_level", "court_hierarchy",
+    "procedural_stage", "decision_date", "parties", "facts",
+    "party_claims", "defences", "evidence", "legal_issues",
+    "illustrative_rules", "judicial_reasoning", "disposition", "text_body"
+  ],
+  "properties": {
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "case_id": { "type": "string", "pattern": "^SYN-CASE-[A-Z0-9-]+$" },
+    "court_id": { "type": "string", "pattern": "^SYN-COURT-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "watermark": { "type": "string", "const": "SYNTHETIC FICTIONAL TEST DOCUMENT — NOT AN ACTUAL COURT DECISION" },
+    "economic_justice_track": {
+      "type": "string",
+      "enum": ["labor_wage_theft", "agrarian_tenure", "microfinance_consumer", "social_assistance_admin", "prodeo_fee_waiver"]
+    },
+    "complexity_level": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "court_hierarchy": { "type": "string" },
+    "procedural_stage": { "type": "string" },
+    "decision_date": { "type": "string", "format": "date" },
+    "prodeo_granted": { "type": "boolean" },
+    "parties": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["party_id", "role", "display_name", "contact_email"],
+        "properties": {
+          "party_id": { "type": "string", "pattern": "^SYN-PARTY-[A-Z0-9-]+$" },
+          "role": { "type": "string" },
+          "display_name": { "type": "string" },
+          "contact_email": { "type": "string", "pattern": "@[a-z0-9.-]+\\.example\\.invalid$" }
+        }
+      }
+    },
+    "facts": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "party_claims": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "defences": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "evidence": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "legal_issues": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "illustrative_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^SYNTHETIC_ILLUSTRATIVE_RULE — NOT REAL LAW" }
+    },
+    "judicial_reasoning": { "type": "string", "minLength": 20 },
+    "disposition": { "type": "string", "minLength": 10 },
+    "text_body": { "type": "string", "pattern": "^SYNTHETIC FICTIONAL TEST DOCUMENT — NOT AN ACTUAL COURT DECISION" }
+  }
+}

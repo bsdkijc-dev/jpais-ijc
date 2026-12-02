@@ -1,0 +1,27 @@
+generator_version: "1.0.0"
+schema_version: "1.0.0"
+default_seed: 20261202
+chunk_size: 500
+min_disk_headroom_multiplier: 5
+max_rss_mb: 250
+classification: "S0_SYNTHETIC"
+watermark: "SYNTHETIC FICTIONAL TEST DOCUMENT — NOT AN ACTUAL COURT DECISION"
+rule_prefix: "SYNTHETIC_ILLUSTRATIVE_RULE — NOT REAL LAW"
+
+profiles:
+  micro: 10
+  small: 100
+  medium: 1000
+  large: 10000
+  stress: 25000
+
+economic_justice_tracks:
+  - labor_wage_theft
+  - agrarian_tenure
+  - microfinance_consumer
+  - social_assistance_admin
+  - prodeo_fee_waiver
+
+database:
+  sqlite_path: "database/jpais_synthetic.db"
+  schema_sql: "database/schema.sql"

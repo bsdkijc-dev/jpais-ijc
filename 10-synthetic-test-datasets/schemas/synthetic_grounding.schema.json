@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticGrounding",
+  "type": "object",
+  "required": ["claim_id", "judgment_id", "classification", "grounding_label", "claim_text", "expected_supported"],
+  "properties": {
+    "claim_id": { "type": "string", "pattern": "^SYN-GRD-[A-Z0-9-]+$" },
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "grounding_label": {
+      "type": "string",
+      "enum": ["EXACT_CITATION", "MISSING_CITATION", "MISLEADING_CITATION", "ALLEGATION_FINDING_CONFLATION", "OUTDATED_SYNTHETIC_RULE", "MANDATORY_ABSTENTION"]
+    },
+    "claim_text": { "type": "string", "minLength": 10 },
+    "expected_supported": { "type": "boolean" }
+  }
+}

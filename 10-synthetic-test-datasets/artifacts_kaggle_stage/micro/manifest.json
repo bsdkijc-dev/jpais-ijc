@@ -1,0 +1,93 @@
+{
+  "manifest_id": "MAN-RUN-MICRO-20261202",
+  "run_id": "RUN-MICRO-20261202",
+  "generator_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "classification": "S0_SYNTHETIC",
+  "lifecycle_state": "APPROVED_FOR_RELEASE",
+  "profile_name": "micro",
+  "random_seed": 20261202,
+  "created_at_utc": "2026-12-02T05:35:44.250732+00:00",
+  "record_counts": {
+    "judgments": 10,
+    "metadata": 10,
+    "annotations": 10,
+    "taxonomy": 10,
+    "classifications": 10,
+    "knowledge_graph": 10,
+    "memory": 10,
+    "retrieval_benchmark": 10,
+    "grounding": 10,
+    "transparency": 10
+  },
+  "files": [
+    {
+      "path": "datasets/micro/judgments.jsonl",
+      "sha256": "7025acb446f51a712f93eeace201926b32fd2f2efe540a0f7a5f9d73d28ad0b2",
+      "bytes": 24408,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/metadata.jsonl",
+      "sha256": "8c774b303d82f0f26377a0eaf58a1eebde77ad932ca2e47db348171ede3c8d10",
+      "bytes": 4352,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/annotations.jsonl",
+      "sha256": "03cfed17c65a6c4154dfb560c8791e3b9eb03e80fb90c5474e0f2b751929ade7",
+      "bytes": 3150,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/taxonomy.jsonl",
+      "sha256": "0fdc29596b0f3ce9065752fb7ce76db3a66d63c3cb9089d3b99d23bc84a0137b",
+      "bytes": 3529,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/classifications.jsonl",
+      "sha256": "111c452c6fa3bc7ce6ccb4715f31ac593a531e7f32918efb564a95f11d67cdb4",
+      "bytes": 3227,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/knowledge_graph.jsonl",
+      "sha256": "2db4c9bc34da2655e40a920624ffa154a5a1b63ec8fb57a31c1d797c08e9e657",
+      "bytes": 15898,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/memory.jsonl",
+      "sha256": "fbac8aae372417c4e6fc49875eba2008960b35e1569c034b62c8bb3a30e05dcf",
+      "bytes": 4334,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/retrieval_benchmark.jsonl",
+      "sha256": "7e33c2286e2a667edd1102424755ffa815e3c9eb7f0b9562a37a5ebc4c6e358d",
+      "bytes": 4058,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/grounding.jsonl",
+      "sha256": "ddf9ad323e445fa0b44d75d40c23273cdb7f9141da943b2e4c6323bd1fa5eb8a",
+      "bytes": 3591,
+      "records": 10
+    },
+    {
+      "path": "datasets/micro/transparency.jsonl",
+      "sha256": "d26e59a2bec2383daa9277b84268894dddf9268a86d1735e3ab4315463a7b833",
+      "bytes": 2994,
+      "records": 10
+    }
+  ],
+  "validation_status": "PASSED_STRICT",
+  "human_approval": {
+    "approver": "<Cecep Mustafa>",
+    "decision": "APPROVED",
+    "target_destination": "GITHUB_BSDKIJC_DEV",
+    "decided_at_utc": "2026-12-02T05:53:43.239325+00:00",
+    "rationale": "Manual S0_SYNTHETIC privacy and schema sign-off"
+  }
+}

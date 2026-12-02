@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticTransparency",
+  "type": "object",
+  "required": ["trn_id", "classification", "artifact_type", "title", "approval_state", "disclosure_summary"],
+  "properties": {
+    "trn_id": { "type": "string", "pattern": "^SYN-TRN-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "artifact_type": { "type": "string", "enum": ["data_dictionary", "algorithmic_impact_disclosure", "correction_log", "approval_workflow_fixture"] },
+    "title": { "type": "string" },
+    "approval_state": { "type": "string" },
+    "disclosure_summary": { "type": "string", "minLength": 10 }
+  }
+}

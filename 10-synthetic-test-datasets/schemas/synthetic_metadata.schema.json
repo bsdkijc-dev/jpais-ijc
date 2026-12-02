@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticMetadata",
+  "type": "object",
+  "required": ["meta_id", "judgment_id", "classification", "noise_profile", "raw_noisy_record", "normalized_ground_truth"],
+  "properties": {
+    "meta_id": { "type": "string", "pattern": "^SYN-META-[A-Z0-9-]+$" },
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "noise_profile": { "type": "string", "enum": ["clean", "missing_prodeo", "malformed_date", "ambiguous_court", "near_duplicate_candidate"] },
+    "raw_noisy_record": { "type": "object" },
+    "normalized_ground_truth": {
+      "type": "object",
+      "required": ["case_id", "court_id", "decision_date", "prodeo_granted"],
+      "properties": {
+        "case_id": { "type": "string", "pattern": "^SYN-CASE-[A-Z0-9-]+$" },
+        "court_id": { "type": "string", "pattern": "^SYN-COURT-[A-Z0-9-]+$" },
+        "decision_date": { "type": "string", "format": "date" },
+        "prodeo_granted": { "type": "boolean" }
+      }
+    }
+  }
+}

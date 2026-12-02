@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticTaxonomy",
+  "type": "object",
+  "required": ["concept_id", "classification", "concept_tag", "preferred_label", "broader_concept", "narrower_concepts", "temporal_validity"],
+  "properties": {
+    "concept_id": { "type": "string", "pattern": "^SYN-TAX-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "concept_tag": { "type": "string", "const": "TEST_ONLY_CONCEPT" },
+    "preferred_label": { "type": "string" },
+    "broader_concept": { "type": ["string", "null"] },
+    "narrower_concepts": { "type": "array", "items": { "type": "string" } },
+    "temporal_validity": {
+      "type": "object",
+      "required": ["valid_from", "valid_to"],
+      "properties": {
+        "valid_from": { "type": "string" },
+        "valid_to": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

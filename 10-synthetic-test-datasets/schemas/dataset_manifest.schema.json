@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DatasetManifest",
+  "type": "object",
+  "required": [
+    "manifest_id", "run_id", "generator_version", "schema_version",
+    "classification", "lifecycle_state", "profile_name", "random_seed",
+    "created_at_utc", "record_counts", "files", "validation_status"
+  ],
+  "properties": {
+    "manifest_id": { "type": "string" },
+    "run_id": { "type": "string" },
+    "generator_version": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "lifecycle_state": {
+      "type": "string",
+      "enum": ["GENERATED", "SCHEMA_VALIDATED", "QUALITY_VALIDATED", "PROVENANCE_VALIDATED", "PRIVACY_REVIEWED", "HUMAN_REVIEWED", "APPROVED_FOR_RELEASE", "PUBLISHED"]
+    },
+    "profile_name": { "type": "string" },
+    "random_seed": { "type": "integer" },
+    "created_at_utc": { "type": "string" },
+    "record_counts": { "type": "object" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "bytes", "records"],
+        "properties": {
+          "path": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 },
+          "records": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "validation_status": { "type": "string" }
+  }
+}

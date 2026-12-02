@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticAnnotation",
+  "type": "object",
+  "required": ["annotation_id", "judgment_id", "classification", "epistemic_label", "span_text", "is_verified_court_finding"],
+  "properties": {
+    "annotation_id": { "type": "string", "pattern": "^SYN-ANN-[A-Z0-9-]+$" },
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "epistemic_label": {
+      "type": "string",
+      "enum": ["PARTY_ALLEGATION", "DISPUTED_FACT", "EVIDENCE_ITEM", "JUDICIAL_REASONING", "JUDICIAL_FINDING", "AI_SUGGESTION"]
+    },
+    "span_text": { "type": "string", "minLength": 5 },
+    "is_verified_court_finding": { "type": "boolean" }
+  }
+}

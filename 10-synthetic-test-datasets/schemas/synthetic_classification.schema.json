@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SyntheticClassification",
+  "type": "object",
+  "required": ["cls_id", "judgment_id", "classification", "split_name", "primary_label", "multi_labels", "hierarchical_path", "is_rare_legal_aid_class"],
+  "properties": {
+    "cls_id": { "type": "string", "pattern": "^SYN-CLS-[A-Z0-9-]+$" },
+    "judgment_id": { "type": "string", "pattern": "^SYN-JDG-[A-Z0-9-]+$" },
+    "classification": { "type": "string", "const": "S0_SYNTHETIC" },
+    "split_name": { "type": "string", "enum": ["train", "val", "test"] },
+    "primary_label": { "type": "string" },
+    "multi_labels": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "hierarchical_path": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+    "is_rare_legal_aid_class": { "type": "boolean" }
+  }
+}
