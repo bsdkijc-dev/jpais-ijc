@@ -4,10 +4,10 @@
   "generator_version": "1.0.0",
   "schema_version": "1.0.0",
   "classification": "S0_SYNTHETIC",
-  "lifecycle_state": "APPROVED_FOR_RELEASE",
+  "lifecycle_state": "PRIVACY_REVIEWED",
   "profile_name": "micro",
   "random_seed": 20261202,
-  "created_at_utc": "2026-12-02T06:10:18.791168+00:00",
+  "created_at_utc": "2026-12-02T06:18:47.268156+00:00",
   "record_counts": {
     "judgments": 10,
     "metadata": 10,
@@ -82,12 +82,5 @@
       "records": 10
     }
   ],
-  "validation_status": "PASSED_STRICT",
-  "human_approval": {
-    "approver": "<YOUR_NAME>",
-    "decision": "APPROVED",
-    "target_destination": "GITHUB_BSDKIJC_DEV",
-    "decided_at_utc": "2026-12-02T06:10:19.775229+00:00",
-    "rationale": "Manual S0_SYNTHETIC privacy and schema sign-off"
-  }
+  "validation_status": "PASSED_STRICT"
 }

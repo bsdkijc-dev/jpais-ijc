@@ -1,0 +1,4 @@
+10-synthetic-test-datasets/database/*.db
+10-synthetic-test-datasets/datasets/large/
+10-synthetic-test-datasets/artifacts_kaggle_stage/
+**/__pycache__/

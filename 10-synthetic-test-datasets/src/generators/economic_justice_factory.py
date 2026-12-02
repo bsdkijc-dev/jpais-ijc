@@ -81,7 +81,7 @@ class EconomicJusticeFactory:
             jdg_id = id_gen.judgment_id(i)
             case_id = id_gen.case_id(i)
             court_id, court_name, court_hierarchy = id_gen.court(i - 1)
-            dec_date = (base_date + timedelta(days=i * 7)).isoformat()
+            dec_date = (base_date + timedelta(days=(i * 7) % 700)).isoformat()
             prodeo = (track == "prodeo_fee_waiver") or (i % 3 == 0)
 
             p1_id = id_gen.party_id(i, "PLT")

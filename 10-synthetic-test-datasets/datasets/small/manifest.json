@@ -1,0 +1,86 @@
+{
+  "manifest_id": "MAN-RUN-SMALL-20261202",
+  "run_id": "RUN-SMALL-20261202",
+  "generator_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "classification": "S0_SYNTHETIC",
+  "lifecycle_state": "PRIVACY_REVIEWED",
+  "profile_name": "small",
+  "random_seed": 20261202,
+  "created_at_utc": "2026-12-02T06:18:48.469038+00:00",
+  "record_counts": {
+    "judgments": 100,
+    "metadata": 100,
+    "annotations": 100,
+    "taxonomy": 100,
+    "classifications": 100,
+    "knowledge_graph": 100,
+    "memory": 100,
+    "retrieval_benchmark": 100,
+    "grounding": 100,
+    "transparency": 100
+  },
+  "files": [
+    {
+      "path": "datasets/small/judgments.jsonl",
+      "sha256": "84c389aa2019b2b22f25d7a8e5d88ce90079a5a851c9035ae6c8729b7708d85b",
+      "bytes": 244060,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/metadata.jsonl",
+      "sha256": "6f37a993f04fe311b6a7c05af0dcb6e97692c376738a2ab50e55bac0e1cf673e",
+      "bytes": 43532,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/annotations.jsonl",
+      "sha256": "f1bbd723ef52c7040a6047db0922568b990742ee11497408da1187d932b7b8db",
+      "bytes": 31611,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/taxonomy.jsonl",
+      "sha256": "4cdcb3c437b5159d374782805db70d7da4990084613223a3af66db1296b32b00",
+      "bytes": 35372,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/classifications.jsonl",
+      "sha256": "6671166b5aa5f2ac1952c042e3325cb064fc1c7e70c355b589384459f1795287",
+      "bytes": 32261,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/knowledge_graph.jsonl",
+      "sha256": "2629bf7ee1beafd8dff7e444dbebecb2773604b2f1584cef953bf73f5f6c2d81",
+      "bytes": 158980,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/memory.jsonl",
+      "sha256": "13b340c58caa7725c99b0a3b47b5b8019141c355e27abdcb63a3a1933ef88652",
+      "bytes": 43340,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/retrieval_benchmark.jsonl",
+      "sha256": "e81808134b4fab75446c9fbc71707e3a197cfe2c9e833956f2bab3bc51ddbca0",
+      "bytes": 40580,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/grounding.jsonl",
+      "sha256": "5e00cb377676182a7425eb6cf03c90985897fdb67964624c480d08a946a065b9",
+      "bytes": 35937,
+      "records": 100
+    },
+    {
+      "path": "datasets/small/transparency.jsonl",
+      "sha256": "60c475cd29bb488687d095a3c3f384aab3a733aa66bb70a671fd270ea93d9830",
+      "bytes": 29915,
+      "records": 100
+    }
+  ],
+  "validation_status": "PASSED_STRICT"
+}

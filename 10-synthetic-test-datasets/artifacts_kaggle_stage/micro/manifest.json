@@ -7,7 +7,7 @@
   "lifecycle_state": "APPROVED_FOR_RELEASE",
   "profile_name": "micro",
   "random_seed": 99999,
-  "created_at_utc": "2026-12-02T06:10:18.368847+00:00",
+  "created_at_utc": "2026-12-02T06:18:46.789703+00:00",
   "record_counts": {
     "judgments": 10,
     "metadata": 10,
@@ -87,7 +87,7 @@
     "approver": "test_reviewer",
     "decision": "APPROVED",
     "target_destination": "GITHUB_BSDKIJC_DEV",
-    "decided_at_utc": "2026-12-02T06:10:18.738111+00:00",
+    "decided_at_utc": "2026-12-02T06:18:47.178248+00:00",
     "rationale": "Unit test approval"
   }
 }

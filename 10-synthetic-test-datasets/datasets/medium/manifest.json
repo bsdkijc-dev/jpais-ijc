@@ -1,0 +1,93 @@
+{
+  "manifest_id": "MAN-RUN-MEDIUM-20261202",
+  "run_id": "RUN-MEDIUM-20261202",
+  "generator_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "classification": "S0_SYNTHETIC",
+  "lifecycle_state": "APPROVED_FOR_RELEASE",
+  "profile_name": "medium",
+  "random_seed": 20261202,
+  "created_at_utc": "2026-12-02T06:17:27.559980+00:00",
+  "record_counts": {
+    "judgments": 1000,
+    "metadata": 1000,
+    "annotations": 1000,
+    "taxonomy": 1000,
+    "classifications": 1000,
+    "knowledge_graph": 1000,
+    "memory": 1000,
+    "retrieval_benchmark": 1000,
+    "grounding": 1000,
+    "transparency": 1000
+  },
+  "files": [
+    {
+      "path": "datasets/medium/judgments.jsonl",
+      "sha256": "e516784b4faf6c20c746e1914aa75d6828f95320804caafd3275db19d7872bbc",
+      "bytes": 2440616,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/metadata.jsonl",
+      "sha256": "2c0f4269b3ef80d97d37947b3468f2a380d1f7ec2e14451c442383bc2ef50f99",
+      "bytes": 435332,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/annotations.jsonl",
+      "sha256": "be117fe2347a8742bd39ef8f176e0b96cd5eacc9eef8524b26ee89414d952488",
+      "bytes": 316221,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/taxonomy.jsonl",
+      "sha256": "486aeaa2c04fe988af346fb7eaf104d7917e56259d5b3d3a04a790ee3a3943ce",
+      "bytes": 354694,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/classifications.jsonl",
+      "sha256": "7f5df98b606cf8dfb79b6ebf3c45e8ab7de04ed0f9db08c5454880137b833052",
+      "bytes": 322601,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/knowledge_graph.jsonl",
+      "sha256": "305f2d7e71d76288821aff42462340299a4cddbde9f001211b651ce24a9ea4f5",
+      "bytes": 1589801,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/memory.jsonl",
+      "sha256": "7943c6e87c0dbed638e3184673002d2f1c6742ea27d34e806e5fad4813e86d19",
+      "bytes": 433400,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/retrieval_benchmark.jsonl",
+      "sha256": "dea16c5096c70d4bffa17b01edf949493dec4980bea9c2fbff0b8847fdd83179",
+      "bytes": 405800,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/grounding.jsonl",
+      "sha256": "cb322f6435629f0758d50fef63c0de2860b882045cf0c715e072f6fa8ec9dbc0",
+      "bytes": 359398,
+      "records": 1000
+    },
+    {
+      "path": "datasets/medium/transparency.jsonl",
+      "sha256": "6537a7040d7027a1a7c7559aac1ecacd63b14ed4bf9cb6d44ecf92c56bff6e33",
+      "bytes": 299150,
+      "records": 1000
+    }
+  ],
+  "validation_status": "PASSED_STRICT",
+  "human_approval": {
+    "approver": "<YOUR_NAME>",
+    "decision": "APPROVED",
+    "target_destination": "GITHUB_BSDKIJC_DEV",
+    "decided_at_utc": "2026-12-02T06:24:01.115160+00:00",
+    "rationale": "Manual S0_SYNTHETIC privacy and schema sign-off"
+  }
+}
