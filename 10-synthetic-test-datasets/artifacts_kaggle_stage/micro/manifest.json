@@ -1,13 +1,13 @@
 {
-  "manifest_id": "MAN-RUN-MICRO-20261202",
-  "run_id": "RUN-MICRO-20261202",
+  "manifest_id": "MAN-RUN-MICRO-99999",
+  "run_id": "RUN-MICRO-99999",
   "generator_version": "1.0.0",
   "schema_version": "1.0.0",
   "classification": "S0_SYNTHETIC",
   "lifecycle_state": "APPROVED_FOR_RELEASE",
   "profile_name": "micro",
-  "random_seed": 20261202,
-  "created_at_utc": "2026-12-02T05:35:44.250732+00:00",
+  "random_seed": 99999,
+  "created_at_utc": "2026-12-02T06:10:18.368847+00:00",
   "record_counts": {
     "judgments": 10,
     "metadata": 10,
@@ -23,8 +23,8 @@
   "files": [
     {
       "path": "datasets/micro/judgments.jsonl",
-      "sha256": "7025acb446f51a712f93eeace201926b32fd2f2efe540a0f7a5f9d73d28ad0b2",
-      "bytes": 24408,
+      "sha256": "522a52ada11acd0adb8de4f88bf3051a66cc8b4599d536a455b7f046613b4fac",
+      "bytes": 24402,
       "records": 10
     },
     {
@@ -84,10 +84,10 @@
   ],
   "validation_status": "PASSED_STRICT",
   "human_approval": {
-    "approver": "<Cecep Mustafa>",
+    "approver": "test_reviewer",
     "decision": "APPROVED",
     "target_destination": "GITHUB_BSDKIJC_DEV",
-    "decided_at_utc": "2026-12-02T05:53:43.239325+00:00",
-    "rationale": "Manual S0_SYNTHETIC privacy and schema sign-off"
+    "decided_at_utc": "2026-12-02T06:10:18.738111+00:00",
+    "rationale": "Unit test approval"
   }
 }
