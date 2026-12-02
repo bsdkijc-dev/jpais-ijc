@@ -1,0 +1,16 @@
+{
+  "manifest_id": "MANIFEST-SYNTH-001",
+  "synthetic_label": "SYNTHETIC — NOT AN OFFICIAL LEGAL RECORD",
+  "files": [
+    {
+      "path": "datasets/synthetic/synthetic_legal_memory.json",
+      "sha256": "5a60ada795a5602ccaba79a1ba587d128e9e139bdccf5d95c0c83805d9168f14",
+      "record_count": 20
+    },
+    {
+      "path": "datasets/synthetic/eval_qrels.json",
+      "sha256": "2c21e76fe2a7926495f43c2ac961e192417202af5b85bac9b5dc1244f9d90910",
+      "query_count": 6
+    }
+  ]
+}

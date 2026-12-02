@@ -1,0 +1,15 @@
+{
+  "collection_name": "jpais_legal_memory_v1",
+  "vectors": {
+    "size": 384,
+    "distance": "Cosine"
+  },
+  "payload_schema": {
+    "memory_id": "keyword",
+    "memory_type": "keyword",
+    "legal_domain": "keyword",
+    "source_status": "keyword",
+    "verification_status": "keyword",
+    "is_synthetic": "bool"
+  }
+}

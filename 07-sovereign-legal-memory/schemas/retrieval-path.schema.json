@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/retrieval-path.schema.json",
+  "title": "JPAIS-IJC Multi-Hop Retrieval Path",
+  "type": "object",
+  "required": ["start_entity_id", "end_entity_id", "hops", "retrieval_method", "verification_status"],
+  "properties": {
+    "start_entity_id": { "type": "string" },
+    "end_entity_id": { "type": "string" },
+    "hops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "relationship", "target"],
+        "properties": {
+          "source": { "type": "string" },
+          "relationship": { "type": "string" },
+          "target": { "type": "string" },
+          "source_passage_id": { "type": ["string", "null"] },
+          "verification_status": { "type": "string" }
+        }
+      }
+    },
+    "supporting_source_refs": { "type": "array", "items": { "type": "string" } },
+    "retrieval_method": { "type": "string" },
+    "verification_status": { "type": "string" },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  }
+}

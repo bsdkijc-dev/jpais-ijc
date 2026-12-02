@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/evidence-context.schema.json",
+  "title": "JPAIS-IJC Structured Legal Context",
+  "type": "object",
+  "required": [
+    "query_interpretation",
+    "relevant_judgments",
+    "relevant_provisions",
+    "relevant_annotations",
+    "related_concepts",
+    "graph_relationships",
+    "historical_legal_context",
+    "source_provenance",
+    "verification_summary",
+    "gaps_and_conflicts"
+  ],
+  "properties": {
+    "query_interpretation": { "type": "object" },
+    "relevant_judgments": { "type": "array" },
+    "relevant_provisions": { "type": "array" },
+    "relevant_annotations": { "type": "object" },
+    "related_concepts": { "type": "array" },
+    "graph_relationships": { "type": "array" },
+    "historical_legal_context": { "type": "array" },
+    "source_provenance": { "type": "array" },
+    "verification_summary": { "type": "object" },
+    "gaps_and_conflicts": { "type": "array" }
+  }
+}

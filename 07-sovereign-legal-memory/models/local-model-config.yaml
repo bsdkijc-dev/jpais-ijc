@@ -1,0 +1,10 @@
+# Local Answer Generation Model Config (No External LLM Calls by Default)
+mode: "retrieval_grounded_only"
+external_llm_calls_allowed: false
+provider_interface: "answer_engine.generation_interface.ProviderIndependentGenerator"
+local_llm_adapter:
+  status: "NOT_DEPLOYED_MVP"
+  notes: "Retrieval and evidence assembly MVP does not require an LLM. Connect local Ollama/llama.cpp later."
+security:
+  no_hardcoded_credentials: true
+  no_cloud_upload: true

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/provenance.schema.json",
+  "title": "JPAIS-IJC Provenance Entry",
+  "type": "object",
+  "required": ["source_document_id", "source_hash", "retrieval_method", "verification_status"],
+  "properties": {
+    "source_document_id": { "type": "string" },
+    "source_hash": { "type": "string" },
+    "page_reference": { "type": ["string", "integer", "null"] },
+    "source_passage_id": { "type": ["string", "null"] },
+    "annotation_reference": { "type": ["string", "null"] },
+    "taxonomy_concept_id": { "type": ["string", "null"] },
+    "retrieval_method": { "type": "string" },
+    "verification_status": { "type": "string" }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "synthetic_label": "SYNTHETIC — NOT AN OFFICIAL LEGAL RECORD",
+  "queries": [
+    {
+      "query_id": "Q-001",
+      "query": "wanprestasi kontrak pengadaan force majeure UU-SYNTH-2001 Pasal 12",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000001",
+        "JPAIS-MEM-000002",
+        "JPAIS-MEM-000004",
+        "JPAIS-MEM-000016"
+      ],
+      "expected_temporal_date": "2018-11-15"
+    },
+    {
+      "query_id": "Q-002",
+      "query": "ganti rugi denda pengadaan UU-SYNTH-2020 Pasal 18 banding",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000005",
+        "JPAIS-MEM-000006",
+        "JPAIS-MEM-000017"
+      ],
+      "expected_temporal_date": "2021-07-20"
+    },
+    {
+      "query_id": "Q-003",
+      "query": "alat bukti elektronik hash SHA-256 PERMA-SYNTH-2022",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000008",
+        "JPAIS-MEM-000012",
+        "JPAIS-MEM-000018"
+      ],
+      "expected_temporal_date": "2022-06-01"
+    },
+    {
+      "query_id": "Q-004",
+      "query": "pencemaran limbah industri strict liability ganti rugi lingkungan",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000007",
+        "JPAIS-MEM-000008"
+      ],
+      "expected_temporal_date": "2022-04-11"
+    },
+    {
+      "query_id": "Q-005",
+      "query": "pemutusan hubungan kerja pesangon efisiensi 2023",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000011",
+        "JPAIS-MEM-000010"
+      ],
+      "expected_temporal_date": "2023-08-14"
+    },
+    {
+      "query_id": "Q-006",
+      "query": "pembatalan keputusan tata usaha negara izin pertambangan",
+      "relevant_memory_ids": [
+        "JPAIS-MEM-000009",
+        "JPAIS-MEM-000020"
+      ],
+      "expected_temporal_date": "2023-02-09"
+    }
+  ]
+}

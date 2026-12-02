@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/answer-record.schema.json",
+  "title": "JPAIS-IJC Source-Grounded Answer Record",
+  "type": "object",
+  "required": [
+    "retrieval_id",
+    "verified_source_statements",
+    "analytical_synthesis",
+    "unverified_information",
+    "information_gaps",
+    "citation_validation"
+  ],
+  "properties": {
+    "retrieval_id": { "type": "string" },
+    "verified_source_statements": { "type": "array" },
+    "analytical_synthesis": { "type": "array" },
+    "unverified_information": { "type": "array" },
+    "information_gaps": { "type": "array" },
+    "citation_validation": { "type": "object" }
+  }
+}

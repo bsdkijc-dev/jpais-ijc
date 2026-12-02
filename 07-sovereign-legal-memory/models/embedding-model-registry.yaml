@@ -1,0 +1,16 @@
+# Local-First Embedding Model Registry (Zero Paid APIs)
+default_backend: "tfidf_numpy_local"
+backends:
+  tfidf_numpy_local:
+    status: "ACTIVE_MVP"
+    requires_gpu: false
+    requires_network: false
+    dimensions: "dynamic_vocab"
+    notes: "Pure-Python/NumPy TF-IDF cosine similarity fallback. Zero external downloads."
+  sentence_transformers_local:
+    status: "OPTIONAL_LOCAL"
+    model_name: "intfloat/multilingual-e5-small"
+    requires_gpu: false
+    disk_budget_mb: 500
+    ram_budget_mb: 1500
+    notes: "Optional local multilingual embedding model for Dell Precision 7540. Check disk/RAM before downloading."

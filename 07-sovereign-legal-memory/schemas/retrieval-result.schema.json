@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/retrieval-result.schema.json",
+  "title": "JPAIS-IJC Explainable Retrieval Result",
+  "type": "object",
+  "required": [
+    "retrieval_id",
+    "query",
+    "interpretation",
+    "retrieval_paths",
+    "supporting_judgments",
+    "supporting_provisions",
+    "supporting_passages",
+    "verification_status",
+    "limitations"
+  ],
+  "properties": {
+    "retrieval_id": { "type": "string", "pattern": "^JPAIS-RET-[0-9]{6,}$" },
+    "query": { "type": "string" },
+    "interpretation": { "type": "object" },
+    "retrieval_paths": { "type": "array" },
+    "supporting_judgments": { "type": "array" },
+    "supporting_provisions": { "type": "array" },
+    "supporting_passages": { "type": "array" },
+    "verification_status": { "type": "string" },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "latency_ms": { "type": "number" }
+  }
+}
