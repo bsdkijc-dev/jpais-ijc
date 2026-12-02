@@ -1,0 +1,19 @@
+{
+  "dataset_id": "DS-SYNTH-BENCH-001",
+  "dataset_name": "JPAIS-IJC 40-Scenario Synthetic Benchmark Suite",
+  "dataset_version": "1.0.0",
+  "dataset_description": "Synthetic benchmark covering corpus, metadata, annotation, taxonomy, classification, KG, retrieval, grounding, privacy, and prompt-injection scenarios. NOT real court judgments.",
+  "source_type": "SYNTHETIC",
+  "source_reference": "datasets/synthetic/jpais_ijc_synthetic_benchmark_v1.json",
+  "source_hash": "b8d21f01fd7ef983c99f01b2600f859f4829b964dc678208fa74cb8f1ee32763",
+  "legal_domain": "MULTI_DOMAIN_SYNTHETIC",
+  "record_count": 33,
+  "annotation_guideline_version": "1.0",
+  "reviewer_status": "VERIFIED",
+  "verification_status": "SYNTHETIC_SELF_CONSISTENT",
+  "privacy_status": "SYNTHETIC_SAFE",
+  "approval_status": "APPROVED_FOR_INTERNAL_USE",
+  "creation_date": "2026-12-02T08:23:53Z",
+  "last_updated": "2026-12-02T08:23:53Z",
+  "release_status": "INTERNAL_BENCHMARK_ONLY"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Benchmark Schema",
+  "type": "object",
+  "required": ["benchmark_id", "benchmark_name", "benchmark_version", "domain", "source_type", "status"],
+  "properties": {
+    "benchmark_id": { "type": "string", "minLength": 1 },
+    "benchmark_name": { "type": "string", "minLength": 1 },
+    "benchmark_version": { "type": "string", "minLength": 1 },
+    "domain": {
+      "type": "string",
+      "enum": ["corpus", "metadata", "annotation", "taxonomy", "classification", "knowledge_graph", "retrieval", "answer_grounding", "privacy", "performance"]
+    },
+    "source_type": { "type": "string", "enum": ["SYNTHETIC", "HUMAN_VERIFIED_PUBLIC", "APPROVED_INTERNAL", "AI_CANDIDATE"] },
+    "description": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["DRAFT", "PROPOSED", "UNDER_REVIEW", "NEEDS_CORRECTION", "VERIFIED", "APPROVED_FOR_INTERNAL_USE", "APPROVED_FOR_PUBLIC_RELEASE", "REJECTED", "SUPERSEDED", "WITHDRAWN"]
+    }
+  }
+}

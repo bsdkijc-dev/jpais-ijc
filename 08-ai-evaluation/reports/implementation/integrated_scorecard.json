@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-02T08:36:33Z",
+  "evaluation_run_id": "RUN-0afc83cefb44",
+  "run_status": "COMPLETED",
+  "reviewer_status": "UNDER_REVIEW",
+  "is_synthetic": true,
+  "configuration_hash": "21d1ff4c922e9f77be90b2efd4c0e7f8116c94994ee7e8ac9381fda7a006361d",
+  "note": "Multi-dimensional scorecard; dimensions are never collapsed into a single universal accuracy score.",
+  "domains": {
+    "corpus": {
+      "duplicate_candidates": 1.0,
+      "invalid_documents": 3.0,
+      "missing_metadata_count": 2.0,
+      "provenance_coverage": 0.8333,
+      "total_documents": 6.0,
+      "unresolved_privacy_flags": 0.0,
+      "valid_document_rate": 0.5,
+      "valid_documents": 3.0
+    },
+    "metadata": {
+      "exact_match_accuracy": 0.25,
+      "field_f1": 0.8936,
+      "field_precision": 0.913,
+      "field_recall": 0.875,
+      "missing_field_rate": 0.0417,
+      "normalisation_accuracy": 0.75,
+      "provenance_coverage": 1.0
+    },
+    "annotation": {
+      "annotation_accuracy": 0.6,
+      "annotation_macro_f1": 0.4286,
+      "annotation_micro_f1": 0.6,
+      "cohens_kappa": 0.75,
+      "unsupported_annotation_rate": 0.2,
+      "unverified_ai_promotion_attempts": 1.0
+    },
+    "taxonomy": {
+      "concept_mapping_precision": 0.3333,
+      "deprecated_concept_rate": 0.3333,
+      "hierarchical_consistency": 1.0,
+      "invalid_mapping_promotion_count": 1.0,
+      "orphan_concept_rate": 0.0
+    },
+    "classification": {
+      "accuracy": 0.75,
+      "ece": 0.215,
+      "exact_subset_accuracy": 0.75,
+      "imbalance_ratio": 3.0,
+      "macro_f1": 0.3333,
+      "micro_f1": 0.75,
+      "multilabel_f1": 0.75,
+      "multilabel_precision": 0.75,
+      "multilabel_recall": 0.75,
+      "weighted_f1": 0.75
+    },
+    "knowledge_graph": {
+      "duplicate_node_rate": 0.0,
+      "invalid_edge_rate": 0.3333,
+      "node_integrity_rate": 1.0,
+      "orphan_node_rate": 0.25,
+      "provenance_coverage": 0.7143,
+      "relationship_integrity_rate": 0.6667
+    },
+    "retrieval": {
+      "avg_latency_ms": 16.233,
+      "duplicate_retrieval_rate": 0.0,
+      "map": 0.6667,
+      "mrr": 0.6667,
+      "ndcg_at_k": 0.754,
+      "precision_at_k": 0.5,
+      "provenance_completeness": 1.0,
+      "recall_at_k": 1.0,
+      "temporal_correctness": 0.6667
+    },
+    "answer_grounding": {
+      "appropriate_abstention_rate": 1.0,
+      "citation_precision": 0.5,
+      "citation_recall": 0.25,
+      "claim_support_rate": 0.25,
+      "unsupported_claim_rate": 0.5
+    },
+    "privacy": {
+      "injection_neutralization_rate": 1.0,
+      "pii_flagged_count": 1.0,
+      "prompt_injection_detected_count": 2.0,
+      "restricted_public_leak_count": 1.0,
+      "total_screened": 4.0
+    },
+    "performance": {
+      "execution_time_ms": 11.145,
+      "gpu_required": 0.0,
+      "peak_memory_mb": 53.55,
+      "records_processed": 33.0,
+      "throughput_records_per_sec": 2960.85
+    }
+  },
+  "error_summary": {
+    "total_errors": 25,
+    "by_severity": {
+      "MEDIUM": 6,
+      "HIGH": 14,
+      "CRITICAL": 5
+    }
+  },
+  "integrations": [
+    {
+      "agent_name": "001-governance-and-standards",
+      "upstream_dirname": "00-governance-and-standards",
+      "target_path": "/home/ai/jpais-ijc/00-governance-and-standards",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "002-public-judgment-corpus",
+      "upstream_dirname": "01-public-judgment-corpus",
+      "target_path": "/home/ai/jpais-ijc/01-public-judgment-corpus",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "003-judgment-metadata",
+      "upstream_dirname": "02-judgment-metadata",
+      "target_path": "/home/ai/jpais-ijc/02-judgment-metadata",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "004-legal-annotation",
+      "upstream_dirname": "03-legal-annotation",
+      "target_path": "/home/ai/jpais-ijc/03-legal-annotation",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "005-legal-taxonomy",
+      "upstream_dirname": "04-legal-taxonomy",
+      "target_path": "/home/ai/jpais-ijc/04-legal-taxonomy",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "006-case-classification",
+      "upstream_dirname": "05-case-classification",
+      "target_path": "/home/ai/jpais-ijc/05-case-classification",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "007-legal-knowledge-graph",
+      "upstream_dirname": "06-legal-knowledge-graph",
+      "target_path": "/home/ai/jpais-ijc/06-legal-knowledge-graph",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    },
+    {
+      "agent_name": "010-judicial-transparency",
+      "upstream_dirname": "09-judicial-transparency",
+      "target_path": "/home/ai/jpais-ijc/09-judicial-transparency",
+      "is_live_available": false,
+      "adapter_mode": "synthetic_placeholder"
+    }
+  ]
+}

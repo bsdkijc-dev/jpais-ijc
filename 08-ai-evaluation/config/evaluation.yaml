@@ -1,0 +1,25 @@
+framework:
+  name: "JPAIS-IJC AI Evaluation Framework"
+  version: "0.1.0"
+  execution_mode: "local_cpu"
+  default_random_seed: 42
+  require_reproducibility_provenance: true
+  allow_external_network_calls: false
+  answer_generation_interface_available: false
+
+database:
+  path: "database/evaluation.db"
+  journal_mode: "WAL"
+  foreign_keys: true
+
+hardware_target:
+  workstation: "Dell Precision 7540"
+  os: "Ubuntu Desktop"
+  ram_gb: 64
+  gpu: "NVIDIA Quadro T2000 (4 GB VRAM, optional)"
+  storage: "512 GB SSD"
+
+governance:
+  require_human_approval_for_release: true
+  block_ai_labels_as_ground_truth: true
+  default_run_reviewer_status: "UNDER_REVIEW"

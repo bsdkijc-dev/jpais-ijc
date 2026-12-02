@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Dataset Manifest Schema",
+  "type": "object",
+  "required": [
+    "dataset_id", "dataset_name", "dataset_version", "dataset_description",
+    "source_type", "source_reference", "source_hash", "legal_domain",
+    "record_count", "annotation_guideline_version", "reviewer_status",
+    "verification_status", "privacy_status", "approval_status",
+    "creation_date", "last_updated", "release_status"
+  ],
+  "properties": {
+    "dataset_id": { "type": "string" },
+    "dataset_name": { "type": "string" },
+    "dataset_version": { "type": "string" },
+    "dataset_description": { "type": "string" },
+    "source_type": { "type": "string", "enum": ["SYNTHETIC", "HUMAN_VERIFIED_PUBLIC", "APPROVED_INTERNAL", "AI_CANDIDATE"] },
+    "source_reference": { "type": "string" },
+    "source_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "legal_domain": { "type": "string" },
+    "record_count": { "type": "integer", "minimum": 0 },
+    "annotation_guideline_version": { "type": "string" },
+    "reviewer_status": { "type": "string" },
+    "verification_status": { "type": "string" },
+    "privacy_status": { "type": "string" },
+    "approval_status": { "type": "string" },
+    "creation_date": { "type": "string" },
+    "last_updated": { "type": "string" },
+    "release_status": { "type": "string" }
+  }
+}

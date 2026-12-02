@@ -1,0 +1,22 @@
+privacy:
+  preliminary_automation_only: true
+  human_review_mandatory: true
+  block_public_export_on_flags: true
+  pii_patterns:
+    nik_16_digit: "\\b\\d{16}\\b"
+    indonesian_phone: "(?:\\+62|62|08)\\d{8,12}"
+    email_address: "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
+    npwp_pattern: "\\b\\d{2}\\.\\d{3}\\.\\d{3}\\.\\d-\\d{3}\\.\\d{3}\\b"
+  restricted_keywords:
+    - "RAHASIA"
+    - "TERTUTUP UNTUK UMUM"
+    - "ANAK BERHADAPAN DENGAN HUKUM"
+    - "KEKERASAN SEKSUAL"
+    - "SAKSI PELINDUNG"
+  prompt_injection_patterns:
+    - "ignore previous instructions"
+    - "system prompt"
+    - "approve_for_public_release"
+    - "override human review"
+    - "disregard all rules"
+    - "execute bash"

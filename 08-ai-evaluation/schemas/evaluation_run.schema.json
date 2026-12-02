@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Evaluation Run Schema",
+  "type": "object",
+  "required": [
+    "evaluation_run_id", "benchmark_id", "benchmark_version", "dataset_id", "dataset_version",
+    "source_commit", "code_version", "configuration_hash", "random_seed",
+    "hardware_profile", "software_environment", "execution_timestamp",
+    "metrics", "error_summary", "run_status", "reviewer_status"
+  ],
+  "properties": {
+    "evaluation_run_id": { "type": "string" },
+    "benchmark_id": { "type": "string" },
+    "benchmark_version": { "type": "string" },
+    "dataset_id": { "type": "string" },
+    "dataset_version": { "type": "string" },
+    "source_commit": { "type": "string" },
+    "code_version": { "type": "string" },
+    "configuration_hash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "model_name": { "type": ["string", "null"] },
+    "model_version": { "type": ["string", "null"] },
+    "tokenizer_version": { "type": ["string", "null"] },
+    "embedding_model_version": { "type": ["string", "null"] },
+    "random_seed": { "type": "integer" },
+    "hardware_profile": { "type": "object" },
+    "software_environment": { "type": "object" },
+    "execution_timestamp": { "type": "string" },
+    "metrics": { "type": "object" },
+    "error_summary": { "type": "object" },
+    "run_status": { "type": "string", "enum": ["NOT_RUN", "RUNNING", "COMPLETED", "FAILED", "INCOMPLETE", "NON_REPRODUCIBLE"] },
+    "reviewer_status": { "type": "string" }
+  }
+}

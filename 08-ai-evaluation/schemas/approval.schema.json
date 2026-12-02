@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Human Approval Schema",
+  "type": "object",
+  "required": ["approval_id", "target_type", "target_id", "reviewer_id", "decision_status", "rationale", "decided_at"],
+  "properties": {
+    "approval_id": { "type": "string" },
+    "target_type": { "type": "string", "enum": ["DATASET", "BENCHMARK", "EVALUATION_RUN", "RELEASE"] },
+    "target_id": { "type": "string" },
+    "reviewer_id": { "type": "string", "pattern": "^REV-[A-Z0-9_-]+$" },
+    "decision_status": {
+      "type": "string",
+      "enum": ["DRAFT", "PROPOSED", "UNDER_REVIEW", "NEEDS_CORRECTION", "VERIFIED", "APPROVED_FOR_INTERNAL_USE", "APPROVED_FOR_PUBLIC_RELEASE", "REJECTED", "SUPERSEDED", "WITHDRAWN"]
+    },
+    "rationale": { "type": "string", "minLength": 5 },
+    "decided_at": { "type": "string" }
+  }
+}

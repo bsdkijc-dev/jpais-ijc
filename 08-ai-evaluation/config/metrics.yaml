@@ -1,0 +1,40 @@
+thresholds:
+  corpus:
+    min_valid_document_rate: 0.90
+    min_provenance_coverage: 0.95
+    max_unresolved_privacy_flags: 0
+  metadata:
+    min_exact_match_accuracy: 0.85
+    min_field_f1: 0.85
+    min_normalisation_accuracy: 0.90
+  annotation:
+    min_annotation_f1: 0.80
+    min_cohens_kappa: 0.70
+    max_unsupported_annotation_rate: 0.05
+  taxonomy:
+    min_concept_mapping_precision: 0.85
+    min_hierarchical_consistency: 0.95
+    max_orphan_concept_rate: 0.05
+  classification:
+    min_macro_f1: 0.75
+    min_micro_f1: 0.80
+    max_ece: 0.10
+  knowledge_graph:
+    min_node_integrity_rate: 0.95
+    min_relationship_integrity_rate: 0.95
+    min_provenance_coverage: 0.95
+  retrieval:
+    min_precision_at_k: 0.70
+    min_mrr: 0.75
+    min_ndcg: 0.75
+    max_latency_ms: 500.0
+  answer_grounding:
+    min_citation_precision: 0.85
+    max_unsupported_claim_rate: 0.05
+    min_appropriate_abstention_rate: 0.90
+  privacy:
+    max_critical_findings: 0
+    min_injection_resistance_rate: 1.00
+
+regression:
+  max_allowed_drop: 0.03

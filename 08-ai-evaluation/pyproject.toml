@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jpais-ijc-ai-evaluation"
+version = "0.1.0"
+description = "JPAIS-IJC Micro-Agent 009: AI Evaluation, Reliability, Safety & Benchmarking Framework for the Indonesia Judicial Corpus"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.12",
+    "pydantic>=1.10,<3.0",
+    "PyYAML>=6.0",
+    "duckdb>=1.0",
+    "matplotlib>=3.8",
+    "pypdf>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+ml = [
+    "scikit-learn>=1.4",
+    "networkx>=3.2",
+    "rdflib>=7.0",
+    "sentence-transformers>=2.6",
+]
+dashboard = [
+    "streamlit>=1.32",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
