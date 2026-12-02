@@ -1,0 +1,137 @@
+version: "1.0.0"
+relationship_types:
+  # Judicial Relationships
+  DECIDED_BY:
+    from: [Judgment]
+    to: [Court]
+    description: Links a judgment to the deciding court.
+  HAS_CASE_TYPE:
+    from: [Judgment]
+    to: [CaseType]
+    description: Links a judgment to its normalised/original case type.
+  BELONGS_TO_DOMAIN:
+    from: [Judgment]
+    to: [LegalDomain]
+    description: Links a judgment to a legal domain.
+  HAS_PROCEDURAL_STAGE:
+    from: [Judgment]
+    to: [ProceduralStage]
+    description: Links a judgment to its procedural stage.
+  HAS_OUTCOME:
+    from: [Judgment]
+    to: [JudicialOutcome]
+    description: Links a judgment to its judicial outcome.
+  PROVIDES_REMEDY:
+    from: [Judgment]
+    to: [Remedy]
+    description: Links a judgment to a remedy ordered or addressed.
+
+  # Legal Reasoning Relationships
+  ADDRESSES_ISSUE:
+    from: [Judgment, JudicialReasoning]
+    to: [LegalIssue]
+    description: Links a judgment or judicial reasoning to an addressed legal issue.
+  CONSIDERS_CONCEPT:
+    from: [Judgment]
+    to: [LegalConcept]
+    description: Links a judgment to a legal concept considered in the decision.
+  CITES_PROVISION:
+    from: [Judgment]
+    to: [LegalProvision]
+    description: Links a judgment to a cited statutory or regulatory provision.
+  CONTAINS_REASONING:
+    from: [Judgment]
+    to: [JudicialReasoning]
+    description: Links a judgment to its structured judicial reasoning nodes.
+  INTERPRETS:
+    from: [JudicialReasoning]
+    to: [LegalProvision]
+    description: Links judicial reasoning to a legal provision it interprets.
+  APPLIES:
+    from: [JudicialReasoning]
+    to: [LegalPrinciple, LegalDoctrine]
+    description: Links judicial reasoning to a legal principle or doctrine applied.
+  REACHES_FINDING:
+    from: [Judgment]
+    to: [JudicialFinding]
+    description: Links a judgment to an explicit judicial finding.
+
+  # Evidence Relationships
+  DISCUSSES_EVIDENCE:
+    from: [Judgment]
+    to: [EvidenceItem]
+    description: Links a judgment to an evidence item discussed in the text.
+  SUPPORTS_PROPOSITION:
+    from: [EvidenceItem]
+    to: [FactualProposition]
+    description: Indicates evidence cited as supporting a factual proposition.
+  CHALLENGES_PROPOSITION:
+    from: [EvidenceItem]
+    to: [FactualProposition]
+    description: Indicates evidence cited as challenging a factual proposition.
+  CONCERNS_PROPOSITION:
+    from: [JudicialFinding]
+    to: [FactualProposition]
+    description: Links a judicial finding to the factual proposition it evaluates.
+  SUPPORTS_ANNOTATION:
+    from: [SourcePassage]
+    to: [Annotation]
+    description: Links a source passage to an annotation it substantiates.
+
+  # Provenance Relationships
+  HAS_SOURCE:
+    from: [Judgment]
+    to: [LegalSource]
+    description: Links a judgment to its authoritative source record.
+  GROUNDED_IN:
+    from: [Annotation, JudicialReasoning, JudicialFinding, FactualProposition, EvidenceItem]
+    to: [SourcePassage]
+    description: Grounds an assertion in a bounded source passage.
+  PUBLISHED_IN:
+    from: [LegalProvision]
+    to: [LegalInstrument]
+    description: Links an article/provision to its parent legal instrument.
+  USES_CONCEPT:
+    from: [Classification, LegalIssue]
+    to: [TaxonomyConcept]
+    description: Maps a classification or legal issue to an approved taxonomy concept.
+  HAS_CLASSIFICATION:
+    from: [Judgment]
+    to: [Classification]
+    description: Links a judgment to a case classification record.
+
+  # Inter-Judgment Relationships
+  CITES_JUDGMENT:
+    from: [Judgment]
+    to: [Judgment]
+    description: Explicit citation of another judgment (does not imply binding precedent).
+  REFERS_TO_JUDGMENT:
+    from: [Judgment]
+    to: [Judgment]
+    description: General reference to another judgment.
+  REVIEWS_DECISION:
+    from: [Judgment]
+    to: [Judgment]
+    description: Procedural review (appeal/cassation/PK) of a lower or prior judgment.
+  OVERRULES_OR_DISTINGUISHES:
+    from: [Judgment]
+    to: [Judgment]
+    description: Explicit overruling or distinguishing of a prior judgment.
+
+  # Temporal Legal Relationships
+  AMENDS:
+    from: [LegalInstrument]
+    to: [LegalInstrument]
+    description: Official amendment of an earlier legal instrument.
+  REPEALS:
+    from: [LegalInstrument]
+    to: [LegalInstrument]
+    description: Official repeal of an earlier legal instrument.
+  REPLACES:
+    from: [LegalProvision]
+    to: [LegalProvision]
+    description: Official replacement of an earlier legal provision.
+  SUPERSEDES:
+    from: [LegalProvision]
+    to: [LegalProvision]
+    description: Temporal supersession of an earlier legal provision.

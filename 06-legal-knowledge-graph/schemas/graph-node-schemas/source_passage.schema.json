@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SourcePassage Node Schema",
+  "type": "object",
+  "required": ["passage_id", "document_id", "judgment_id", "text_hash", "source_integrity_status"],
+  "properties": {
+    "passage_id": { "type": "string" },
+    "document_id": { "type": "string" },
+    "judgment_id": { "type": "string" },
+    "page_number": { "type": ["integer", "null"] },
+    "section_name": { "type": ["string", "null"] },
+    "paragraph_reference": { "type": ["string", "null"] },
+    "character_start": { "type": ["integer", "null"] },
+    "character_end": { "type": ["integer", "null"] },
+    "text_hash": { "type": "string" },
+    "passage_type": { "type": "string" },
+    "source_integrity_status": { "type": "string", "enum": ["VERIFIED", "DOCUMENT_LEVEL_ONLY", "INCOMPLETE"] }
+  }
+}

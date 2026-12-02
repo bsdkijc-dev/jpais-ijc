@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Graph Ingestion/Export Manifest Schema",
+  "type": "object",
+  "required": [
+    "manifest_id",
+    "schema_version",
+    "dataset_classification",
+    "dataset_path",
+    "input_sha256",
+    "human_approval_status",
+    "created_at"
+  ],
+  "properties": {
+    "manifest_id": { "type": "string", "minLength": 1 },
+    "schema_version": { "type": "string" },
+    "dataset_classification": {
+      "type": "string",
+      "enum": ["S0", "P0", "P1", "P2", "P3", "P4"]
+    },
+    "dataset_path": { "type": "string" },
+    "input_sha256": { "type": "string", "minLength": 64, "maxLength": 64 },
+    "human_approval_status": {
+      "type": "string",
+      "enum": ["APPROVED", "PENDING_HUMAN_REVIEW", "REJECTED"]
+    },
+    "approver_role": { "type": ["string", "null"] },
+    "created_at": { "type": "string" }
+  }
+}

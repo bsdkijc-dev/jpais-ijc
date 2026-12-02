@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "export_timestamp": "2026-12-02T09:10:12Z",
+  "format": "json",
+  "dataset_classification": "S0",
+  "public_only_filter": true,
+  "node_count": 68,
+  "relationship_count": 111,
+  "exported_files": [
+    "datasets/approved-public/exports/knowledge_graph.json"
+  ],
+  "release_approval_status": "PENDING_HUMAN_REVIEW"
+}

@@ -1,0 +1,110 @@
+version: "1.0.0"
+node_types:
+  Judgment:
+    id_field: judgment_id
+    description: A judicial decision from an Indonesian court or synthetic test judgment.
+    required_properties: [judgment_id, source_identifier, court_id, case_number, decision_date, source_document_id, source_hash, data_classification]
+  Court:
+    id_field: court_id
+    description: A court institution.
+    required_properties: [court_id, court_name]
+  CourtLevel:
+    id_field: court_level_id
+    description: Institutional tier (e.g., First Instance, Appeal, Cassation, Constitutional).
+    required_properties: [court_level_id, label]
+  Jurisdiction:
+    id_field: jurisdiction_id
+    description: Subject-matter or territorial judicial jurisdiction.
+    required_properties: [jurisdiction_id, label]
+  LegalDomain:
+    id_field: domain_id
+    description: Controlled legal domain (e.g., Civil Law, Criminal Law, Administrative Law).
+    required_properties: [domain_id, label]
+  CaseType:
+    id_field: case_type_id
+    description: Normalised and original court-specific case type.
+    required_properties: [case_type_id, label]
+  LegalIssue:
+    id_field: issue_id
+    description: A legal issue addressed in a judgment, linked to taxonomy concepts.
+    required_properties: [issue_id, preferred_label, verification_status]
+  LegalConcept:
+    id_field: concept_id
+    description: A legal concept or term from the controlled legal vocabulary.
+    required_properties: [concept_id, preferred_label]
+  LegalPrinciple:
+    id_field: principle_id
+    description: A legal principle or maxim applied or cited in judicial reasoning.
+    required_properties: [principle_id, preferred_label]
+  LegalDoctrine:
+    id_field: doctrine_id
+    description: An established legal doctrine.
+    required_properties: [doctrine_id, preferred_label]
+  LegalProvision:
+    id_field: provision_id
+    description: An individual article or paragraph of a legal instrument, temporally scoped.
+    required_properties: [provision_id, instrument_id, article_number, legal_status, verification_status]
+  LegalInstrument:
+    id_field: instrument_id
+    description: A statute, regulation, court regulation (PERMA), or circular (SEMA).
+    required_properties: [instrument_id, official_title, instrument_number, instrument_year]
+  PartyRole:
+    id_field: party_role_id
+    description: Anonymised procedural party role (no personal names or PII).
+    required_properties: [party_role_id, role_label]
+  FactualProposition:
+    id_field: fact_id
+    description: A factual proposition discussed in a judgment, preserving epistemic status.
+    required_properties: [fact_id, judgment_id, proposition_text, fact_category, assertion_origin, verification_status]
+  EvidenceItem:
+    id_field: evidence_id
+    description: An item or category of evidence discussed in a judgment.
+    required_properties: [evidence_id, evidence_type, judgment_id, evidentiary_status, verification_status]
+  Annotation:
+    id_field: annotation_id
+    description: A structured legal annotation from Agent 004.
+    required_properties: [annotation_id, judgment_id, verification_status]
+  SourcePassage:
+    id_field: passage_id
+    description: Bounded source text passage providing provenance for graph assertions.
+    required_properties: [passage_id, document_id, judgment_id, text_hash, source_integrity_status]
+  JudicialReasoning:
+    id_field: reasoning_id
+    description: Judicial reasoning or consideration (pertimbangan hukum) distinguishing court vs party vs annotator.
+    required_properties: [reasoning_id, reasoning_type, reasoning_text, reasoning_origin, verification_status]
+  JudicialFinding:
+    id_field: finding_id
+    description: An explicit finding reached by the court.
+    required_properties: [finding_id, judgment_id, finding_text, verification_status]
+  LegalArgument:
+    id_field: argument_id
+    description: A legal argument presented by a party or considered by the court.
+    required_properties: [argument_id, judgment_id, argument_text]
+  ProceduralStage:
+    id_field: stage_id
+    description: Procedural stage (e.g., First Instance, Appeal, Cassation, Judicial Review).
+    required_properties: [stage_id, label]
+  JudicialOutcome:
+    id_field: outcome_id
+    description: Disposition or outcome of the judgment.
+    required_properties: [outcome_id, label]
+  Remedy:
+    id_field: remedy_id
+    description: Legal remedy ordered or denied.
+    required_properties: [remedy_id, label]
+  JudgeReference:
+    id_field: judge_ref_id
+    description: Institutional panel or role reference (privacy-compliant).
+    required_properties: [judge_ref_id, role_label]
+  LegalSource:
+    id_field: legal_source_id
+    description: Authoritative publication or repository source record.
+    required_properties: [legal_source_id, source_title, source_hash]
+  TaxonomyConcept:
+    id_field: taxonomy_concept_id
+    description: Stable concept identifier governed by Agent 005.
+    required_properties: [taxonomy_concept_id, preferred_label]
+  Classification:
+    id_field: classification_id
+    description: Multi-dimensional case classification record governed by Agent 006.
+    required_properties: [classification_id, judgment_id, verification_status]

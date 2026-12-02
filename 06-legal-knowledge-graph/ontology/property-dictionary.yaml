@@ -1,0 +1,64 @@
+version: "1.0.0"
+common_node_properties:
+  data_classification:
+    type: enum
+    values: [S0, P0, P1, P2, P3, P4]
+    description: Data governance classification tier.
+  synthetic_label:
+    type: string
+    description: Must be 'SYNTHETIC — NOT AN OFFICIAL LEGAL RECORD' for S0 records.
+  created_at:
+    type: string
+    format: iso8601
+  updated_at:
+    type: string
+    format: iso8601
+
+relationship_provenance_properties:
+  relationship_id:
+    type: string
+    required: true
+  relationship_type:
+    type: string
+    required: true
+  source_passage_id:
+    type: string
+    required: false
+  source_document_id:
+    type: string
+    required: true
+  source_hash:
+    type: string
+    required: true
+  assertion_origin:
+    type: enum
+    values:
+      - HUMAN_CREATED
+      - HUMAN_VERIFIED
+      - RULE_BASED_EXTRACTED
+      - AI_SUGGESTED
+      - HUMAN_CORRECTED
+      - IMPORTED_FROM_VERIFIED_ANNOTATION
+    required: true
+  extraction_method:
+    type: string
+    required: true
+  confidence_score:
+    type: float
+    range: [0.0, 1.0]
+    required: true
+  verification_status:
+    type: enum
+    values: [VERIFIED, PENDING_HUMAN_REVIEW, UNVERIFIED, DISPUTED, REJECTED]
+    required: true
+  valid_from:
+    type: string
+    format: iso8601_date
+  valid_until:
+    type: string
+    format: iso8601_date
+  reviewer_reference:
+    type: string
+  created_at:
+    type: string
+    format: iso8601

@@ -1,0 +1,27 @@
+# Relationship Coverage Report
+
+| Relationship Type | Count |
+| :--- | ---: |
+| `ADDRESSES_ISSUE` | 15 |
+| `AMENDS` | 1 |
+| `APPLIES` | 2 |
+| `BELONGS_TO_DOMAIN` | 12 |
+| `CHALLENGES_PROPOSITION` | 1 |
+| `CITES_JUDGMENT` | 1 |
+| `CITES_PROVISION` | 14 |
+| `CONCERNS_PROPOSITION` | 1 |
+| `CONSIDERS_CONCEPT` | 16 |
+| `CONTAINS_REASONING` | 1 |
+| `DECIDED_BY` | 12 |
+| `DISCUSSES_EVIDENCE` | 2 |
+| `GROUNDED_IN` | 1 |
+| `HAS_SOURCE` | 12 |
+| `INTERPRETS` | 1 |
+| `PUBLISHED_IN` | 4 |
+| `REACHES_FINDING` | 1 |
+| `REFERS_TO_JUDGMENT` | 1 |
+| `REPLACES` | 1 |
+| `REVIEWS_DECISION` | 1 |
+| `SUPPORTS_ANNOTATION` | 6 |
+| `SUPPORTS_PROPOSITION` | 1 |
+| `USES_CONCEPT` | 4 |

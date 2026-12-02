@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JPAIS-IJC Provenance Schema",
+  "type": "object",
+  "required": [
+    "source_document_id",
+    "source_hash",
+    "assertion_origin",
+    "verification_status",
+    "created_at"
+  ],
+  "properties": {
+    "source_passage_id": { "type": ["string", "null"] },
+    "source_document_id": { "type": "string", "minLength": 1 },
+    "source_hash": { "type": "string", "minLength": 8 },
+    "assertion_origin": {
+      "type": "string",
+      "enum": [
+        "HUMAN_CREATED",
+        "HUMAN_VERIFIED",
+        "RULE_BASED_EXTRACTED",
+        "AI_SUGGESTED",
+        "HUMAN_CORRECTED",
+        "IMPORTED_FROM_VERIFIED_ANNOTATION"
+      ]
+    },
+    "extraction_method": { "type": "string" },
+    "confidence_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "verification_status": {
+      "type": "string",
+      "enum": ["VERIFIED", "PENDING_HUMAN_REVIEW", "UNVERIFIED", "DISPUTED", "REJECTED"]
+    },
+    "reviewer_reference": { "type": ["string", "null"] },
+    "created_at": { "type": "string" }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Judgment Node Schema",
+  "type": "object",
+  "required": [
+    "judgment_id",
+    "source_identifier",
+    "court_id",
+    "case_number",
+    "decision_date",
+    "source_document_id",
+    "source_hash",
+    "data_classification"
+  ],
+  "properties": {
+    "judgment_id": { "type": "string" },
+    "source_identifier": { "type": "string" },
+    "court_id": { "type": "string" },
+    "case_number": { "type": "string" },
+    "case_type": { "type": "string" },
+    "decision_date": { "type": "string" },
+    "jurisdiction": { "type": "string" },
+    "legal_domain": { "type": "string" },
+    "metadata_version": { "type": "string" },
+    "source_document_id": { "type": "string" },
+    "source_hash": { "type": "string" },
+    "source_status": { "type": "string" },
+    "provenance_reference": { "type": "string" },
+    "data_classification": { "type": "string", "enum": ["S0", "P0", "P1", "P2", "P3", "P4"] },
+    "synthetic_label": { "type": ["string", "null"] }
+  }
+}

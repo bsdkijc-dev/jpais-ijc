@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LegalIssue Node Schema",
+  "type": "object",
+  "required": ["issue_id", "preferred_label", "verification_status"],
+  "properties": {
+    "issue_id": { "type": "string" },
+    "taxonomy_concept_id": { "type": ["string", "null"] },
+    "preferred_label": { "type": "string" },
+    "definition": { "type": "string" },
+    "legal_domain": { "type": "string" },
+    "source_reference": { "type": "string" },
+    "verification_status": { "type": "string" }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FactualProposition Node Schema",
+  "type": "object",
+  "required": ["fact_id", "judgment_id", "proposition_text", "fact_category", "assertion_origin", "verification_status"],
+  "properties": {
+    "fact_id": { "type": "string" },
+    "judgment_id": { "type": "string" },
+    "proposition_text": { "type": "string" },
+    "fact_category": {
+      "type": "string",
+      "enum": ["ALLEGED", "ADMITTED", "DISPUTED", "EVIDENTIARY", "JUDICIALLY_ESTABLISHED", "ANNOTATOR_INTERPRETATION", "AI_SUGGESTED"]
+    },
+    "procedural_context": { "type": "string" },
+    "source_passage_id": { "type": ["string", "null"] },
+    "assertion_origin": { "type": "string" },
+    "verification_status": { "type": "string" }
+  }
+}

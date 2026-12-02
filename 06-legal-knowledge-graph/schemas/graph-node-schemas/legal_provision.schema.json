@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LegalProvision Node Schema",
+  "type": "object",
+  "required": ["provision_id", "instrument_id", "article_number", "legal_status", "verification_status"],
+  "properties": {
+    "provision_id": { "type": "string" },
+    "instrument_id": { "type": "string" },
+    "instrument_number": { "type": "string" },
+    "instrument_year": { "type": "integer" },
+    "article_number": { "type": "string" },
+    "paragraph_number": { "type": ["string", "null"] },
+    "official_title": { "type": "string" },
+    "issuing_authority": { "type": "string" },
+    "effective_from": { "type": "string" },
+    "effective_until": { "type": ["string", "null"] },
+    "legal_status": { "type": "string", "enum": ["ACTIVE", "AMENDED", "REPEALED", "SUPERSEDED", "DRAFT"] },
+    "source_reference": { "type": "string" },
+    "verification_status": { "type": "string" }
+  }
+}

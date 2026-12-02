@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceItem Node Schema",
+  "type": "object",
+  "required": ["evidence_id", "evidence_type", "judgment_id", "evidentiary_status", "verification_status"],
+  "properties": {
+    "evidence_id": { "type": "string" },
+    "evidence_type": { "type": "string" },
+    "description": { "type": "string" },
+    "judgment_id": { "type": "string" },
+    "source_passage_id": { "type": ["string", "null"] },
+    "submitted_by_role": { "type": "string" },
+    "evidentiary_status": {
+      "type": "string",
+      "enum": ["MENTIONED", "SUBMITTED", "ADMITTED", "CHALLENGED", "ASSESSED", "REJECTED"]
+    },
+    "court_assessment": { "type": ["string", "null"] },
+    "verification_status": { "type": "string" }
+  }
+}

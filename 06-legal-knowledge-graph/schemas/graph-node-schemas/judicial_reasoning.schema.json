@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JudicialReasoning Node Schema",
+  "type": "object",
+  "required": ["reasoning_id", "reasoning_type", "reasoning_text", "reasoning_origin", "verification_status"],
+  "properties": {
+    "reasoning_id": { "type": "string" },
+    "reasoning_type": { "type": "string" },
+    "reasoning_text": { "type": "string" },
+    "legal_issue_id": { "type": ["string", "null"] },
+    "source_passage_id": { "type": ["string", "null"] },
+    "legal_provision_id": { "type": ["string", "null"] },
+    "reasoning_origin": { "type": "string", "enum": ["COURT_REASONING", "PARTY_SUBMISSION", "ANNOTATOR_INTERPRETATION", "AI_SUGGESTED"] },
+    "verification_status": { "type": "string" }
+  }
+}

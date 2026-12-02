@@ -1,0 +1,9 @@
+manifest_id: MANIFEST-SYNTHETIC-MVP-001
+schema_version: 1.0.0
+dataset_classification: S0
+synthetic_label: "SYNTHETIC \u2014 NOT AN OFFICIAL LEGAL RECORD"
+dataset_path: datasets/synthetic/synthetic_graph_mvp.json
+input_sha256: 6a4d727c2a6ba5ae1dc6e73e19dc6ccd0742c7f951dc91bf3dafd128fd52b71e
+human_approval_status: APPROVED
+approver_role: SYNTHETIC_DEV_MAINTAINER
+created_at: '2026-12-02T09:00:00Z'

@@ -1,0 +1,8 @@
+manifest_id: MANIFEST-EXAMPLE-PENDING
+schema_version: 1.0.0
+dataset_classification: P0
+dataset_path: datasets/synthetic/synthetic_graph_mvp.json
+input_sha256: 0c471f2168fde2ea61480009b4e505485cfe4f06165db1aa3d24500374ef5aaf
+human_approval_status: PENDING_HUMAN_REVIEW
+approver_role: null
+created_at: '2026-12-02T09:00:00Z'
