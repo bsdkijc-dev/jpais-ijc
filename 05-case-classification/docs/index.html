@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JPAIS-IJC 05-Case-Classification — Micro-Agent 006</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      margin-right: 0.5rem;
+    }
+    .badge-warn {
+      background: rgba(251, 191, 36, 0.15);
+      color: var(--amber);
+      border-color: rgba(251, 191, 36, 0.35);
+    }
+    .badge-ok {
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--green);
+      border-color: rgba(52, 211, 153, 0.35);
+    }
+    h1 { font-size: 2rem; margin: 0.75rem 0 0.5rem; }
+    h2 { font-size: 1.3rem; margin-top: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    p.lead { color: var(--muted); font-size: 1.05rem; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.25rem;
+    }
+    .metric { font-size: 1.75rem; font-weight: 700; color: var(--accent); }
+    .metric-label { font-size: 0.85rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; background: var(--surface); border-radius: 8px; overflow: hidden; }
+    th, td { text-align: left; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+    th { color: var(--muted); font-weight: 600; background: rgba(15, 23, 42, 0.5); }
+    code { background: rgba(15, 23, 42, 0.7); padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.88em; color: var(--accent); }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">JPAIS-IJC Micro-Agent 006</span>
+      <span class="badge badge-ok">v1.0.0 · 44/44 Tests Passing</span>
+      <span class="badge badge-warn">SYNTHETIC PILOT ONLY</span>
+      <h1>05-Case-Classification</h1>
+      <p class="lead">
+        Reproducible, explainable, source-grounded judicial case classification intelligence &amp; decision-support engine for Indonesian court decisions.
+      </p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="metric">8</div>
+        <div class="metric-label">Independent Legal Dimensions</div>
+      </div>
+      <div class="card">
+        <div class="metric">19</div>
+        <div class="metric-label">SQLite Tables (Append-Only Audit)</div>
+      </div>
+      <div class="card">
+        <div class="metric">162</div>
+        <div class="metric-label">Pilot Candidate Records (n=15 Synthetic)</div>
+      </div>
+      <div class="card">
+        <div class="metric">44 / 44</div>
+        <div class="metric-label">Automated Local Tests Passing</div>
+      </div>
+    </div>
+
+    <h2>Governance &amp; Epistemic Safeguards</h2>
+    <div class="card">
+      <p>
+        <strong>Decision Support, Not Judicial Decision-Making:</strong> Automated classifications carry
+        <code>MODEL_ESTIMATE</code>, <code>RULE_CONFIDENCE</code>, or <code>ANNOTATION_WEIGHT</code> and start in
+        <code>PENDING_HUMAN_REVIEW</code> or <code>NEEDS_SOURCE_REVIEW</code>. No record transitions to
+        <code>VERIFIED</code> or <code>VERIFIED_WITH_CORRECTIONS</code> without an explicit, attributed human reviewer decision.
+      </p>
+    </div>
+
+    <h2>8 Classification Dimensions</h2>
+    <table>
+      <thead>
+        <tr><th>Dimension</th><th>Multi-Label</th><th>Key Safeguard</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>legal_domain</code></td><td>Yes</td><td>9+ Indonesian court jurisdictions via Agent 005 taxonomy IDs</td></tr>
+        <tr><td><code>case_type</code></td><td>No</td><td>Preserves <code>original_source_label</code> across jurisdictions</td></tr>
+        <tr><td><code>legal_issue</code></td><td>Yes</td><td>Passage- and statutory-provision grounded; marks <code>NEEDS_SOURCE_REVIEW</code> if missing</td></tr>
+        <tr><td><code>legal_principle</code></td><td>Yes</td><td>Distinguishes <code>EXPLICITLY_CITED</code> vs. <code>REASONING_DERIVED</code> vs. <code>AI_CANDIDATE</code></td></tr>
+        <tr><td><code>procedural_stage</code></td><td>No</td><td>First Instance, Appeal, Cassation, Judicial Review (PK), Execution</td></tr>
+        <tr><td><code>evidence_type</code></td><td>Yes</td><td>Distinguishes <code>MENTIONED</code>, <code>SUBMITTED</code>, <code>ADMITTED</code>, <code>CHALLENGED</code>, <code>ASSESSED</code>, <code>REJECTED_OR_LIMITED</code></td></tr>
+        <tr><td><code>judicial_reasoning</code></td><td>Yes</td><td>Statutory, Fact, Evidence, Procedural, Jurisdictional, Qualification, Constitutional, Administrative</td></tr>
+        <tr><td><code>outcome_remedy</code></td><td>Yes</td><td>Separates procedural disposition, substantive decision, judicial remedy, and enforcement</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Synthetic Pilot Evaluation (n = 15)</h2>
+    <p style="color: var(--muted); font-size: 0.9rem;">
+      Notice: Metrics below are computed strictly on synthetic pilot cases stamped <code>SYNTHETIC — NOT AN OFFICIAL JUDGMENT</code> to validate pipeline mechanics, not real-world generalization.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Task</th><th>Metric</th><th>Pilot Score</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>legal_domain</code> (9 domains)</td><td>Accuracy / Macro F1</td><td>1.0000 / 1.0000</td></tr>
+        <tr><td><code>procedural_stage</code> (4 stages)</td><td>Accuracy / Macro F1</td><td>1.0000 / 1.0000</td></tr>
+        <tr><td><code>legal_issue</code> (11 issues, multi-label)</td><td>Micro F1 / Macro F1 / Hamming Loss</td><td>0.7805 / 0.8030 / 0.0545</td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      JPAIS-IJC · Local-First, Offline-Capable, Sovereign Judicial Intelligence Infrastructure · Repository: <code>bsdkijc-dev/jpais-ijc</code>
+    </footer>
+  </div>
+</body>
+</html>
