@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/05-case-classification/classification-review.schema.json",
+  "title": "JPAIS-IJC Human Review Decision",
+  "type": "object",
+  "required": [
+    "review_id",
+    "classification_id",
+    "reviewer_id",
+    "decision",
+    "resulting_status",
+    "rationale",
+    "decided_at"
+  ],
+  "properties": {
+    "review_id": { "type": "string" },
+    "classification_id": { "type": "string" },
+    "reviewer_id": { "type": "string", "minLength": 1 },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "ACCEPT",
+        "CORRECT",
+        "REJECT",
+        "DISPUTE",
+        "REQUEST_SOURCE_REVIEW",
+        "REQUEST_TAXONOMY_REVIEW"
+      ]
+    },
+    "resulting_status": { "type": "string" },
+    "corrected_taxonomy_concept_id": { "type": ["string", "null"] },
+    "corrected_label": { "type": ["string", "null"] },
+    "rationale": { "type": "string" },
+    "decided_at": { "type": "string" }
+  }
+}

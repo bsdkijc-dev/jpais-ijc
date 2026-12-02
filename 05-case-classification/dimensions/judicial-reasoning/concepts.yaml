@@ -1,0 +1,53 @@
+dimension: judicial_reasoning
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+concepts:
+  - concept_id: TAX-RSN-STATUTORY
+    label: Statutory Interpretation
+    indonesian_label: Penafsiran Undang-Undang
+    synonyms: ["menafsirkan pasal", "penafsiran gramatikal", "penafsiran sistematis", "penafsiran teleologis"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-FACT
+    label: Fact Assessment
+    indonesian_label: Pertimbangan Fakta Hukum
+    synonyms: ["fakta hukum", "fakta persidangan", "terbukti secara fakta"]
+    related_concepts: ["TAX-RSN-EVIDENCE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-EVIDENCE
+    label: Evidence Assessment
+    indonesian_label: Penilaian Alat Bukti
+    synonyms: ["menilai alat bukti", "kekuatan pembuktian", "minimal dua alat bukti", "batas minimal pembuktian"]
+    related_concepts: ["TAX-RSN-FACT"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-PROCEDURAL
+    label: Procedural Reasoning
+    indonesian_label: Pertimbangan Hukum Acara
+    synonyms: ["syarat formil", "tenggang waktu", "gugatan kabur", "obscuur libel", "legal standing"]
+    related_concepts: ["TAX-RSN-JURISDICTIONAL"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-JURISDICTIONAL
+    label: Jurisdictional Reasoning
+    indonesian_label: Pertimbangan Kewenangan Mengadili
+    synonyms: ["kompetensi absolut", "kompetensi relatif", "berwenang mengadili"]
+    related_concepts: ["TAX-RSN-PROCEDURAL"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-QUALIFICATION
+    label: Legal Qualification
+    indonesian_label: Kualifikasi Perbuatan Hukum
+    synonyms: ["unsur pasal terpenuhi", "kualifikasi tindak pidana", "memenuhi unsur wanprestasi"]
+    related_concepts: ["TAX-RSN-STATUTORY"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-CONSTITUTIONAL
+    label: Constitutional Reasoning
+    indonesian_label: Pertimbangan Konstitusional
+    synonyms: ["uud 1945", "konstitusional bersyarat", "proporsionalitas konstitusional"]
+    related_concepts: ["TAX-RSN-STATUTORY"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-RSN-ADMINISTRATIVE
+    label: Administrative-Law Reasoning
+    indonesian_label: Pertimbangan Hukum Administrasi
+    synonyms: ["aaupb", "penyalahgunaan wewenang", "kecermatan administratif", "ktun"]
+    related_concepts: ["TAX-RSN-STATUTORY"]
+    approval_status: COMPATIBILITY_STUB

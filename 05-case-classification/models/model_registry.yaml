@@ -1,0 +1,27 @@
+registry_version: "1.0.0"
+models:
+  - model_id: "rule-engine-v1"
+    type: "RULE_BASED"
+    version: "1.0.0"
+    requires_gpu: false
+    external_api: false
+    status: "ACTIVE_BASELINE"
+  - model_id: "taxonomy-matcher-v1"
+    type: "TAXONOMY_BASED"
+    version: "1.0.0"
+    requires_gpu: false
+    external_api: false
+    status: "ACTIVE_BASELINE"
+  - model_id: "bm25-indonesian-v1"
+    type: "TEXT_ASSISTED"
+    version: "1.0.0"
+    requires_gpu: false
+    external_api: false
+    status: "ACTIVE_BASELINE"
+  - model_id: "local-nb-baseline-v1"
+    type: "MACHINE_LEARNING"
+    version: "1.0.0"
+    requires_gpu: false
+    external_api: false
+    status: "EXPERIMENTAL_PILOT_ONLY"
+    notes: "Local Multinomial Naive Bayes baseline; requires verified ground-truth training split."

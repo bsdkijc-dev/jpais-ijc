@@ -1,0 +1,42 @@
+dimension: legal_principle
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+requires_epistemic_origin: true
+concepts:
+  - concept_id: TAX-PRI-LEGALITY
+    label: Principle of Legality (Nullum Crimen Sine Lege)
+    indonesian_label: Asas Legalitas
+    synonyms: ["asas legalitas", "pasal 1 ayat 1 kuhp", "nullum crimen"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-PRI-PACTA-SUNT-SERVANDA
+    label: Binding Force of Agreements (Pacta Sunt Servanda)
+    indonesian_label: Asas Pacta Sunt Servanda
+    synonyms: ["pacta sunt servanda", "pasal 1338 kuhperdata", "berlaku sebagai undang-undang"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-PRI-GOOD-FAITH
+    label: Principle of Good Faith (Itikad Baik)
+    indonesian_label: Asas Itikad Baik
+    synonyms: ["itikad baik", "pasal 1338 ayat 3 kuhperdata", "good faith"]
+    related_concepts: ["TAX-PRI-PACTA-SUNT-SERVANDA"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-PRI-AAUPB
+    label: General Principles of Good Governance (AAUPB)
+    indonesian_label: Asas-Asas Umum Pemerintahan yang Baik
+    synonyms: ["aaupb", "kecermatan", "kepastian hukum", "tidak menyalahgunakan wewenang"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-PRI-PRESUMPTION-INNOCENCE
+    label: Presumption of Innocence
+    indonesian_label: Asas Praduga Tak Bersalah
+    synonyms: ["praduga tak bersalah", "in dubio pro reo", "pembuktian melampaui keraguan"]
+    related_concepts: ["TAX-PRI-LEGALITY"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-PRI-PROPORTIONALITY
+    label: Principle of Proportionality
+    indonesian_label: Asas Proporsionalitas
+    synonyms: ["proporsionalitas", "keseimbangan", "sebanding"]
+    related_concepts: ["TAX-PRI-AAUPB"]
+    approval_status: COMPATIBILITY_STUB

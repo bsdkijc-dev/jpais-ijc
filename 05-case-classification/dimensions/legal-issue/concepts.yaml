@@ -1,0 +1,82 @@
+dimension: legal_issue
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+concepts:
+  - concept_id: TAX-ISS-CORRUPTION-STATE-LOSS
+    label: State Financial Loss in Corruption
+    indonesian_label: Kerugian Keuangan Negara (Tipikor)
+    parent_id: TAX-DOM-CRIMINAL
+    synonyms: ["kerugian keuangan negara", "pasal 2 uu tipikor", "pasal 3 uu tipikor", "memperkaya diri sendiri"]
+    related_concepts: ["TAX-ISS-PROCUREMENT-FRAUD"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-NARCOTICS-POSSESSION
+    label: Narcotics Possession and Trafficking
+    indonesian_label: Kepemilikan dan Peredaran Narkotika
+    parent_id: TAX-DOM-CRIMINAL
+    synonyms: ["narkotika", "sabu", "pasal 112", "pasal 114", "uu narkotika"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-BREACH-OF-CONTRACT
+    label: Breach of Contract (Wanprestasi)
+    indonesian_label: Wanprestasi
+    parent_id: TAX-DOM-CIVIL
+    synonyms: ["wanprestasi", "ingkar janji", "pasal 1243 kuhperdata", "cidera janji"]
+    related_concepts: ["TAX-ISS-UNLAWFUL-ACT"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-UNLAWFUL-ACT
+    label: Unlawful Act (Perbuatan Melawan Hukum)
+    indonesian_label: Perbuatan Melawan Hukum (PMH)
+    parent_id: TAX-DOM-CIVIL
+    synonyms: ["perbuatan melawan hukum", "pmh", "pasal 1365 kuhperdata"]
+    related_concepts: ["TAX-ISS-BREACH-OF-CONTRACT"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-ADMIN-DECREE-VALIDITY
+    label: Validity of Administrative Decree (KTUN)
+    indonesian_label: Keabsahan Keputusan Tata Usaha Negara
+    parent_id: TAX-DOM-ADMINISTRATIVE
+    synonyms: ["keabsahan ktun", "pembatalan sk", "asas-asas umum pemerintahan yang baik", "aaupb"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-BANKRUPTCY-DEBT-PROOF
+    label: Simple Proof of Due Debt in Bankruptcy/PKPU
+    indonesian_label: Pembuktian Sederhana Utang Jatuh Tempo
+    parent_id: TAX-DOM-COMMERCIAL
+    synonyms: ["utang jatuh tempo", "dua kreditor", "pembuktian sederhana", "pasal 2 ayat 1 uu kepailitan"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-MARITAL-DISSOLUTION
+    label: Marital Dissolution and Custody/Support
+    indonesian_label: Perceraian dan Nafkah/Hadhanah
+    parent_id: TAX-DOM-RELIGIOUS
+    synonyms: ["perceraian", "nafkah", "hadhanah", "perselisihan terus menerus"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-TAX-ASSESSMENT-CORRECTION
+    label: Tax Assessment Correction Dispute
+    indonesian_label: Koreksi Ketetapan Pajak
+    parent_id: TAX-DOM-TAX
+    synonyms: ["koreksi fiskal", "skpkb", "surat ketetapan pajak", "faktur pajak"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-CONSTITUTIONAL-RIGHTS
+    label: Constitutionality of Statutory Provision
+    indonesian_label: Konstitusionalitas Norma Undang-Undang
+    parent_id: TAX-DOM-CONSTITUTIONAL
+    synonyms: ["bertentangan dengan uud 1945", "hak konstitusional", "kepastian hukum yang adil"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-TENDER-CONSPIRACY
+    label: Bid Rigging / Tender Conspiracy
+    indonesian_label: Persekongkolan Tender
+    parent_id: TAX-DOM-COMPETITION
+    synonyms: ["persekongkolan tender", "pasal 22 uu 5/1999", "persaingan usaha tidak sehat"]
+    related_concepts: ["TAX-ISS-PROCUREMENT-FRAUD"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-ISS-PROCUREMENT-FRAUD
+    label: Public Procurement Irregularity
+    indonesian_label: Penyimpangan Pengadaan Barang dan Jasa
+    parent_id: TAX-DOM-CRIMINAL
+    synonyms: ["pengadaan barang dan jasa", "mark-up", "lelang fiktif"]
+    related_concepts: ["TAX-ISS-CORRUPTION-STATE-LOSS", "TAX-ISS-TENDER-CONSPIRACY"]
+    approval_status: COMPATIBILITY_STUB

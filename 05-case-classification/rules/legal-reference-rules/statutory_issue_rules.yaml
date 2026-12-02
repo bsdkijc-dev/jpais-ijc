@@ -1,0 +1,63 @@
+rule_set_id: statutory-issue-principle
+version: "1.0.0"
+rules:
+  - rule_id: RULE-ISS-001
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-CORRUPTION-STATE-LOSS
+    confidence: 0.88
+    match_keywords: ["uu no. 31 tahun 1999", "uu tipikor", "kerugian keuangan negara", "pasal 2 ayat (1)", "pasal 3 uu tipikor"]
+    explanation: "Statutory reference to UU Tipikor and state financial loss elements."
+  - rule_id: RULE-ISS-002
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-NARCOTICS-POSSESSION
+    confidence: 0.88
+    match_keywords: ["uu no. 35 tahun 2009", "narkotika", "pasal 112", "pasal 114"]
+    explanation: "Statutory reference to UU Narkotika (UU 35/2009)."
+  - rule_id: RULE-ISS-003
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-BREACH-OF-CONTRACT
+    confidence: 0.86
+    match_keywords: ["wanprestasi", "pasal 1243 kuhperdata", "cidera janji", "ingkar janji"]
+    explanation: "Civil breach of contract (wanprestasi) indicators."
+  - rule_id: RULE-ISS-004
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-UNLAWFUL-ACT
+    confidence: 0.86
+    match_keywords: ["perbuatan melawan hukum", "pasal 1365 kuhperdata", "pmh"]
+    explanation: "Unlawful act (PMH / Art. 1365 KUHPerdata) indicators."
+  - rule_id: RULE-ISS-005
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-ADMIN-DECREE-VALIDITY
+    confidence: 0.87
+    match_keywords: ["uu no. 5 tahun 1986", "uu no. 30 tahun 2014", "keputusan tata usaha negara", "ktun", "aaupb"]
+    explanation: "Administrative decree validity and AAUPB statutory references."
+  - rule_id: RULE-ISS-006
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-BANKRUPTCY-DEBT-PROOF
+    confidence: 0.88
+    match_keywords: ["uu no. 37 tahun 2004", "pembuktian sederhana", "dua kreditor", "utang yang telah jatuh waktu"]
+    explanation: "Bankruptcy/PKPU statutory debt-proof criteria (UU 37/2004)."
+  - rule_id: RULE-ISS-007
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-MARITAL-DISSOLUTION
+    confidence: 0.87
+    match_keywords: ["kompilasi hukum islam", "uu no. 1 tahun 1974", "cerai gugat", "hadhanah", "nafkah"]
+    explanation: "Religious court marital dissolution and custody/support references."
+  - rule_id: RULE-ISS-008
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-TAX-ASSESSMENT-CORRECTION
+    confidence: 0.87
+    match_keywords: ["uu kup", "skpkb", "koreksi fiskal", "faktur pajak", "pengadilan pajak"]
+    explanation: "Tax assessment correction dispute indicators."
+  - rule_id: RULE-ISS-009
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-CONSTITUTIONAL-RIGHTS
+    confidence: 0.89
+    match_keywords: ["uud 1945", "pasal 28d", "bertentangan dengan uud", "pengujian undang-undang"]
+    explanation: "Constitutional review against UUD 1945."
+  - rule_id: RULE-ISS-010
+    dimension: legal_issue
+    target_concept_id: TAX-ISS-TENDER-CONSPIRACY
+    confidence: 0.87
+    match_keywords: ["uu no. 5 tahun 1999", "pasal 22", "persekongkolan tender", "kppu"]
+    explanation: "Competition law bid-rigging / tender conspiracy (UU 5/1999)."

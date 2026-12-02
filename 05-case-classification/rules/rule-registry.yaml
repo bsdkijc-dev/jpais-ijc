@@ -1,0 +1,16 @@
+registry_version: "1.0.0"
+updated_at: "2026-12-02"
+rules_policy: "Deterministic, versioned, testable rules; never auto-verify."
+rule_files:
+  - id: metadata-domain-stage
+    path: rules/metadata-rules/domain_and_stage_rules.yaml
+    version: "1.0.0"
+    dimensions: ["legal_domain", "case_type", "procedural_stage"]
+  - id: statutory-issue-principle
+    path: rules/legal-reference-rules/statutory_issue_rules.yaml
+    version: "1.0.0"
+    dimensions: ["legal_issue", "legal_principle", "judicial_reasoning"]
+  - id: taxonomy-outcome-evidence
+    path: rules/taxonomy-matching-rules/taxonomy_mapping_rules.yaml
+    version: "1.0.0"
+    dimensions: ["evidence_type", "outcome_remedy"]

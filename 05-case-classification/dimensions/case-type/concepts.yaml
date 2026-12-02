@@ -1,0 +1,76 @@
+dimension: case_type
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: false
+preserve_original_label: true
+concepts:
+  - concept_id: TAX-CTYPE-PIDANA-BIASA
+    label: Ordinary Criminal Case
+    indonesian_label: Pidana Biasa
+    court_family: Peradilan Umum
+    synonyms: ["pid.b", "pidana biasa"]
+    related_concepts: ["TAX-CTYPE-PIDANA-KHUSUS"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-PIDANA-KHUSUS
+    label: Special Criminal Case
+    indonesian_label: Pidana Khusus
+    court_family: Peradilan Umum
+    synonyms: ["pid.sus", "pid.sus-tpk", "tipikor", "narkotika", "pidana khusus"]
+    related_concepts: ["TAX-CTYPE-PIDANA-BIASA"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-PERDATA-GUGATAN
+    label: Civil Lawsuit
+    indonesian_label: Perdata Gugatan
+    court_family: Peradilan Umum
+    synonyms: ["pdt.g", "gugatan perdata", "perdata gugatan"]
+    related_concepts: ["TAX-CTYPE-PERDATA-PERMOHONAN"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-PERDATA-PERMOHONAN
+    label: Civil Petition
+    indonesian_label: Perdata Permohonan
+    court_family: Peradilan Umum
+    synonyms: ["pdt.p", "permohonan perdata"]
+    related_concepts: ["TAX-CTYPE-PERDATA-GUGATAN"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-AGAMA-GUGATAN
+    label: Religious Court Lawsuit
+    indonesian_label: Perdata Agama Gugatan
+    court_family: Peradilan Agama
+    synonyms: ["pdt.g-pa", "cerai gugat", "gugatan agama", "ekonomi syariah"]
+    related_concepts: ["TAX-CTYPE-PERDATA-GUGATAN"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-TUN-GUGATAN
+    label: Administrative Court Lawsuit
+    indonesian_label: Gugatan Tata Usaha Negara
+    court_family: Peradilan Tata Usaha Negara
+    synonyms: ["g/tun", "gugatan tun", "sengketa tun"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-NIAGA-PAILIT
+    label: Commercial Bankruptcy / PKPU
+    indonesian_label: Kepailitan / PKPU
+    court_family: Pengadilan Niaga
+    synonyms: ["pdt.sus-pailit", "pdt.sus-pkpu", "kepailitan", "pkpu"]
+    related_concepts: ["TAX-CTYPE-PERDATA-GUGATAN"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-PAJAK-BANDING
+    label: Tax Appeal
+    indonesian_label: Banding Pajak
+    court_family: Pengadilan Pajak
+    synonyms: ["banding pajak", "sengketa pajak", "gugatan pajak"]
+    related_concepts: ["TAX-CTYPE-TUN-GUGATAN"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-MK-PUU
+    label: Constitutional Judicial Review of Statute
+    indonesian_label: Pengujian Undang-Undang (PUU)
+    court_family: Mahkamah Konstitusi
+    synonyms: ["puu", "pengujian undang-undang", "judicial review uu"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-CTYPE-MILITER-PIDANA
+    label: Military Criminal Case
+    indonesian_label: Pidana Militer
+    court_family: Peradilan Militer
+    synonyms: ["pid.mil", "pidana militer"]
+    related_concepts: ["TAX-CTYPE-PIDANA-BIASA"]
+    approval_status: COMPATIBILITY_STUB

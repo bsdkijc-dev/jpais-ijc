@@ -1,0 +1,68 @@
+dimension: outcome_remedy
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+concepts:
+  - concept_id: TAX-OUT-ACQUITTAL
+    label: Acquittal (Bebas / Vrijspraak)
+    indonesian_label: Putusan Bebas
+    outcome_category: SUBSTANTIVE_DECISION
+    synonyms: ["bebas dari segala dakwaan", "membebaskan terdakwa", "vrijspraak"]
+    related_concepts: ["TAX-OUT-DISCHARGE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-DISCHARGE
+    label: Discharge from All Charges (Lepas / Ontslag)
+    indonesian_label: Lepas dari Segala Tuntutan Hukum
+    outcome_category: SUBSTANTIVE_DECISION
+    synonyms: ["lepas dari segala tuntutan", "ontslag van alle rechtsvervolging"]
+    related_concepts: ["TAX-OUT-ACQUITTAL"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-CONVICTION
+    label: Criminal Conviction & Sentence
+    indonesian_label: Pemidanaan
+    outcome_category: SUBSTANTIVE_DECISION
+    synonyms: ["terbukti secara sah dan meyakinkan", "pidana penjara", "pidana denda"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-CLAIM-GRANTED
+    label: Claim Granted (Full or Partial)
+    indonesian_label: Mengabulkan Gugatan / Permohonan
+    outcome_category: SUBSTANTIVE_DECISION
+    synonyms: ["mengabulkan gugatan", "mengabulkan permohonan", "dikabulkan seluruhnya", "dikabulkan sebagian"]
+    related_concepts: ["TAX-OUT-COMPENSATION", "TAX-OUT-ANNULMENT"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-CLAIM-REJECTED
+    label: Claim Rejected on Merits (Tolak)
+    indonesian_label: Menolak Gugatan / Permohonan
+    outcome_category: SUBSTANTIVE_DECISION
+    synonyms: ["menolak gugatan", "menolak permohonan kasasi", "menolak permohonan"]
+    related_concepts: ["TAX-OUT-INADMISSIBLE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-INADMISSIBLE
+    label: Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)
+    indonesian_label: Tidak Dapat Diterima (NO)
+    outcome_category: PROCEDURAL_DISPOSITION
+    synonyms: ["tidak dapat diterima", "niet ontvankelijk verklaard", "gugatan no"]
+    related_concepts: ["TAX-OUT-CLAIM-REJECTED"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-ANNULMENT
+    label: Annulment / Declaration of Invalidity
+    indonesian_label: Pembatalan Keputusan / Norma
+    outcome_category: JUDICIAL_REMEDY
+    synonyms: ["menyatakan batal", "membatalkan keputusan", "tidak mempunyai kekuatan hukum mengikat"]
+    related_concepts: ["TAX-OUT-CLAIM-GRANTED"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-COMPENSATION
+    label: Damages / Compensation / Restitution
+    indonesian_label: Ganti Rugi / Uang Pengganti
+    outcome_category: JUDICIAL_REMEDY
+    synonyms: ["ganti rugi", "uang pengganti", "membayar ganti kerugian"]
+    related_concepts: ["TAX-OUT-CLAIM-GRANTED"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-OUT-EXECUTION-ORDERED
+    label: Execution / Enforcement Ordered
+    indonesian_label: Perintah Eksekusi
+    outcome_category: ENFORCEMENT_STATUS
+    synonyms: ["memerintahkan eksekusi", "melaksanakan putusan"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB

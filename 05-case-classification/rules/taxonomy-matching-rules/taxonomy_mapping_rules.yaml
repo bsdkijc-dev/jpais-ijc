@@ -1,0 +1,51 @@
+rule_set_id: taxonomy-outcome-evidence
+version: "1.0.0"
+rules:
+  - rule_id: RULE-OUT-001
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-ACQUITTAL
+    confidence: 0.90
+    match_keywords: ["membebaskan terdakwa", "bebas dari segala dakwaan", "vrijspraak"]
+    explanation: "Dispositive clause indicates acquittal (putusan bebas)."
+  - rule_id: RULE-OUT-002
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-DISCHARGE
+    confidence: 0.90
+    match_keywords: ["lepas dari segala tuntutan hukum", "ontslag van alle rechtsvervolging"]
+    explanation: "Dispositive clause indicates discharge (lepas / ontslag)."
+  - rule_id: RULE-OUT-003
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-CONVICTION
+    confidence: 0.90
+    match_keywords: ["terbukti secara sah dan meyakinkan", "menjatuhkan pidana", "pidana penjara"]
+    explanation: "Dispositive clause indicates criminal conviction and sentence."
+  - rule_id: RULE-OUT-004
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-CLAIM-GRANTED
+    confidence: 0.88
+    match_keywords: ["mengabulkan gugatan", "mengabulkan permohonan", "dikabulkan seluruhnya", "dikabulkan sebagian"]
+    explanation: "Dispositive clause indicates claim or petition granted."
+  - rule_id: RULE-OUT-005
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-CLAIM-REJECTED
+    confidence: 0.88
+    match_keywords: ["menolak gugatan", "menolak permohonan", "menolak permohonan kasasi"]
+    explanation: "Dispositive clause indicates claim or petition rejected on merits."
+  - rule_id: RULE-OUT-006
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-INADMISSIBLE
+    confidence: 0.89
+    match_keywords: ["tidak dapat diterima", "niet ontvankelijk verklaard"]
+    explanation: "Dispositive clause indicates procedural inadmissibility (NO)."
+  - rule_id: RULE-OUT-007
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-ANNULMENT
+    confidence: 0.88
+    match_keywords: ["menyatakan batal", "membatalkan keputusan", "tidak mempunyai kekuatan hukum mengikat"]
+    explanation: "Dispositive clause orders annulment / declaration of invalidity."
+  - rule_id: RULE-OUT-008
+    dimension: outcome_remedy
+    target_concept_id: TAX-OUT-COMPENSATION
+    confidence: 0.87
+    match_keywords: ["ganti rugi", "uang pengganti", "membayar ganti kerugian"]
+    explanation: "Dispositive clause orders compensation / restitution."

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/05-case-classification/classification.schema.json",
+  "title": "JPAIS-IJC Classification Record",
+  "type": "object",
+  "required": [
+    "classification_id",
+    "judgment_id",
+    "metadata_id",
+    "classification_version",
+    "classification_dimension",
+    "taxonomy_concept_id",
+    "predicted_label",
+    "original_source_label",
+    "classification_method",
+    "confidence_type",
+    "supporting_evidence",
+    "source_references",
+    "explanation",
+    "alternative_candidates",
+    "model_or_rule_version",
+    "review_status",
+    "created_at",
+    "updated_at",
+    "provenance"
+  ],
+  "properties": {
+    "classification_id": {
+      "type": "string",
+      "pattern": "^JPAIS-CLS-[0-9]{6,}$"
+    },
+    "judgment_id": { "type": "string", "minLength": 1 },
+    "metadata_id": { "type": "string" },
+    "classification_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "classification_dimension": {
+      "type": "string",
+      "enum": [
+        "legal_domain",
+        "case_type",
+        "legal_issue",
+        "legal_principle",
+        "procedural_stage",
+        "evidence_type",
+        "judicial_reasoning",
+        "outcome_remedy"
+      ]
+    },
+    "taxonomy_concept_id": { "type": "string" },
+    "predicted_label": { "type": "string", "minLength": 1 },
+    "original_source_label": { "type": "string" },
+    "classification_method": {
+      "type": "string",
+      "enum": [
+        "RULE_BASED",
+        "TAXONOMY_BASED",
+        "ANNOTATION_ASSISTED",
+        "TEXT_ASSISTED",
+        "MACHINE_LEARNING",
+        "HYBRID_FUSION"
+      ]
+    },
+    "confidence_score": { "type": ["number", "null"], "minimum": 0.0, "maximum": 1.0 },
+    "confidence_type": {
+      "type": "string",
+      "enum": ["MODEL_ESTIMATE", "RULE_CONFIDENCE", "ANNOTATION_WEIGHT", "HUMAN_VERIFIED"]
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": { "$ref": "classification-evidence.schema.json" }
+    },
+    "source_references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "explanation": { "type": "string", "minLength": 1 },
+    "alternative_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["taxonomy_concept_id", "label", "score"],
+        "properties": {
+          "taxonomy_concept_id": { "type": "string" },
+          "label": { "type": "string" },
+          "score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+          "method": { "type": "string" }
+        }
+      }
+    },
+    "model_or_rule_version": { "type": "string" },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "UNCLASSIFIED",
+        "CANDIDATE_GENERATED",
+        "PENDING_HUMAN_REVIEW",
+        "VERIFIED",
+        "VERIFIED_WITH_CORRECTIONS",
+        "DISPUTED",
+        "REJECTED",
+        "INCOMPLETE",
+        "NEEDS_SOURCE_REVIEW",
+        "NEEDS_TAXONOMY_REVIEW",
+        "SUPERSEDED",
+        "WITHDRAWN"
+      ]
+    },
+    "review_decision": { "type": ["string", "null"] },
+    "reviewer_rationale": { "type": "string" },
+    "epistemic_qualifiers": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "is_synthetic": { "type": "boolean" },
+    "created_at": { "type": "string" },
+    "updated_at": { "type": "string" },
+    "provenance": {
+      "type": "array",
+      "items": { "type": "object" }
+    }
+  }
+}

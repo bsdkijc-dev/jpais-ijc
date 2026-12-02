@@ -1,0 +1,65 @@
+dimension: legal_domain
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+concepts:
+  - concept_id: TAX-DOM-CRIMINAL
+    label: Criminal Law
+    indonesian_label: Hukum Pidana
+    synonyms: ["pidana", "tindak pidana", "korupsi", "narkotika", "kuhp"]
+    related_concepts: ["TAX-DOM-MILITARY"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-CIVIL
+    label: Civil Law
+    indonesian_label: Hukum Perdata
+    synonyms: ["perdata", "wanprestasi", "perbuatan melawan hukum", "kuhperdata", "gugatan perdata"]
+    related_concepts: ["TAX-DOM-COMMERCIAL", "TAX-DOM-RELIGIOUS"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-RELIGIOUS
+    label: Religious Court Law
+    indonesian_label: Hukum Peradilan Agama
+    synonyms: ["peradilan agama", "cerai gugat", "cerai talak", "waris islam", "ekonomi syariah", "khi"]
+    related_concepts: ["TAX-DOM-CIVIL"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-ADMINISTRATIVE
+    label: Administrative Law
+    indonesian_label: Hukum Tata Usaha Negara
+    synonyms: ["tata usaha negara", "ptun", "ktun", "keputusan tata usaha negara", "administrasi pemerintahan"]
+    related_concepts: ["TAX-DOM-CONSTITUTIONAL", "TAX-DOM-TAX"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-MILITARY
+    label: Military Law
+    indonesian_label: Hukum Militer
+    synonyms: ["militer", "dilmil", "kuhpm", "disersi", "peradilan militer"]
+    related_concepts: ["TAX-DOM-CRIMINAL"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-TAX
+    label: Tax Law
+    indonesian_label: Hukum Pajak
+    synonyms: ["pajak", "pengadilan pajak", "pph", "ppn", "ketetapan pajak", "kup"]
+    related_concepts: ["TAX-DOM-ADMINISTRATIVE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-COMMERCIAL
+    label: Commercial Law
+    indonesian_label: Hukum Niaga
+    synonyms: ["niaga", "kepailitan", "pkpu", "merek", "hak cipta", "paten", "kekayaan intelektual"]
+    related_concepts: ["TAX-DOM-CIVIL", "TAX-DOM-COMPETITION"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-COMPETITION
+    label: Competition Law
+    indonesian_label: Hukum Persaingan Usaha
+    synonyms: ["persaingan usaha", "kppu", "monopoli", "kartel", "persekongkolan tender"]
+    related_concepts: ["TAX-DOM-COMMERCIAL", "TAX-DOM-ADMINISTRATIVE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-CONSTITUTIONAL
+    label: Constitutional Law
+    indonesian_label: Hukum Tata Negara / Konstitusi
+    synonyms: ["mahkamah konstitusi", "pengujian undang-undang", "pu-uud", "sengketa kewenangan", "phpu"]
+    related_concepts: ["TAX-DOM-ADMINISTRATIVE"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-DOM-OTHER
+    label: Other Verified Domain
+    indonesian_label: Bidang Hukum Lainnya
+    synonyms: ["lainnya", "khusus"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB

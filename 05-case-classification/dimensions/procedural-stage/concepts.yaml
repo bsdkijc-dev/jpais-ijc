@@ -1,0 +1,41 @@
+dimension: procedural_stage
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: false
+concepts:
+  - concept_id: TAX-STG-FIRST-INSTANCE
+    label: First Instance
+    indonesian_label: Tingkat Pertama
+    synonyms: ["tingkat pertama", "pengadilan negeri", "pengadilan agama", "ptun", "pengadilan pajak", "pengadilan militer"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-STG-APPEAL
+    label: Appeal
+    indonesian_label: Banding
+    synonyms: ["banding", "pengadilan tinggi", "pengadilan tinggi agama", "pttun", "tingkat banding"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-STG-CASSATION
+    label: Cassation
+    indonesian_label: Kasasi
+    synonyms: ["kasasi", "mahkamah agung", "tingkat kasasi", "pemohon kasasi"]
+    related_concepts: ["TAX-STG-JUDICIAL-REVIEW"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-STG-JUDICIAL-REVIEW
+    label: Judicial Review (Peninjauan Kembali)
+    indonesian_label: Peninjauan Kembali (PK)
+    synonyms: ["peninjauan kembali", "pk", "novum"]
+    related_concepts: ["TAX-STG-CASSATION"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-STG-EXECUTION
+    label: Execution / Enforcement
+    indonesian_label: Eksekusi
+    synonyms: ["eksekusi", "aanmaning", "sita eksekusi", "penetapan eksekusi"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-STG-OTHER
+    label: Other Verified Procedural Stage
+    indonesian_label: Tahap Prosedural Lainnya
+    synonyms: ["praperadilan", "verzet", "perlawanan"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB

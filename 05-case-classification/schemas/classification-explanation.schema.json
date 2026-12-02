@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/05-case-classification/classification-explanation.schema.json",
+  "title": "JPAIS-IJC Classification Explanation",
+  "type": "object",
+  "required": [
+    "explanation_id",
+    "classification_id",
+    "proposed_classification",
+    "taxonomy_concept_id",
+    "method_used",
+    "reason",
+    "confidence_estimate",
+    "known_limitations",
+    "review_status"
+  ],
+  "properties": {
+    "explanation_id": { "type": "string" },
+    "classification_id": { "type": "string" },
+    "proposed_classification": { "type": "string" },
+    "taxonomy_concept_id": { "type": "string" },
+    "supporting_metadata": { "type": "object" },
+    "supporting_passage_references": { "type": "array", "items": { "type": "string" } },
+    "method_used": { "type": "string" },
+    "reason": { "type": "string", "minLength": 1 },
+    "alternative_classifications": { "type": "array", "items": { "type": "object" } },
+    "confidence_estimate": { "type": ["number", "null"] },
+    "known_limitations": { "type": "array", "items": { "type": "string" } },
+    "review_status": { "type": "string" }
+  }
+}

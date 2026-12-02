@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/05-case-classification/model-evaluation.schema.json",
+  "title": "JPAIS-IJC Model Evaluation Record",
+  "type": "object",
+  "required": [
+    "evaluation_id",
+    "model_id",
+    "dataset_id",
+    "evaluated_at",
+    "sample_size",
+    "is_synthetic",
+    "metrics",
+    "limitations"
+  ],
+  "properties": {
+    "evaluation_id": { "type": "string" },
+    "model_id": { "type": "string" },
+    "dataset_id": { "type": "string" },
+    "evaluated_at": { "type": "string" },
+    "sample_size": { "type": "integer", "minimum": 0 },
+    "is_synthetic": { "type": "boolean" },
+    "metrics": { "type": "object" },
+    "per_domain_metrics": { "type": "object" },
+    "per_dimension_metrics": { "type": "object" },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  }
+}

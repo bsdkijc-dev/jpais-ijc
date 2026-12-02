@@ -1,0 +1,48 @@
+dimension: evidence_type
+taxonomy_source: COMPATIBILITY_STUB_PENDING_AGENT_005
+taxonomy_version: "0.1.0-compat"
+multi_label_allowed: true
+requires_evidence_role: true
+concepts:
+  - concept_id: TAX-EVD-DOCUMENTARY
+    label: Documentary Evidence (Surat)
+    indonesian_label: Alat Bukti Surat
+    synonyms: ["bukti surat", "akta", "kontrak", "kwitansi", "surat keputusan", "bukti p-1"]
+    related_concepts: ["TAX-EVD-ELECTRONIC"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-WITNESS
+    label: Witness Testimony (Keterangan Saksi)
+    indonesian_label: Keterangan Saksi
+    synonyms: ["keterangan saksi", "saksi di bawah sumpah", "kesaksian"]
+    related_concepts: ["TAX-EVD-EXPERT"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-EXPERT
+    label: Expert Testimony (Keterangan Ahli)
+    indonesian_label: Keterangan Ahli
+    synonyms: ["keterangan ahli", "saksi ahli", "pendapat ahli", "audit bpkp", "audit bpk"]
+    related_concepts: ["TAX-EVD-WITNESS"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-ELECTRONIC
+    label: Electronic Information / Document
+    indonesian_label: Informasi / Dokumen Elektronik
+    synonyms: ["bukti elektronik", "rekaman cctv", "percakapan whatsapp", "email", "uu ite"]
+    related_concepts: ["TAX-EVD-DOCUMENTARY"]
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-DEFENDANT-STATEMENT
+    label: Defendant Statement (Keterangan Terdakwa)
+    indonesian_label: Keterangan Terdakwa
+    synonyms: ["keterangan terdakwa", "pengakuan terdakwa"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-INDICATION
+    label: Circumstantial Indication (Petunjuk)
+    indonesian_label: Alat Bukti Petunjuk
+    synonyms: ["petunjuk", "persesuaian"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB
+  - concept_id: TAX-EVD-CONFESSION-OATH
+    label: Party Confession / Decisive Oath
+    indonesian_label: Pengakuan / Sumpah
+    synonyms: ["sumpah pemutus", "pengakuan di persidangan"]
+    related_concepts: []
+    approval_status: COMPATIBILITY_STUB

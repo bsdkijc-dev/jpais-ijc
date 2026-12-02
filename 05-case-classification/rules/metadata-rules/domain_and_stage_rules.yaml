@@ -1,0 +1,123 @@
+rule_set_id: metadata-domain-stage
+version: "1.0.1"
+rules:
+  - rule_id: RULE-DOM-001
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-CRIMINAL
+    priority: 10
+    confidence: 0.94
+    match_any_metadata:
+      court_type: ["Pengadilan Tipikor"]
+      case_register_prefix: ["Pid.B", "Pid.Sus", "Pid.Sus-TPK", "Pid.C"]
+    explanation: "Metadata court register prefix indicates Criminal Law (Peradilan Umum)."
+  - rule_id: RULE-DOM-002
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-CIVIL
+    priority: 10
+    confidence: 0.94
+    match_any_metadata:
+      case_register_prefix: ["Pdt.G", "Pdt.P", "Pdt.G.S"]
+    explanation: "Metadata court register prefix indicates Civil Law (Perdata)."
+  - rule_id: RULE-DOM-003
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-RELIGIOUS
+    priority: 10
+    confidence: 0.95
+    match_any_metadata:
+      court_type: ["Pengadilan Agama", "Pengadilan Tinggi Agama", "Mahkamah Syar'iyah"]
+      case_register_prefix: ["Pdt.G-PA", "Pdt.P-PA"]
+    explanation: "Metadata court_type or register prefix indicates Religious Court Law."
+  - rule_id: RULE-DOM-004
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-ADMINISTRATIVE
+    priority: 10
+    confidence: 0.95
+    match_any_metadata:
+      court_type: ["PTUN", "Pengadilan Tata Usaha Negara", "PTTUN"]
+      case_register_prefix: ["G/TUN", "B/TUN", "K/TUN"]
+    explanation: "Metadata court_type or register prefix indicates Administrative Law (PTUN)."
+  - rule_id: RULE-DOM-005
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-MILITARY
+    priority: 10
+    confidence: 0.95
+    match_any_metadata:
+      court_type: ["Pengadilan Militer", "Pengadilan Militer Tinggi", "Pengadilan Militer Utama"]
+      case_register_prefix: ["Pid.Mil"]
+    explanation: "Metadata court_type indicates Military Law."
+  - rule_id: RULE-DOM-006
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-TAX
+    priority: 10
+    confidence: 0.95
+    match_any_metadata:
+      court_type: ["Pengadilan Pajak"]
+      case_register_prefix: ["PP", "Banding Pajak"]
+    explanation: "Metadata court_type indicates Tax Law."
+  - rule_id: RULE-DOM-007
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-COMMERCIAL
+    priority: 10
+    confidence: 0.94
+    match_any_metadata:
+      court_type: ["Pengadilan Niaga"]
+      case_register_prefix: ["Pdt.Sus-Pailit", "Pdt.Sus-PKPU", "Pdt.Sus-HKI"]
+    explanation: "Metadata court_type or register prefix indicates Commercial Law."
+  - rule_id: RULE-DOM-008
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-COMPETITION
+    priority: 10
+    confidence: 0.95
+    match_any_metadata:
+      case_register_prefix: ["Pdt.Sus-KPPU"]
+    explanation: "Metadata register prefix indicates Competition Law (KPPU)."
+  - rule_id: RULE-DOM-009
+    dimension: legal_domain
+    target_concept_id: TAX-DOM-CONSTITUTIONAL
+    priority: 10
+    confidence: 0.96
+    match_any_metadata:
+      court_type: ["Mahkamah Konstitusi"]
+      case_register_prefix: ["PUU", "SKLN", "PHPU"]
+    explanation: "Metadata court_type indicates Constitutional Law (Mahkamah Konstitusi)."
+
+  - rule_id: RULE-STG-001
+    dimension: procedural_stage
+    target_concept_id: TAX-STG-FIRST-INSTANCE
+    priority: 10
+    confidence: 0.92
+    match_any_metadata:
+      procedural_stage_raw: ["Tingkat Pertama", "First Instance"]
+    explanation: "Metadata indicates First Instance proceedings."
+  - rule_id: RULE-STG-002
+    dimension: procedural_stage
+    target_concept_id: TAX-STG-APPEAL
+    priority: 10
+    confidence: 0.92
+    match_any_metadata:
+      procedural_stage_raw: ["Banding", "Appeal", "Tingkat Banding"]
+    explanation: "Metadata indicates Appeal proceedings."
+  - rule_id: RULE-STG-003
+    dimension: procedural_stage
+    target_concept_id: TAX-STG-CASSATION
+    priority: 10
+    confidence: 0.93
+    match_any_metadata:
+      procedural_stage_raw: ["Kasasi", "Cassation", "Tingkat Kasasi"]
+    explanation: "Metadata indicates Cassation proceedings."
+  - rule_id: RULE-STG-004
+    dimension: procedural_stage
+    target_concept_id: TAX-STG-JUDICIAL-REVIEW
+    priority: 10
+    confidence: 0.94
+    match_any_metadata:
+      procedural_stage_raw: ["Peninjauan Kembali", "PK", "Judicial Review"]
+    explanation: "Metadata indicates Judicial Review (Peninjauan Kembali)."
+  - rule_id: RULE-STG-005
+    dimension: procedural_stage
+    target_concept_id: TAX-STG-EXECUTION
+    priority: 10
+    confidence: 0.91
+    match_any_metadata:
+      procedural_stage_raw: ["Eksekusi", "Execution"]
+    explanation: "Metadata indicates Execution / Enforcement stage."
