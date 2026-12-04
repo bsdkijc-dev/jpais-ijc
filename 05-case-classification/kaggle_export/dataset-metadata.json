@@ -1,0 +1,19 @@
+{
+  "title": "JPAIS-IJC 05 Case Classification Pilot",
+  "id": "judicialcollege/jpais-ijc-05-case-classification",
+  "subtitle": "Synthetic Indonesian judicial case classification pilot dataset and schema",
+  "description": "SYNTHETIC PILOT DATASET (NOT OFFICIAL COURT JUDGMENTS). Created by JPAIS-IJC Micro-Agent 006 (05-case-classification v1.0.0) covering 15 synthetic Indonesian judicial decisions across 9 legal domains, 8 independent classification dimensions, source-grounded evidence links, and human-review status gates.",
+  "isPrivate": true,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "law",
+    "nlp",
+    "classification",
+    "indonesia",
+    "synthetic data"
+  ]
+}

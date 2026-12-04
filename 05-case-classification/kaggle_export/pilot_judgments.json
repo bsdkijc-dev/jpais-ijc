@@ -1,0 +1,285 @@
+[
+  {
+    "judgment_id": "SYN-2026-001",
+    "document_id": "DOC-SYN-2026-001",
+    "metadata_id": "META-SYN-2026-001",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Tipikor",
+      "case_register_number": "12/Pid.Sus-TPK/2026/PN.Sby",
+      "case_register_prefix": "Pid.Sus-TPK",
+      "case_type_raw": "Pidana Khusus Tindak Pidana Korupsi",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [
+      {
+        "annotation_id": "ANN-SYN-001-A",
+        "dimension": "legal_principle",
+        "taxonomy_concept_id": "TAX-PRI-LEGALITY",
+        "principle_origin": "EXPLICITLY_CITED",
+        "is_verified": true,
+        "passage_text": "Majelis Hakim mengutip secara eksplisit Pasal 1 ayat (1) KUHP tentang asas legalitas."
+      },
+      {
+        "annotation_id": "ANN-SYN-001-B",
+        "dimension": "evidence_type",
+        "taxonomy_concept_id": "TAX-EVD-EXPERT",
+        "evidence_role": "ASSESSED",
+        "is_verified": true,
+        "passage_text": "Keterangan ahli audit BPKP dinilai oleh Majelis Hakim untuk menghitung kerugian keuangan negara."
+      }
+    ],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Dalam perkara tindak pidana korupsi pengadaan barang dan jasa dengan mark-up harga berdasarkan Pasal 2 ayat (1) UU No. 31 Tahun 1999 (UU Tipikor), ditemukan kerugian keuangan negara. Majelis Hakim menilai alat bukti surat dan keterangan ahli audit BPKP, menimbang unsur pasal terpenuhi, dan menyatakan terdakwa terbukti secara sah dan meyakinkan serta menjatuhkan pidana penjara dan uang pengganti."
+  },
+  {
+    "judgment_id": "SYN-2026-002",
+    "document_id": "DOC-SYN-2026-002",
+    "metadata_id": "META-SYN-2026-002",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Negeri",
+      "case_register_number": "45/Pid.Sus/2026/PN.Bdg",
+      "case_register_prefix": "Pid.Sus",
+      "case_type_raw": "Pidana Khusus Narkotika",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Terdakwa didakwa berdasarkan Pasal 112 dan Pasal 114 UU No. 35 Tahun 2009 tentang Narkotika. Majelis Hakim memeriksa keterangan saksi di bawah sumpah dan keterangan terdakwa, namun membebaskan terdakwa dari segala dakwaan (vrijspraak) karena batas minimal pembuktian tidak terpenuhi berdasarkan asas praduga tak bersalah."
+  },
+  {
+    "judgment_id": "SYN-2026-003",
+    "document_id": "DOC-SYN-2026-003",
+    "metadata_id": "META-SYN-2026-003",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Negeri",
+      "case_register_number": "88/Pdt.G/2026/PN.Jkt.Sel",
+      "case_register_prefix": "Pdt.G",
+      "case_type_raw": "Perdata Gugatan",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [
+      {
+        "annotation_id": "ANN-SYN-003-A",
+        "dimension": "legal_principle",
+        "taxonomy_concept_id": "TAX-PRI-PACTA-SUNT-SERVANDA",
+        "principle_origin": "EXPLICITLY_CITED",
+        "is_verified": true,
+        "passage_text": "Perjanjian berlaku sebagai undang-undang bagi para pihak (pacta sunt servanda, Pasal 1338 KUHPerdata)."
+      }
+    ],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Penggugat mengajukan gugatan wanprestasi berdasarkan Pasal 1243 KUHPerdata dan sekaligus mendalilkan perbuatan melawan hukum (Pasal 1365 KUHPerdata). Bukti surat berupa kontrak dan bukti elektronik percakapan diajukan. Majelis mengabulkan gugatan sebagian dan menghukum tergugat membayar ganti rugi."
+  },
+  {
+    "judgment_id": "SYN-2026-004",
+    "document_id": "DOC-SYN-2026-004",
+    "metadata_id": "META-SYN-2026-004",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Agama",
+      "case_register_number": "210/Pdt.G-PA/2026/PA.Yk",
+      "case_register_prefix": "Pdt.G-PA",
+      "case_type_raw": "Cerai Gugat",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Perkara cerai gugat berdasarkan UU No. 1 Tahun 1974 dan Kompilasi Hukum Islam mengenai perselisihan terus menerus, nafkah, dan hadhanah. Majelis menilai keterangan saksi keluarga dan bukti surat akta nikah, lalu mengabulkan gugatan."
+  },
+  {
+    "judgment_id": "SYN-2026-005",
+    "document_id": "DOC-SYN-2026-005",
+    "metadata_id": "META-SYN-2026-005",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "PTUN",
+      "case_register_number": "19/G/TUN/2026/PTUN.Jkt",
+      "case_register_prefix": "G/TUN",
+      "case_type_raw": "Gugatan Tata Usaha Negara",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [
+      {
+        "annotation_id": "ANN-SYN-005-A",
+        "dimension": "legal_principle",
+        "taxonomy_concept_id": "TAX-PRI-AAUPB",
+        "principle_origin": "EXPLICITLY_CITED",
+        "is_verified": true,
+        "passage_text": "Tergugat melanggar Asas-Asas Umum Pemerintahan yang Baik (AAUPB), khususnya asas kecermatan."
+      }
+    ],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Gugatan terhadap Keputusan Tata Usaha Negara (KTUN) berdasarkan UU No. 5 Tahun 1986 dan UU No. 30 Tahun 2014. Majelis memeriksa syarat formil tenggang waktu, menilai kecermatan administratif dan AAUPB, dan menyatakan batal KTUN objek sengketa."
+  },
+  {
+    "judgment_id": "SYN-2026-006",
+    "document_id": "DOC-SYN-2026-006",
+    "metadata_id": "META-SYN-2026-006",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Niaga",
+      "case_register_number": "07/Pdt.Sus-Pailit/2026/PN.Niaga.Jkt.Pst",
+      "case_register_prefix": "Pdt.Sus-Pailit",
+      "case_type_raw": "Permohonan Pailit",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Permohonan pernyataan pailit berdasarkan UU No. 37 Tahun 2004. Pemohon mendalilkan adanya dua kreditor dan utang yang telah jatuh waktu serta pembuktian sederhana. Bukti surat perjanjian pinjaman dinilai, dan Majelis mengabulkan permohonan."
+  },
+  {
+    "judgment_id": "SYN-2026-007",
+    "document_id": "DOC-SYN-2026-007",
+    "metadata_id": "META-SYN-2026-007",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Pajak",
+      "case_register_number": "PUT-009123/PP/2026",
+      "case_register_prefix": "PP",
+      "case_type_raw": "Banding Pajak",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Sengketa banding pajak terhadap koreksi fiskal SKPKB dan faktur pajak berdasarkan UU KUP di Pengadilan Pajak. Majelis memeriksa bukti surat pembukuan dan menolak permohonan banding pemohon."
+  },
+  {
+    "judgment_id": "SYN-2026-008",
+    "document_id": "DOC-SYN-2026-008",
+    "metadata_id": "META-SYN-2026-008",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Mahkamah Konstitusi",
+      "case_register_number": "33/PUU-XXIV/2026",
+      "case_register_prefix": "PUU",
+      "case_type_raw": "Pengujian Undang-Undang (PUU)",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Permohonan pengujian undang-undang terhadap UUD 1945 Pasal 28D mengenai kepastian hukum yang adil dan proporsionalitas konstitusional. Mahkamah menilai legal standing pemohon dan menyatakan norma tidak mempunyai kekuatan hukum mengikat."
+  },
+  {
+    "judgment_id": "SYN-2026-009",
+    "document_id": "DOC-SYN-2026-009",
+    "metadata_id": "META-SYN-2026-009",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Militer",
+      "case_register_number": "14/Pid.Mil/2026/Dilmil.II-08",
+      "case_register_prefix": "Pid.Mil",
+      "case_type_raw": "Pidana Militer",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Perkara pidana militer terkait disersi berdasarkan KUHPM. Majelis memeriksa keterangan saksi dan keterangan terdakwa, menyatakan terbukti secara sah dan meyakinkan serta menjatuhkan pidana penjara."
+  },
+  {
+    "judgment_id": "SYN-2026-010",
+    "document_id": "DOC-SYN-2026-010",
+    "metadata_id": "META-SYN-2026-010",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Mahkamah Agung",
+      "case_register_number": "401 K/Pdt.Sus-KPPU/2026",
+      "case_register_prefix": "Pdt.Sus-KPPU",
+      "case_type_raw": "Keberatan Putusan KPPU",
+      "procedural_stage_raw": "Kasasi"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Permohonan kasasi atas perkara persaingan usaha tidak sehat dan persekongkolan tender berdasarkan Pasal 22 UU No. 5 Tahun 1999. Mahkamah Agung menolak permohonan kasasi."
+  },
+  {
+    "judgment_id": "SYN-2026-011",
+    "document_id": "DOC-SYN-2026-011",
+    "metadata_id": "META-SYN-2026-011",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Tinggi",
+      "case_register_number": "77/Pdt.G/2026/PT.DKI",
+      "case_register_prefix": "Pdt.G",
+      "case_type_raw": "Perdata Gugatan Banding",
+      "procedural_stage_raw": "Banding"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Pemeriksaan tingkat banding atas gugatan wanprestasi Pasal 1243 KUHPerdata dengan pertimbangan itikad baik. Gugatan dinyatakan tidak dapat diterima (niet ontvankelijk verklaard) karena gugatan kabur (obscuur libel)."
+  },
+  {
+    "judgment_id": "SYN-2026-012",
+    "document_id": "DOC-SYN-2026-012",
+    "metadata_id": "META-SYN-2026-012",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Mahkamah Agung",
+      "case_register_number": "99 PK/Pid.Sus/2026",
+      "case_register_prefix": "Pid.Sus",
+      "case_type_raw": "Peninjauan Kembali Pidana Khusus",
+      "procedural_stage_raw": "Peninjauan Kembali"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Permohonan peninjauan kembali (PK) perkara narkotika UU No. 35 Tahun 2009 dengan pengajuan novum berupa bukti surat baru. Majelis menolak permohonan PK."
+  },
+  {
+    "judgment_id": "SYN-2026-013",
+    "document_id": "DOC-SYN-2026-013",
+    "metadata_id": "META-SYN-2026-013",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Negeri",
+      "case_register_number": "155/Pdt.G/2026/PN.Smg",
+      "case_register_prefix": "Pdt.G",
+      "case_type_raw": "Perdata Gugatan",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Gugatan wanprestasi kontrak pengadaan barang dan jasa yang juga menyinggung indikasi persekongkolan tender dan kompetensi absolut antara Pengadilan Negeri dan KPPU. Majelis menolak gugatan."
+  },
+  {
+    "judgment_id": "SYN-2026-014",
+    "document_id": "DOC-SYN-2026-014",
+    "metadata_id": "META-SYN-2026-014",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "PTUN",
+      "case_register_number": "52/G/TUN/2026/PTUN.Sby",
+      "case_register_prefix": "G/TUN",
+      "case_type_raw": "Gugatan Tata Usaha Negara",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [
+      {
+        "annotation_id": "ANN-SYN-014-A",
+        "dimension": "legal_issue",
+        "taxonomy_concept_id": "TAX-ISS-ADMIN-DECREE-VALIDITY",
+        "is_verified": false,
+        "passage_text": null
+      }
+    ],
+    "full_text": ""
+  },
+  {
+    "judgment_id": "SYN-2026-015",
+    "document_id": "DOC-SYN-2026-015",
+    "metadata_id": "META-SYN-2026-015",
+    "is_synthetic": true,
+    "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+    "metadata": {
+      "court_type": "Pengadilan Negeri",
+      "case_register_number": "102/Pid.B/2026/PN.Mdn",
+      "case_register_prefix": "Pid.B",
+      "case_type_raw": "Pidana Biasa",
+      "procedural_stage_raw": "Tingkat Pertama"
+    },
+    "annotations": [],
+    "full_text": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT. Perkara pidana biasa mengenai kualifikasi tindak pidana dan penilaian alat bukti petunjuk serta keterangan saksi. Terdakwa dinyatakan lepas dari segala tuntutan hukum (ontslag van alle rechtsvervolging)."
+  }
+]

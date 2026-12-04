@@ -1,0 +1,23 @@
+{
+  "dataset_id": "SYNTHETIC-PILOT-EVAL-V1",
+  "is_synthetic": true,
+  "synthetic_banner": "SYNTHETIC — NOT AN OFFICIAL JUDGMENT",
+  "verified_by": "PILOT_REFERENCE_SPEC_V1",
+  "records": [
+    {"judgment_id": "SYN-2026-001", "legal_domain": "TAX-DOM-CRIMINAL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-CORRUPTION-STATE-LOSS", "TAX-ISS-PROCUREMENT-FRAUD"], "outcome": "TAX-OUT-CONVICTION"},
+    {"judgment_id": "SYN-2026-002", "legal_domain": "TAX-DOM-CRIMINAL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-NARCOTICS-POSSESSION"], "outcome": "TAX-OUT-ACQUITTAL"},
+    {"judgment_id": "SYN-2026-003", "legal_domain": "TAX-DOM-CIVIL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-BREACH-OF-CONTRACT", "TAX-ISS-UNLAWFUL-ACT"], "outcome": "TAX-OUT-CLAIM-GRANTED"},
+    {"judgment_id": "SYN-2026-004", "legal_domain": "TAX-DOM-RELIGIOUS", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-MARITAL-DISSOLUTION"], "outcome": "TAX-OUT-CLAIM-GRANTED"},
+    {"judgment_id": "SYN-2026-005", "legal_domain": "TAX-DOM-ADMINISTRATIVE", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-ADMIN-DECREE-VALIDITY"], "outcome": "TAX-OUT-ANNULMENT"},
+    {"judgment_id": "SYN-2026-006", "legal_domain": "TAX-DOM-COMMERCIAL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-BANKRUPTCY-DEBT-PROOF"], "outcome": "TAX-OUT-CLAIM-GRANTED"},
+    {"judgment_id": "SYN-2026-007", "legal_domain": "TAX-DOM-TAX", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-TAX-ASSESSMENT-CORRECTION"], "outcome": "TAX-OUT-CLAIM-REJECTED"},
+    {"judgment_id": "SYN-2026-008", "legal_domain": "TAX-DOM-CONSTITUTIONAL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-CONSTITUTIONAL-RIGHTS"], "outcome": "TAX-OUT-ANNULMENT"},
+    {"judgment_id": "SYN-2026-009", "legal_domain": "TAX-DOM-MILITARY", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": [], "outcome": "TAX-OUT-CONVICTION"},
+    {"judgment_id": "SYN-2026-010", "legal_domain": "TAX-DOM-COMPETITION", "procedural_stage": "TAX-STG-CASSATION", "legal_issues": ["TAX-ISS-TENDER-CONSPIRACY"], "outcome": "TAX-OUT-CLAIM-REJECTED"},
+    {"judgment_id": "SYN-2026-011", "legal_domain": "TAX-DOM-CIVIL", "procedural_stage": "TAX-STG-APPEAL", "legal_issues": ["TAX-ISS-BREACH-OF-CONTRACT"], "outcome": "TAX-OUT-INADMISSIBLE"},
+    {"judgment_id": "SYN-2026-012", "legal_domain": "TAX-DOM-CRIMINAL", "procedural_stage": "TAX-STG-JUDICIAL-REVIEW", "legal_issues": ["TAX-ISS-NARCOTICS-POSSESSION"], "outcome": "TAX-OUT-CLAIM-REJECTED"},
+    {"judgment_id": "SYN-2026-013", "legal_domain": "TAX-DOM-CIVIL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-BREACH-OF-CONTRACT", "TAX-ISS-TENDER-CONSPIRACY"], "outcome": "TAX-OUT-CLAIM-REJECTED"},
+    {"judgment_id": "SYN-2026-014", "legal_domain": "TAX-DOM-ADMINISTRATIVE", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": ["TAX-ISS-ADMIN-DECREE-VALIDITY"], "outcome": "UNKNOWN"},
+    {"judgment_id": "SYN-2026-015", "legal_domain": "TAX-DOM-CRIMINAL", "procedural_stage": "TAX-STG-FIRST-INSTANCE", "legal_issues": [], "outcome": "TAX-OUT-DISCHARGE"}
+  ]
+}
