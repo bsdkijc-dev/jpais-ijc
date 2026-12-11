@@ -1,0 +1,11 @@
+jurisdiction_code,label,description
+NATIONAL,National (General & Cassation),National Supreme Court jurisdiction
+CONSTITUTIONAL,Constitutional Jurisdiction,Constitutional review and electoral disputes
+GENERAL,Peradilan Umum,General civil and criminal jurisdiction
+RELIGIOUS,Peradilan Agama,Islamic family and sharia economic jurisdiction
+ADMINISTRATIVE,Peradilan Tata Usaha Negara,State administrative disputes
+MILITARY,Peradilan Militer,Military justice jurisdiction
+TAX,Peradilan Pajak,Tax and customs disputes
+HISTORICAL_COLONIAL,Historical Colonial Court,Pre-independence colonial court system
+HISTORICAL_TAX,Historical Tax Tribunal,Pre-2002 tax tribunal system
+UNMAPPED,Unmapped Jurisdiction,Jurisdiction not verified

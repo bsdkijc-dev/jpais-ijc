@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/case_type.schema.json",
+  "title": "JPAIS-IJC Case Type Taxonomy Entry",
+  "type": "object",
+  "required": ["case_type_code", "canonical_name", "case_category", "jurisdiction"],
+  "additionalProperties": false,
+  "properties": {
+    "case_type_code": { "type": "string", "minLength": 1 },
+    "canonical_name": { "type": "string", "minLength": 1 },
+    "case_category": { "type": "string", "minLength": 1 },
+    "jurisdiction": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,6 @@
+decision_type_code,label,description
+PUTUSAN,Putusan,Final or substantive court judgment
+PENETAPAN,Penetapan,Court order or procedural determination
+PUTUSAN_SELA,Putusan Sela,Interlocutory judgment
+PUTUSAN_SELESAI,Putusan Akhir,Final judgment
+UNMAPPED,Unmapped Decision Type,Decision type not verified

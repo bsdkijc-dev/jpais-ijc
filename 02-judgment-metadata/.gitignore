@@ -1,0 +1,17 @@
+# Private data, databases, backups, and runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.bak
+*.backup
+data/private/
+data/restricted/
+data/raw/
+backups/
+exports/internal/
+exports/restricted/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env

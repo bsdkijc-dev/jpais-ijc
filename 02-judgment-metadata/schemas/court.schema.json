@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/court.schema.json",
+  "title": "JPAIS-IJC Court Dictionary Entry",
+  "type": "object",
+  "required": ["court_code", "canonical_name", "court_level", "jurisdiction", "is_historical"],
+  "additionalProperties": false,
+  "properties": {
+    "court_code": { "type": "string", "minLength": 1 },
+    "canonical_name": { "type": "string", "minLength": 1 },
+    "court_level": { "type": "string", "minLength": 1 },
+    "jurisdiction": { "type": "string", "minLength": 1 },
+    "location": { "type": ["string", "null"] },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "is_historical": { "type": "boolean" },
+    "active_from": { "type": ["string", "null"] },
+    "active_to": { "type": ["string", "null"] }
+  }
+}

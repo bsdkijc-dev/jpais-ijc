@@ -1,0 +1,36 @@
+metadata_id: ""
+judgment_id: ""
+source_identifier: ""
+source_document_id: ""
+canonical_record_id: ""
+metadata_schema_version: "1.0.0"
+court_information:
+  court_name_original: null
+  court_name_normalised: null
+  court_level: "UNMAPPED"
+  jurisdiction: "UNMAPPED"
+case_information:
+  case_number_original: null
+  case_number_normalised: null
+  case_type_original: null
+  case_type_normalised: "UNMAPPED"
+decision_information:
+  judgment_date: null
+  judgment_date_original: null
+provenance:
+  source_url: null
+  source_name: ""
+  retrieval_timestamp: ""
+  extraction_method: ""
+  extraction_tool: ""
+  extraction_version: ""
+  source_hash: null
+quality_and_verification:
+  field_completeness: 0.0
+  extraction_confidence: 0.0
+  validation_status: "PENDING"
+  human_review_status: "EXTRACTED"
+classification_and_access:
+  data_classification: "INTERNAL"
+  privacy_review_status: "PENDING_PRIVACY_REVIEW"
+  publication_eligibility: "INTERNAL_ONLY"

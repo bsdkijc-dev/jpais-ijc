@@ -1,0 +1,15 @@
+court_level_code,label,hierarchy_tier,description
+MAHKAMAH_AGUNG,Mahkamah Agung,APEX,Supreme Court of the Republic of Indonesia
+MAHKAMAH_KONSTITUSI,Mahkamah Konstitusi,APEX_CONSTITUTIONAL,Constitutional Court of the Republic of Indonesia
+PENGADILAN_TINGGI,Pengadilan Tinggi,APPELLATE,High Court (General Jurisdiction)
+PENGADILAN_NEGERI,Pengadilan Negeri,FIRST_INSTANCE,District Court (General Jurisdiction)
+PENGADILAN_TINGGI_AGAMA,Pengadilan Tinggi Agama,APPELLATE,High Religious Court
+PENGADILAN_AGAMA,Pengadilan Agama,FIRST_INSTANCE,Religious Court
+PENGADILAN_TINGGI_TUN,Pengadilan Tinggi Tata Usaha Negara,APPELLATE,High Administrative Court
+PENGADILAN_TUN,Pengadilan Tata Usaha Negara,FIRST_INSTANCE,State Administrative Court
+PENGADILAN_MILITER_UTAMA,Pengadilan Militer Utama,APPELLATE_MILITARY,Principal Military Court
+PENGADILAN_MILITER_TINGGI,Pengadilan Militer Tinggi,APPELLATE_MILITARY,High Military Court
+PENGADILAN_MILITER,Pengadilan Militer,FIRST_INSTANCE_MILITARY,Military Court
+PENGADILAN_PAJAK,Pengadilan Pajak,SPECIALISED_FIRST_INSTANCE,Tax Court
+PENGADILAN_KHUSUS,Pengadilan Khusus,SPECIALISED,Specialised Court (Tipikor/PHI/Niaga/HAM/Perikanan)
+UNMAPPED,Unmapped Court Level,UNKNOWN,Court level could not be verified from dictionary

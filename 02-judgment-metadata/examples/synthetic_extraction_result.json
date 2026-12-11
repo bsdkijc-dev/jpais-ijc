@@ -1,0 +1,12 @@
+{
+  "document_id": "SYNTHETIC-DOC-0001",
+  "extraction_status": "EXTRACTED",
+  "ocr_status": "NOT_REQUIRED",
+  "page_count": 1,
+  "candidates": {
+    "case_number": "999/Pdt.G/2024/PN Jkt.Pst",
+    "court_name": "Pengadilan Negeri Jakarta Pusat",
+    "judgment_date": "15 Agustus 2024"
+  },
+  "note": "Synthetic extraction output for demonstration only"
+}

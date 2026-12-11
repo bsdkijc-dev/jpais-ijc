@@ -1,0 +1,6 @@
+document_type_code,label,description
+SALINAN_PUTUSAN,Salinan Putusan,Official copy of court judgment
+PETIKAN_PUTUSAN,Petikan Putusan,Excerpt of court judgment
+ANONIMISASI_PUTUSAN,Putusan Anonimisasi,Anonymised public judgment text
+PENETAPAN_DOKUMEN,Dokumen Penetapan,Court order document
+UNMAPPED,Unmapped Document Type,Document type not verified

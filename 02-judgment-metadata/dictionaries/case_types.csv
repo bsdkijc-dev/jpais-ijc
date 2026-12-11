@@ -1,0 +1,15 @@
+case_type_code,canonical_name,case_category,jurisdiction,aliases
+PDT-G,Perdata Gugatan,CIVIL,GENERAL,Perdata Gugatan|Pdt.G|Pdt. G|Civil Lawsuit
+PDT-P,Perdata Permohonan,CIVIL,GENERAL,Perdata Permohonan|Pdt.P|Pdt. P|Civil Petition
+PDT-SUS-PHI,Perdata Khusus Perselisihan Hubungan Industrial,CIVIL_SPECIAL,GENERAL,Pdt.Sus-PHI|PHI|Industrial Relations Dispute
+PDT-SUS-PAILIT,Perdata Khusus Kepailitan dan PKPU,CIVIL_SPECIAL,GENERAL,Pdt.Sus-Pailit|Pdt.Sus-PKPU|Bankruptcy
+PID-B,Pidana Biasa,CRIMINAL,GENERAL,Pidana Biasa|Pid.B|Pid. B|Ordinary Criminal
+PID-SUS,Pidana Khusus,CRIMINAL_SPECIAL,GENERAL,Pidana Khusus|Pid.Sus|Pid. Sus|Special Criminal
+PID-SUS-TPK,Pidana Khusus Tindak Pidana Korupsi,CRIMINAL_SPECIAL,GENERAL,Pid.Sus-TPK|Tipikor|Corruption
+PID-C,Pidana Cepat,CRIMINAL,GENERAL,Pidana Cepat|Pid.C|Summary Criminal
+TUN,Tata Usaha Negara,ADMINISTRATIVE,ADMINISTRATIVE,TUN|G.TUN|G|State Administrative
+PA-G,Perdata Agama Gugatan,RELIGIOUS_CIVIL,RELIGIOUS,Pdt.G (Agama)|Cerai Gugat|Cerai Talak
+PUU,Pengujian Undang-Undang,CONSTITUTIONAL,CONSTITUTIONAL,PUU|PUU-XXI|Judicial Review
+K,Kasasi,CASSATION,NATIONAL,K|Kasasi|Pdt.K|Pid.K
+PK,Peninjauan Kembali,CASE_REVIEW,NATIONAL,PK|Peninjauan Kembali
+UNMAPPED,Unmapped Case Type,UNMAPPED,UNMAPPED,

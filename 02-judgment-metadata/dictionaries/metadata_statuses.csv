@@ -1,0 +1,12 @@
+status_code,stage_order,is_terminal,allows_public_export,description
+EXTRACTED,1,false,false,Initial machine-extracted or imported candidate metadata
+SCHEMA_VALIDATED,2,false,false,Passed JSON schema structural validation
+QUALITY_CHECKED,3,false,false,Passed completeness and confidence checks
+PENDING_HUMAN_REVIEW,4,false,false,Queued for human reviewer verification
+VERIFIED,5,false,false,Verified by human reviewer
+APPROVED_FOR_DOWNSTREAM_USE,6,true,true,Approved for downstream legal intelligence and eligible export
+NEEDS_CORRECTION,90,false,false,Returned by reviewer for correction
+INCOMPLETE,91,false,false,Missing required source evidence or fields
+DISPUTED,92,false,false,Conflicting evidence across sources
+REJECTED,93,true,false,Rejected record not suitable for registry
+WITHDRAWN,94,true,false,Withdrawn from corpus or superseded

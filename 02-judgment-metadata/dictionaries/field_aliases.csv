@@ -1,0 +1,17 @@
+legacy_field_name,canonical_field_path,mapping_type,notes
+nomor_perkara,case_information.case_number_original,DIRECT,Legacy case number string
+no_perkara,case_information.case_number_original,DIRECT,Alternate legacy case number column
+nomor_putusan,case_information.case_number_original,DIRECT,Decision number alias
+pengadilan,court_information.court_name_original,DIRECT,Legacy court name
+nama_pengadilan,court_information.court_name_original,DIRECT,Legacy court name
+tingkat_pengadilan,court_information.court_level,DETERMINISTIC_NORM,Normalise to court_level enum
+tanggal_putusan,decision_information.judgment_date_original,DETERMINISTIC_NORM,Normalise Indonesian or ISO date to ISO 8601
+tgl_putusan,decision_information.judgment_date_original,DETERMINISTIC_NORM,Abbreviated judgment date
+jenis_perkara,case_information.case_type_original,DIRECT,Original case type string
+klasifikasi,case_information.case_type_original,MANUAL_REVIEW,Ambiguous classification column requires review
+amar,decision_information.disposition,DIRECT,Disposition / ruling summary
+status_putusan,decision_information.decision_status,DIRECT,Decision status
+url_sumber,provenance.source_url,DIRECT,Source URL
+sumber,provenance.source_name,DIRECT,Source name
+hakim_ketua,judicial_composition.presiding_judge_reference,MANUAL_REVIEW,Personal name requires privacy review before public export
+catatan_internal,REJECTED,REJECTED,Internal working notes excluded from canonical metadata

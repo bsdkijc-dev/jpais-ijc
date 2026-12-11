@@ -1,0 +1,19 @@
+mapping_version: "1.0.0"
+source_file: ""
+sheet_name: ""
+rules:
+  - source_column: "nomor_perkara"
+    canonical_path: "case_information.case_number_original"
+    mapping_type: "DETERMINISTIC_NORM"
+    approved: true
+    notes: "Normalise case number while preserving original"
+  - source_column: "pengadilan"
+    canonical_path: "court_information.court_name_original"
+    mapping_type: "DETERMINISTIC_NORM"
+    approved: true
+    notes: "Map against courts.csv"
+  - source_column: "tanggal_putusan"
+    canonical_path: "decision_information.judgment_date_original"
+    mapping_type: "DETERMINISTIC_NORM"
+    approved: true
+    notes: "Normalise Indonesian date to ISO 8601"

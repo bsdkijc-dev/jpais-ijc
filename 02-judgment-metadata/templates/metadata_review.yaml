@@ -1,0 +1,15 @@
+review_id: ""
+metadata_id: ""
+reviewer_role: ""
+review_timestamp: ""
+previous_status: "PENDING_HUMAN_REVIEW"
+new_status: "VERIFIED"
+review_notes: null
+field_actions:
+  - field_name: "case_number_original"
+    action: "CONFIRM"
+    machine_value: null
+    reviewer_value: null
+    evidence: ""
+    note: ""
+    timestamp: ""

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/metadata_review.schema.json",
+  "title": "JPAIS-IJC Human Verification Review Record Schema",
+  "type": "object",
+  "required": ["review_id", "metadata_id", "reviewer_role", "review_timestamp", "previous_status", "new_status", "field_actions"],
+  "additionalProperties": false,
+  "properties": {
+    "review_id": { "type": "string", "minLength": 1 },
+    "metadata_id": { "type": "string", "minLength": 1 },
+    "reviewer_id": { "type": ["string", "null"] },
+    "reviewer_role": { "type": "string", "minLength": 1 },
+    "review_timestamp": { "type": "string", "minLength": 1 },
+    "previous_status": { "type": "string" },
+    "new_status": {
+      "type": "string",
+      "enum": ["VERIFIED", "APPROVED_FOR_DOWNSTREAM_USE", "NEEDS_CORRECTION", "INCOMPLETE", "DISPUTED", "REJECTED", "WITHDRAWN"]
+    },
+    "review_notes": { "type": ["string", "null"] },
+    "field_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_name", "action", "timestamp"],
+        "properties": {
+          "field_name": { "type": "string" },
+          "action": {
+            "type": "string",
+            "enum": ["CONFIRM", "CORRECT", "MARK_UNAVAILABLE", "FLAG_CONFLICT"]
+          },
+          "machine_value": {},
+          "reviewer_value": {},
+          "evidence": { "type": ["string", "null"] },
+          "note": { "type": ["string", "null"] },
+          "timestamp": { "type": "string" }
+        }
+      }
+    }
+  }
+}

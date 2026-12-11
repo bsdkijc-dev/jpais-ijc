@@ -1,0 +1,100 @@
+{
+  "metadata_id": "META-SYNTH-0001",
+  "judgment_id": "JDG-SYNTH-0001",
+  "source_identifier": "SYNTHETIC-SRC-0001",
+  "source_document_id": "SYNTHETIC-DOC-0001",
+  "canonical_record_id": "CAN-SYNTH-0001",
+  "metadata_schema_version": "1.0.0",
+  "court_information": {
+    "court_name_original": "Pengadilan Negeri Jakarta Pusat",
+    "court_name_normalised": "Pengadilan Negeri Jakarta Pusat",
+    "court_level": "PENGADILAN_NEGERI",
+    "jurisdiction": "GENERAL",
+    "chamber_or_specialised_court": null,
+    "court_location": "Jakarta Pusat"
+  },
+  "case_information": {
+    "case_number_original": "999/Pdt.G/2024/PN Jkt.Pst",
+    "case_number_normalised": "999/Pdt.G/2024/PN Jkt.Pst",
+    "case_type_original": "Perdata Gugatan",
+    "case_type_normalised": "Perdata Gugatan",
+    "case_category": "CIVIL",
+    "procedural_stage": "FIRST_INSTANCE",
+    "related_case_identifier": null
+  },
+  "decision_information": {
+    "judgment_date": "2024-08-15",
+    "judgment_date_original": "15 Agustus 2024",
+    "registration_date": null,
+    "decision_type": "PUTUSAN",
+    "disposition": "SYNTHETIC_DEMO_DISPOSITION",
+    "decision_status": "FINAL_SYNTHETIC",
+    "finality_status": null
+  },
+  "judicial_composition": {
+    "panel_composition": null,
+    "presiding_judge_reference": null,
+    "panel_member_references": null,
+    "clerk_reference": null
+  },
+  "document_information": {
+    "document_title": "Putusan Sintetis Contoh 001",
+    "document_type": "SALINAN_PUTUSAN",
+    "language": "id",
+    "page_count": 2,
+    "file_format": "application/pdf",
+    "source_document_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "extraction_status": "EXTRACTED",
+    "OCR_status": "NOT_REQUIRED"
+  },
+  "legal_reference_fields": {
+    "legislation_references": ["Undang-Undang Nomor 48 Tahun 2009"],
+    "legal_issue_candidates": [],
+    "precedent_references": [],
+    "cited_decision_identifiers": []
+  },
+  "provenance": {
+    "source_url": "https://example.invalid/synthetic/SYNTHETIC-DOC-0001.pdf",
+    "source_name": "SYNTHETIC_TEST_CORPUS",
+    "retrieval_timestamp": "2026-12-11T03:00:00+00:00",
+    "extraction_method": "synthetic_test_extraction",
+    "extraction_tool": "pypdf",
+    "extraction_version": "7.2.0",
+    "source_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation_history": [
+      {
+        "timestamp": "2026-12-11T03:00:00+00:00",
+        "action": "SYNTHETIC_GENERATED",
+        "actor": "JPAIS-IJC-META-003",
+        "details": "Synthetic demonstration record"
+      }
+    ]
+  },
+  "field_provenance": [
+    {
+      "field_name": "case_number_original",
+      "value": "999/Pdt.G/2024/PN Jkt.Pst",
+      "source_document_id": "SYNTHETIC-DOC-0001",
+      "source_location": { "page": 1, "section": "Document heading" },
+      "extraction_method": "synthetic_test_extraction",
+      "confidence": 1.0,
+      "confidence_reason": "Synthetic test fixture",
+      "verification_status": "UNVERIFIED_SYNTHETIC"
+    }
+  ],
+  "quality_and_verification": {
+    "field_completeness": 1.0,
+    "extraction_confidence": 1.0,
+    "validation_status": "VALID",
+    "human_review_status": "EXTRACTED",
+    "reviewer_role": null,
+    "review_timestamp": null,
+    "discrepancy_notes": null
+  },
+  "classification_and_access": {
+    "data_classification": "SYNTHETIC_DEMO",
+    "privacy_review_status": "CLEARED_NO_PII",
+    "publication_eligibility": "SYNTHETIC_ONLY",
+    "release_approval_reference": null
+  }
+}

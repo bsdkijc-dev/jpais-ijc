@@ -1,0 +1,13 @@
+court_code,canonical_name,court_level,jurisdiction,location,aliases,is_historical,active_from,active_to
+MA-RI,Mahkamah Agung Republik Indonesia,MAHKAMAH_AGUNG,NATIONAL,Jakarta,Mahkamah Agung|MA RI|MA|Mahkamah Agung RI,false,1945-08-18,
+MK-RI,Mahkamah Konstitusi Republik Indonesia,MAHKAMAH_KONSTITUSI,CONSTITUTIONAL,Jakarta,Mahkamah Konstitusi|MK RI|MK,false,2003-08-13,
+PT-DKI,Pengadilan Tinggi DKI Jakarta,PENGADILAN_TINGGI,GENERAL,Jakarta,PT DKI Jakarta|PT Jakarta|Pengadilan Tinggi Jakarta,false,,
+PN-JKT-PST,Pengadilan Negeri Jakarta Pusat,PENGADILAN_NEGERI,GENERAL,Jakarta Pusat,PN Jakarta Pusat|PN Jakpus,false,,
+PN-JKT-SEL,Pengadilan Negeri Jakarta Selatan,PENGADILAN_NEGERI,GENERAL,Jakarta Selatan,PN Jakarta Selatan|PN Jaksel,false,,
+PN-SBY,Pengadilan Negeri Surabaya,PENGADILAN_NEGERI,GENERAL,Surabaya,PN Surabaya,false,,
+PN-BDG,Pengadilan Negeri Bandung,PENGADILAN_NEGERI,GENERAL,Bandung,PN Bandung,false,,
+PA-JKT-PST,Pengadilan Agama Jakarta Pusat,PENGADILAN_AGAMA,RELIGIOUS,Jakarta Pusat,PA Jakarta Pusat|PA Jakpus,false,,
+PTUN-JKT,Pengadilan Tata Usaha Negara Jakarta,PENGADILAN_TUN,ADMINISTRATIVE,Jakarta,PTUN Jakarta,false,,
+PAJAK-JKT,Pengadilan Pajak,PENGADILAN_PAJAK,TAX,Jakarta,Pengadilan Pajak RI|Pengadilan Pajak Jakarta,false,2002-04-12,
+HIST-LANDRAAD-BAT,Landraad Batavia,PENGADILAN_NEGERI,HISTORICAL_COLONIAL,Batavia,Landraad te Batavia|Landraad Batavia,true,,1942-03-08
+HIST-MPP,Majelis Pertimbangan Pajak,PENGADILAN_PAJAK,HISTORICAL_TAX,Jakarta,Majelis Pertimbangan Pajak|MPP,true,1927-01-01,2002-04-11
