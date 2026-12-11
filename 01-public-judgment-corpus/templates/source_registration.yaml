@@ -1,0 +1,18 @@
+source_id: "SRC-NEW-001"
+institution_name: "Official Court / Institution Name"
+source_name: "Official Repository or Portal Name"
+source_type: "OFFICIAL_COURT_WEBSITE" # SUPREME_COURT | OFFICIAL_DIRECTORY | OFFICIAL_COURT_WEBSITE | JUDICIAL_INSTITUTION_REPO | AUTHORISED_PUBLIC_REPO
+official_domain: "example.go.id"
+source_url: "https://example.go.id/putusan"
+jurisdiction: "Indonesia"
+available_document_types: "Putusan, Penetapan"
+access_method: "MANUAL_REGISTRATION" # MANUAL_REGISTRATION | LOCAL_FILE_IMPORT | APPROVED_AUTOMATED_COLLECTOR | UNASSESSED
+access_conditions: "Describe terms of use, robots.txt, rate limits, and any WAF/CAPTCHA"
+collection_permission_status: "IDENTIFIED" # Never set APPROVED_* for UNVERIFIED sources
+rate_limit_requirements: "CONSERVATIVE_PROVISIONAL_DEFAULT"
+terms_review_status: "PENDING_GOVERNANCE_APPROVAL"
+last_assessed_at: null
+assessment_evidence: null
+source_reliability_status: "UNVERIFIED"
+reviewer_role: "PENDING_HUMAN_REVIEW"
+is_synthetic: false

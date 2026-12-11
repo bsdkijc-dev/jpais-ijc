@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+database/corpus.db
+storage/originals/*
+!storage/originals/.gitkeep
+storage/quarantine/*
+!storage/quarantine/.gitkeep
+storage/processing/*
+!storage/processing/.gitkeep
+storage/approved/*
+!storage/approved/.gitkeep
+storage/exports/*
+!storage/exports/.gitkeep

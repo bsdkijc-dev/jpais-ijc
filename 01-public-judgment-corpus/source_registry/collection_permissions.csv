@@ -1,0 +1,3 @@
+permission_id,source_id,access_method,permission_status,allowed_domain,rate_limit_seconds,max_retries,approved_by,approved_at,expires_at,governance_note
+PERM-MA-RI-001,SRC-MA-RI-001,MANUAL_REGISTRATION,PENDING_APPROVAL,putusan3.mahkamahagung.go.id,5.0,0,,, ,PENDING_GOVERNANCE_APPROVAL
+PERM-MK-RI-001,SRC-MK-RI-001,MANUAL_REGISTRATION,PENDING_APPROVAL,mkri.id,5.0,0,,, ,PENDING_GOVERNANCE_APPROVAL

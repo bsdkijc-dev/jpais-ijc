@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/corpus_record.schema.json",
+  "title": "Public Judgment Corpus Document Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "corpus_document_id",
+    "source_document_name",
+    "source_id",
+    "original_filename",
+    "local_storage_path",
+    "file_size_bytes",
+    "mime_type",
+    "sha256",
+    "imported_at",
+    "import_method",
+    "document_integrity_status",
+    "processing_status",
+    "classification",
+    "privacy_review_status",
+    "release_status"
+  ],
+  "properties": {
+    "corpus_document_id": { "type": "string", "pattern": "^CORPUS-(SYN-)?[A-Z0-9-]+$" },
+    "source_document_name": { "type": "string", "minLength": 1 },
+    "source_id": { "type": "string", "pattern": "^SRC-[A-Z0-9-]+$" },
+    "source_url": { "type": ["string", "null"] },
+    "original_filename": { "type": "string", "minLength": 1 },
+    "local_storage_path": { "type": "string", "minLength": 1 },
+    "file_size_bytes": { "type": "integer", "minimum": 0 },
+    "mime_type": { "type": "string", "minLength": 3 },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "imported_at": { "type": "string", "minLength": 10 },
+    "import_method": {
+      "type": "string",
+      "enum": [
+        "MANUAL_REGISTRATION",
+        "LOCAL_FILE_IMPORT",
+        "APPROVED_AUTOMATED_COLLECTOR"
+      ]
+    },
+    "document_integrity_status": {
+      "type": "string",
+      "enum": ["NOT_CHECKED", "VALID", "INVALID", "CORRUPTED", "DUPLICATE", "QUARANTINED"]
+    },
+    "processing_status": {
+      "type": "string",
+      "enum": [
+        "REGISTERED",
+        "INSPECTED",
+        "SCREENED",
+        "QUARANTINED",
+        "ELIGIBLE_FOR_NEXT_GATE",
+        "ARCHIVED",
+        "REJECTED"
+      ]
+    },
+    "classification": {
+      "type": "string",
+      "enum": [
+        "S0_SYNTHETIC",
+        "PUBLIC_PROVISIONAL",
+        "PUBLIC_VERIFIED",
+        "RESTRICTED",
+        "CONFIDENTIAL_QUARANTINE"
+      ]
+    },
+    "privacy_review_status": {
+      "type": "string",
+      "enum": [
+        "NOT_SCREENED",
+        "SCREENING_IN_PROGRESS",
+        "FLAGGED_FOR_REVIEW",
+        "HUMAN_REVIEW_REQUIRED",
+        "REVIEWED_RESTRICTED",
+        "REVIEWED_ELIGIBLE_FOR_NEXT_GATE",
+        "REJECTED_FOR_RELEASE"
+      ]
+    },
+    "release_status": {
+      "type": "string",
+      "enum": [
+        "NOT_APPROVED",
+        "PENDING_HUMAN_REVIEW",
+        "ELIGIBLE_FOR_METADATA_EXTRACTION",
+        "APPROVED_FOR_RELEASE",
+        "RESTRICTED_NO_EXPORT",
+        "REJECTED"
+      ]
+    },
+    "court_name": { "type": ["string", "null"] },
+    "case_number": { "type": ["string", "null"] },
+    "judgment_date": { "type": ["string", "null"] },
+    "case_type": { "type": ["string", "null"] },
+    "current_version_number": { "type": "integer", "minimum": 1 },
+    "is_synthetic": { "type": "boolean" }
+  }
+}

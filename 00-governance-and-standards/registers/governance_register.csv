@@ -1,0 +1,11 @@
+standard_id,document_name,version,status,ratified_by,ratified_at,notes
+GOV-STD-001,GOVERNANCE_CHARTER.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-002,DATA_GOVERNANCE_POLICY.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-003,DATA_CLASSIFICATION_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-004,JUDGMENT_COLLECTION_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-005,PRIVACY_AND_ANONYMISATION_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-006,PROVENANCE_AND_TRACEABILITY_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-007,DATA_QUALITY_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-008,DATASET_PUBLICATION_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-009,SECURITY_AND_BACKUP_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification
+GOV-STD-010,HUMAN_REVIEW_AND_APPROVAL_STANDARD.md,1.0.0-draft,DRAFT_PENDING_HUMAN_RATIFICATION,,,Draft scaffold awaiting human governance ratification

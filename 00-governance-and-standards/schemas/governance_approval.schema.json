@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Governance Ratification Record",
+  "type": "object",
+  "required": ["standard_id", "version", "status", "ratified_by", "ratified_at"],
+  "properties": {
+    "standard_id": { "type": "string", "pattern": "^GOV-STD-\\d{3}$" },
+    "version": { "type": "string" },
+    "status": { "type": "string", "enum": ["DRAFT_PENDING_HUMAN_RATIFICATION", "RATIFIED", "SUPERSEDED"] },
+    "ratified_by": { "type": ["string", "null"] },
+    "ratified_at": { "type": ["string", "null"] }
+  }
+}

@@ -1,0 +1,21 @@
+corpus_document_id: "CORPUS-000001"
+source_document_name: "Putusan Nomor ..."
+source_id: "SRC-MA-RI-001"
+source_url: "https://putusan3.mahkamahagung.go.id/..."
+original_filename: "putusan_example.pdf"
+local_storage_path: "storage/originals/CORPUS-000001__putusan_example.pdf"
+file_size_bytes: 0
+mime_type: "application/pdf"
+sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+imported_at: "2026-12-11T00:00:00Z"
+import_method: "LOCAL_FILE_IMPORT"
+document_integrity_status: "NOT_CHECKED"
+processing_status: "REGISTERED"
+classification: "PUBLIC_PROVISIONAL"
+privacy_review_status: "NOT_SCREENED"
+release_status: "NOT_APPROVED"
+court_name: null
+case_number: null
+judgment_date: null
+case_type: null
+is_synthetic: false

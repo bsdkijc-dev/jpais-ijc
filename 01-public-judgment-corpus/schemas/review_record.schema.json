@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/review_record.schema.json",
+  "title": "Human Review Decision Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "target_type",
+    "target_id",
+    "reviewer_id",
+    "reviewer_role",
+    "decision",
+    "decision_rationale",
+    "reviewed_at"
+  ],
+  "properties": {
+    "review_id": { "type": "string", "pattern": "^REV-[A-Z0-9-]+$" },
+    "target_type": {
+      "type": "string",
+      "enum": ["SOURCE", "DOCUMENT", "DUPLICATE", "PRIVACY", "RELEASE"]
+    },
+    "target_id": { "type": "string", "minLength": 3 },
+    "reviewer_id": { "type": "string", "minLength": 2 },
+    "reviewer_role": { "type": "string", "minLength": 2 },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "APPROVED",
+        "APPROVED_WITH_CONDITIONS",
+        "RESTRICTED",
+        "REJECTED",
+        "DEFERRED",
+        "PENDING_GOVERNANCE_APPROVAL"
+      ]
+    },
+    "decision_rationale": { "type": "string", "minLength": 5 },
+    "evidence_ref": { "type": ["string", "null"] },
+    "reviewed_at": { "type": "string", "minLength": 10 }
+  }
+}

@@ -1,0 +1,1 @@
+screening_id,corpus_document_id,screening_status,flags_detected,flag_categories,risk_level,requires_human_review,quarantined,screened_at,scanner_version
