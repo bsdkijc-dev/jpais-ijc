@@ -1,0 +1,38 @@
+{
+  "annotation_id": "SYNTHETIC-ANN-001",
+  "judgment_id": "SYNTHETIC-JDG-001",
+  "schema_version": "1.0",
+  "annotation_version": 1,
+  "jurisdiction_domain": "GENERAL_CIVIL",
+  "annotation_type": "LEGAL_ISSUE",
+  "semantic_category": "LEGAL_ISSUE",
+  "classification": "S0_SYNTHETIC",
+  "content": {
+    "label": "BREACH_OF_OBLIGATION",
+    "description": "Synthetic demonstration only: whether synthetic respondent breached delivery schedule."
+  },
+  "source_evidence": [
+    {
+      "document_id": "SYNTHETIC-DOC-001",
+      "judgment_id": "SYNTHETIC-JDG-001",
+      "page_number": 1,
+      "section_label": "PERTIMBANGAN HUKUM",
+      "paragraph_identifier": "p-1",
+      "start_character": 0,
+      "end_character": 24,
+      "source_text": "Synthetic source passage",
+      "source_text_hash": "d9224ceb34e9d1f2ccda975613f623bc52faa58fa10984d325430c20f0fcdb81",
+      "passage_type": "JUDICIAL_CONSIDERATION",
+      "extraction_method": "RULE_BASED_V1",
+      "ocr_status": "NATIVE_TEXT",
+      "verification_status": "UNVERIFIED_SYNTHETIC"
+    }
+  ],
+  "origin": "AI_SUGGESTED",
+  "confidence": 0.75,
+  "confidence_level": "MODERATE",
+  "confidence_basis": "Synthetic example demonstrating schema compliance",
+  "review_status": "PENDING_HUMAN_REVIEW",
+  "reviewer_decision": null,
+  "created_at": "2026-12-11T00:00:00Z"
+}

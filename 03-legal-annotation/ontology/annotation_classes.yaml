@@ -1,0 +1,79 @@
+version: "1.0"
+description: Canonical core annotation classes, origins, review statuses, and Indonesian judicial domain extensions.
+
+annotation_types:
+  - CASE_IDENTIFICATION
+  - PROCEDURAL_HISTORY
+  - PARTY_POSITION
+  - PARTY_ALLEGATION
+  - PARTY_SUBMISSION
+  - FACT_ANNOTATION
+  - COURT_FINDING
+  - EVIDENTIARY_MATERIAL
+  - LEGAL_ISSUE
+  - LEGAL_RULE
+  - PRECEDENT_REFERENCE
+  - JUDICIAL_REASONING
+  - JUDICIAL_CONSIDERATION
+  - JUDICIAL_CONCLUSION
+  - DISPOSITION
+  - ANNOTATOR_INTERPRETATION
+
+fact_categories:
+  - ALLEGED_FACT
+  - ADMITTED_FACT
+  - DISPUTED_FACT
+  - ESTABLISHED_FACT
+  - BACKGROUND_FACT
+  - PROCEDURAL_FACT
+  - UNDETERMINED_FACT
+
+origins:
+  - HUMAN_CREATED
+  - RULE_BASED_EXTRACTED
+  - AI_SUGGESTED
+  - HUMAN_CORRECTED
+  - HUMAN_VERIFIED
+
+review_statuses:
+  - DRAFT
+  - PENDING_HUMAN_REVIEW
+  - VERIFIED
+  - VERIFIED_WITH_CORRECTIONS
+  - DISPUTED
+  - REJECTED
+  - INCOMPLETE
+  - WITHDRAWN
+
+confidence_levels:
+  STRONG: [0.95, 1.00]
+  HIGH: [0.80, 0.94]
+  MODERATE: [0.60, 0.79]
+  WEAK: [0.30, 0.59]
+  VERY_WEAK: [0.00, 0.29]
+
+jurisdiction_domains:
+  GENERAL_CRIMINAL:
+    label: Peradilan Umum — Pidana
+    domain_extensions: [ELEMENTS_OF_OFFENCE, SENTENCE_SANCTION, DETENTION_HISTORY]
+  GENERAL_CIVIL:
+    label: Peradilan Umum — Perdata
+    domain_extensions: [CONTRACT_FORMATION, BREACH_OF_OBLIGATION, TORT_PMH, DAMAGES]
+  RELIGIOUS_COURT:
+    label: Peradilan Agama
+    domain_extensions: [MARRIAGE_DIVORCE, INHERITANCE_WARIS, SHARIA_ECONOMY, KHI_PROVISION]
+  ADMINISTRATIVE_COURT:
+    label: Peradilan Tata Usaha Negara (PTUN)
+    domain_extensions: [KTUN_OBJECT, AAUPB_PRINCIPLES, ADMINISTRATIVE_LEGALITY]
+  MILITARY_COURT:
+    label: Peradilan Militer
+    domain_extensions: [MILITARY_DISCIPLINE, SERVICE_OFFENCE]
+  TAX_COURT:
+    label: Pengadilan Pajak
+    domain_extensions: [TAX_ASSESSMENT_SKP, OBJECTION_DECISION, TAX_DISPUTE_AMOUNT]
+  COMMERCIAL_COMPETITION:
+    label: Pengadilan Niaga & Persaingan Usaha
+    domain_extensions: [INSOLVENCY_PKPU, IP_DISPUTE, COMPETITION_VIOLATION]
+  CONSTITUTIONAL_COURT:
+    label: Mahkamah Konstitusi (MKRI)
+    domain_extensions: [LEGAL_STANDING, CONSTITUTIONAL_BENCHMARK_UUD1945, STATUTORY_REVIEW]

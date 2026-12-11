@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/reasoning.schema.json",
+  "title": "Judicial Reasoning Annotation",
+  "type": "object",
+  "required": [
+    "reasoning_id",
+    "judgment_id",
+    "reasoning_type",
+    "issue_considered",
+    "courts_reasoning",
+    "source_evidence"
+  ],
+  "properties": {
+    "reasoning_id": {"type": "string", "minLength": 1},
+    "judgment_id": {"type": "string", "minLength": 1},
+    "reasoning_type": {
+      "type": "string",
+      "enum": [
+        "STATUTORY_APPLICATION", "EVIDENTIARY_EVALUATION", "FACTUAL_DETERMINATION",
+        "DOCTRINAL_INTERPRETATION", "PRECEDENT_APPLICATION", "PROCEDURAL_ASSESSMENT",
+        "PROPORTIONALITY_BALANCING", "CONSTITUTIONAL_REVIEW", "OTHER_REASONING"
+      ]
+    },
+    "issue_considered": {"type": "string", "minLength": 1},
+    "applicable_legal_rule": {"type": ["string", "null"]},
+    "relevant_facts": {"type": "array", "items": {"type": "string"}},
+    "evidence_considered": {"type": "array", "items": {"type": "string"}},
+    "legal_interpretation": {"type": ["string", "null"]},
+    "application_of_law": {"type": ["string", "null"]},
+    "courts_reasoning": {"type": "string", "minLength": 1},
+    "intermediate_conclusion": {"type": ["string", "null"]},
+    "final_conclusion": {"type": ["string", "null"]},
+    "consideration_category": {
+      "type": ["string", "null"],
+      "enum": [
+        "PROCEDURAL", "SUBSTANTIVE_LEGAL", "EVIDENTIARY", "INTERPRETATIVE",
+        "PUBLIC_INTEREST", "PROPORTIONALITY", "INSTITUTIONAL", "OTHER_EXPRESS", null
+      ]
+    },
+    "source_evidence": {"type": "array", "minItems": 1}
+  }
+}

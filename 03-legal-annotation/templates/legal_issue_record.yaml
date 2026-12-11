@@ -1,0 +1,11 @@
+issue_id: "SYNTHETIC-ISS-001"
+judgment_id: "SYNTHETIC-JDG-001"
+issue_category: "BREACH_OF_OBLIGATION"
+issue_statement: "Whether the synthetic respondent breached the contractual delivery obligation."
+raised_by: "CLAIMANT"
+court_addressed: true
+source_evidence:
+  - document_id: "SYNTHETIC-DOC-001"
+    section_label: "PERTIMBANGAN HUKUM"
+    source_text: "Synthetic issue passage"
+    verification_status: "UNVERIFIED_SYNTHETIC"

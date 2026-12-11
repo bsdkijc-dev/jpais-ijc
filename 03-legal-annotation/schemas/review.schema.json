@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/review.schema.json",
+  "title": "Human Review Decision Record",
+  "type": "object",
+  "required": [
+    "review_id",
+    "annotation_id",
+    "reviewer_id",
+    "reviewer_role",
+    "decision_action",
+    "resulting_status",
+    "review_rationale",
+    "reviewed_at"
+  ],
+  "properties": {
+    "review_id": {"type": "string", "minLength": 1},
+    "annotation_id": {"type": "string", "minLength": 1},
+    "reviewer_id": {"type": "string", "minLength": 1},
+    "reviewer_role": {
+      "type": "string",
+      "enum": ["LEGAL_ANNOTATOR", "SENIOR_REVIEWER", "ADJUDICATOR", "DOMAIN_EXPERT"]
+    },
+    "decision_action": {
+      "type": "string",
+      "enum": [
+        "CONFIRM",
+        "CORRECT",
+        "REJECT",
+        "MARK_SOURCE_INSUFFICIENT",
+        "FLAG_AMBIGUITY",
+        "ADD_MISSING_EVIDENCE",
+        "REQUEST_SECOND_REVIEW",
+        "ESCALATE_DISAGREEMENT"
+      ]
+    },
+    "resulting_status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "VERIFIED_WITH_CORRECTIONS",
+        "REJECTED",
+        "INCOMPLETE",
+        "DISPUTED",
+        "PENDING_HUMAN_REVIEW"
+      ]
+    },
+    "review_rationale": {"type": "string", "minLength": 1},
+    "corrected_content": {"type": ["object", "null"]},
+    "reviewed_at": {"type": "string", "minLength": 1}
+  }
+}

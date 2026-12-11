@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/legal_issue.schema.json",
+  "title": "Legal Issue Annotation",
+  "type": "object",
+  "required": ["issue_id", "judgment_id", "issue_category", "issue_statement", "source_evidence"],
+  "properties": {
+    "issue_id": {"type": "string", "minLength": 1},
+    "judgment_id": {"type": "string", "minLength": 1},
+    "issue_category": {
+      "type": "string",
+      "enum": [
+        "JURISDICTION", "STANDING", "ADMISSIBILITY", "PROCEDURAL_LEGALITY",
+        "STATUTORY_INTERPRETATION", "ELEMENTS_OF_OFFENCE", "CONTRACT_FORMATION",
+        "BREACH_OF_OBLIGATION", "CAUSATION", "LIABILITY", "DAMAGES",
+        "ADMINISTRATIVE_LEGALITY", "RELIGIOUS_FAMILY_LAW", "CONSTITUTIONAL_ISSUE",
+        "TAXATION", "COMPETITION_COMMERCIAL", "OTHER"
+      ]
+    },
+    "issue_statement": {"type": "string", "minLength": 1},
+    "raised_by": {"type": ["string", "null"]},
+    "court_addressed": {"type": "boolean"},
+    "source_evidence": {"type": "array", "minItems": 1}
+  }
+}

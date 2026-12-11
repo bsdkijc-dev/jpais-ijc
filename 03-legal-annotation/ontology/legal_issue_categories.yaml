@@ -1,0 +1,21 @@
+version: "1.0"
+description: Controlled vocabulary for legal issue categories across Indonesian judicial domains.
+
+issue_categories:
+  - JURISDICTION
+  - STANDING
+  - ADMISSIBILITY
+  - PROCEDURAL_LEGALITY
+  - STATUTORY_INTERPRETATION
+  - ELEMENTS_OF_OFFENCE
+  - CONTRACT_FORMATION
+  - BREACH_OF_OBLIGATION
+  - CAUSATION
+  - LIABILITY
+  - DAMAGES
+  - ADMINISTRATIVE_LEGALITY
+  - RELIGIOUS_FAMILY_LAW
+  - CONSTITUTIONAL_ISSUE
+  - TAXATION
+  - COMPETITION_COMMERCIAL
+  - OTHER

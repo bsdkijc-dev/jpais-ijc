@@ -1,0 +1,15 @@
+version: "1.0"
+description: Controlled relationship types for downstream Legal Knowledge Graph (06-legal-knowledge-graph).
+
+relationship_types:
+  - RAISED_BY_PARTY
+  - SUPPORTED_BY_PASSAGE
+  - CONTESTED_BY_PARTY
+  - ADDRESSED_BY_REASONING
+  - APPLIES_LEGAL_RULE
+  - MENTIONS_LEGAL_RULE
+  - EVALUATES_EVIDENCE
+  - ESTABLISHES_FACT
+  - LEADS_TO_CONCLUSION
+  - RESULTS_IN_DISPOSITION
+  - CITES_PRECEDENT

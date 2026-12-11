@@ -1,0 +1,15 @@
+passage_id: "SYNTHETIC-PSG-001"
+document_id: "SYNTHETIC-DOC-001"
+judgment_id: "SYNTHETIC-JDG-001"
+page_number: 1
+section_label: "DUDUK PERKARA"
+paragraph_identifier: "p-1"
+start_character: 0
+end_character: 35
+source_text: "Synthetic passage text for template"
+source_text_hash: "0000000000000000000000000000000000000000000000000000000000000000"
+passage_type: "PARTY_ALLEGATION"
+extraction_method: "SEGMENTER_V1"
+ocr_status: "NATIVE_TEXT"
+ocr_uncertainty_note: null
+verification_status: "UNVERIFIED_SYNTHETIC"

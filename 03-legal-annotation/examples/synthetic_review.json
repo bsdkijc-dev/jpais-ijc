@@ -1,0 +1,11 @@
+{
+  "review_id": "SYNTHETIC-REV-001",
+  "annotation_id": "SYNTHETIC-ANN-001",
+  "reviewer_id": "REV-HUMAN-01",
+  "reviewer_role": "LEGAL_ANNOTATOR",
+  "decision_action": "CONFIRM",
+  "resulting_status": "VERIFIED",
+  "review_rationale": "Synthetic verification: source passage matches verbatim and label is accurate.",
+  "corrected_content": null,
+  "reviewed_at": "2026-12-11T00:05:00Z"
+}

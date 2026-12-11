@@ -1,0 +1,8 @@
+adjudication_id: "SYNTHETIC-ADJ-001"
+discrepancy_id: "SYNTHETIC-DISC-001"
+annotation_id: "SYNTHETIC-ANN-001"
+adjudicator_id: "ADJ-SENIOR-01"
+resolved_status: "VERIFIED_WITH_CORRECTIONS"
+final_semantic_category: "PARTY_ALLEGATION"
+adjudication_rationale: "Passage appears under Duduk Perkara as Claimant's assertion, not a court finding."
+adjudicated_at: "2026-12-11T00:00:00Z"

@@ -1,0 +1,20 @@
+reasoning_id: "SYNTHETIC-RSN-001"
+judgment_id: "SYNTHETIC-JDG-001"
+reasoning_type: "STATUTORY_APPLICATION"
+issue_considered: "Breach of contractual obligation"
+applicable_legal_rule: "Pasal 1243 KUHPerdata (Synthetic Reference)"
+relevant_facts:
+  - "Synthetic delivery deadline expired without performance."
+evidence_considered:
+  - "Bukti P-1 (Synthetic Contract)"
+legal_interpretation: "Failure to perform within the agreed term constitutes default."
+application_of_law: "The court applies Pasal 1243 KUHPerdata to the established delay."
+courts_reasoning: "Menimbang bahwa Tergugat telah lalai memenuhi prestasi."
+intermediate_conclusion: "Breach of contract is established."
+final_conclusion: "Claimant's primary claim is granted."
+consideration_category: "SUBSTANTIVE_LEGAL"
+source_evidence:
+  - document_id: "SYNTHETIC-DOC-001"
+    section_label: "PERTIMBANGAN HUKUM"
+    source_text: "Menimbang bahwa Tergugat telah lalai memenuhi prestasi."
+    verification_status: "UNVERIFIED_SYNTHETIC"

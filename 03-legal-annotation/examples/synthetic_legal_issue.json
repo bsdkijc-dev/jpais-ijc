@@ -1,0 +1,17 @@
+{
+  "issue_id": "SYNTHETIC-ISS-001",
+  "judgment_id": "SYNTHETIC-JDG-001",
+  "issue_category": "BREACH_OF_OBLIGATION",
+  "issue_statement": "Synthetic issue: whether delivery delay constitutes wanprestasi under synthetic contract.",
+  "raised_by": "CLAIMANT",
+  "court_addressed": true,
+  "source_evidence": [
+    {
+      "document_id": "SYNTHETIC-DOC-001",
+      "page_number": 2,
+      "section_label": "PERTIMBANGAN HUKUM",
+      "source_text": "Menimbang, bahwa pokok sengketa adalah keterlambatan penyerahan barang.",
+      "verification_status": "UNVERIFIED_SYNTHETIC"
+    }
+  ]
+}

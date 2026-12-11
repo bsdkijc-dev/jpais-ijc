@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/evidence.schema.json",
+  "title": "Evidence Annotation",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "judgment_id",
+    "evidence_type",
+    "evidence_description",
+    "judicial_treatment",
+    "source_evidence"
+  ],
+  "properties": {
+    "evidence_id": {"type": "string", "minLength": 1},
+    "judgment_id": {"type": "string", "minLength": 1},
+    "evidence_type": {
+      "type": "string",
+      "enum": [
+        "DOCUMENTARY_EVIDENCE", "WITNESS_TESTIMONY", "EXPERT_TESTIMONY",
+        "PHYSICAL_EVIDENCE", "ELECTRONIC_EVIDENCE", "ADMISSION",
+        "CIRCUMSTANTIAL_EVIDENCE", "OTHER_EVIDENCE"
+      ]
+    },
+    "evidence_description": {"type": "string", "minLength": 1},
+    "proposing_party": {"type": ["string", "null"]},
+    "judicial_treatment": {
+      "type": "string",
+      "enum": ["ADMITTED", "REJECTED", "CONSIDERED", "NOT_ASSESSED", "LIMITED_WEIGHT"]
+    },
+    "evidentiary_relevance": {"type": ["string", "null"]},
+    "verification_status": {"type": "string", "minLength": 1},
+    "source_evidence": {"type": "array", "minItems": 1}
+  }
+}

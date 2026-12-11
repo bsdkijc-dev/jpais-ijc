@@ -1,0 +1,19 @@
+version: "1.0"
+description: Controlled vocabulary for evidentiary material and judicial treatment.
+
+evidence_types:
+  - DOCUMENTARY_EVIDENCE
+  - WITNESS_TESTIMONY
+  - EXPERT_TESTIMONY
+  - PHYSICAL_EVIDENCE
+  - ELECTRONIC_EVIDENCE
+  - ADMISSION
+  - CIRCUMSTANTIAL_EVIDENCE
+  - OTHER_EVIDENCE
+
+judicial_treatment_statuses:
+  - ADMITTED
+  - REJECTED
+  - CONSIDERED
+  - NOT_ASSESSED
+  - LIMITED_WEIGHT

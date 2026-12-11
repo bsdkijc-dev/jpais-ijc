@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/passage.schema.json",
+  "title": "Source Passage Record",
+  "type": "object",
+  "required": [
+    "passage_id",
+    "document_id",
+    "judgment_id",
+    "section_label",
+    "start_character",
+    "end_character",
+    "source_text",
+    "source_text_hash",
+    "passage_type",
+    "extraction_method",
+    "verification_status"
+  ],
+  "properties": {
+    "passage_id": {"type": "string", "minLength": 1},
+    "document_id": {"type": "string", "minLength": 1},
+    "judgment_id": {"type": "string", "minLength": 1},
+    "page_number": {"type": ["integer", "null"], "minimum": 1},
+    "section_label": {"type": "string", "minLength": 1},
+    "paragraph_identifier": {"type": ["string", "null"]},
+    "start_character": {"type": "integer", "minimum": 0},
+    "end_character": {"type": "integer", "minimum": 0},
+    "source_text": {"type": "string", "minLength": 1},
+    "source_text_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "passage_type": {"type": "string", "minLength": 1},
+    "extraction_method": {"type": "string", "minLength": 1},
+    "ocr_status": {"type": "string", "enum": ["NATIVE_TEXT", "OCR_DERIVED", "UNKNOWN"]},
+    "ocr_uncertainty_note": {"type": ["string", "null"]},
+    "verification_status": {"type": "string", "minLength": 1}
+  }
+}

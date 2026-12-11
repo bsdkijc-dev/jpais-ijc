@@ -1,0 +1,24 @@
+{
+  "reasoning_id": "SYNTHETIC-RSN-001",
+  "judgment_id": "SYNTHETIC-JDG-001",
+  "reasoning_type": "STATUTORY_APPLICATION",
+  "issue_considered": "Contractual breach (wanprestasi)",
+  "applicable_legal_rule": "Pasal 1243 KUHPerdata",
+  "relevant_facts": ["Delivery date passed without performance (synthetic)."],
+  "evidence_considered": ["Bukti P-1: Synthetic Supply Agreement"],
+  "legal_interpretation": "Unexcused non-performance after notice establishes default.",
+  "application_of_law": "Court applies Pasal 1243 KUHPerdata to established delay.",
+  "courts_reasoning": "Menimbang, bahwa Tergugat telah menerima somasi namun tetap tidak menyerahkan barang.",
+  "intermediate_conclusion": "Tergugat dinyatakan wanprestasi.",
+  "final_conclusion": "Gugatan Penggugat dikabulkan sebagian.",
+  "consideration_category": "SUBSTANTIVE_LEGAL",
+  "source_evidence": [
+    {
+      "document_id": "SYNTHETIC-DOC-001",
+      "page_number": 3,
+      "section_label": "PERTIMBANGAN HUKUM",
+      "source_text": "Menimbang, bahwa Tergugat telah menerima somasi namun tetap tidak menyerahkan barang.",
+      "verification_status": "UNVERIFIED_SYNTHETIC"
+    }
+  ]
+}

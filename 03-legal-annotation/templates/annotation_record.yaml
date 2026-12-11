@@ -1,0 +1,31 @@
+annotation_id: "SYNTHETIC-ANN-001"
+judgment_id: "SYNTHETIC-JDG-001"
+schema_version: "1.0"
+annotation_version: 1
+jurisdiction_domain: "GENERAL_CIVIL"
+annotation_type: "LEGAL_ISSUE"
+classification: "S0_SYNTHETIC"
+content:
+  label: "BREACH_OF_OBLIGATION"
+  description: "Synthetic demonstration only"
+source_evidence:
+  - document_id: "SYNTHETIC-DOC-001"
+    judgment_id: "SYNTHETIC-JDG-001"
+    page_number: 1
+    section_label: "PERTIMBANGAN HUKUM"
+    paragraph_identifier: "p-1"
+    start_character: 0
+    end_character: 42
+    source_text: "Synthetic source passage for template only"
+    source_text_hash: "0000000000000000000000000000000000000000000000000000000000000000"
+    passage_type: "JUDICIAL_CONSIDERATION"
+    extraction_method: "RULE_BASED_V1"
+    ocr_status: "NATIVE_TEXT"
+    verification_status: "UNVERIFIED_SYNTHETIC"
+origin: "RULE_BASED_EXTRACTED"
+confidence: 0.75
+confidence_level: "MODERATE"
+confidence_basis: "Exact section header and legal issue cue match"
+review_status: "PENDING_HUMAN_REVIEW"
+reviewer_decision: null
+created_at: "2026-12-11T00:00:00Z"
