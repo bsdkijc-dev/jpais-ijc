@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/concept.schema.json",
+  "title": "JPAIS-IJC Legal Taxonomy Concept",
+  "type": "object",
+  "required": [
+    "concept_id",
+    "scheme_id",
+    "preferred_label_id",
+    "preferred_label",
+    "alternative_labels",
+    "definition",
+    "scope_note",
+    "domain",
+    "concept_type",
+    "broader_concept_ids",
+    "narrower_concept_ids",
+    "related_concept_ids",
+    "source_references",
+    "legal_provision_references",
+    "language",
+    "taxonomy_version",
+    "status",
+    "review_status",
+    "created_at",
+    "updated_at",
+    "provenance"
+  ],
+  "properties": {
+    "concept_id": {
+      "type": "string",
+      "pattern": "^JPAIS-TAX-[0-9]{6}$"
+    },
+    "scheme_id": {
+      "type": "string",
+      "pattern": "^JPAIS-SCHEME-[A-Z0-9-]+$"
+    },
+    "preferred_label_id": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 10
+    },
+    "preferred_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "english_label": {
+      "type": ["string", "null"]
+    },
+    "alternative_labels": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "definition": {
+      "type": "string"
+    },
+    "scope_note": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "concept_type": {
+      "type": "string",
+      "enum": [
+        "LEGAL_DOMAIN",
+        "CASE_TYPE",
+        "LEGAL_ISSUE",
+        "LEGAL_PRINCIPLE",
+        "LEGISLATION_INSTRUMENT",
+        "LEGAL_PROVISION",
+        "PROCEDURAL_STAGE",
+        "EVIDENCE_TYPE",
+        "JUDICIAL_REASONING",
+        "REMEDY_OUTCOME",
+        "COURT_JURISDICTION",
+        "SYNTHETIC_EXAMPLE"
+      ]
+    },
+    "broader_concept_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^JPAIS-TAX-[0-9]{6}$" }
+    },
+    "narrower_concept_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^JPAIS-TAX-[0-9]{6}$" }
+    },
+    "related_concept_ids": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^JPAIS-TAX-[0-9]{6}$" }
+    },
+    "source_references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "legal_provision_references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "language": {
+      "type": "string",
+      "enum": ["id", "en"]
+    },
+    "valid_from": {
+      "type": ["string", "null"]
+    },
+    "valid_until": {
+      "type": ["string", "null"]
+    },
+    "taxonomy_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "PROPOSED",
+        "UNDER_REVIEW",
+        "APPROVED",
+        "ACTIVE",
+        "SUPERSEDED",
+        "DEPRECATED",
+        "WITHDRAWN"
+      ]
+    },
+    "confidence": {
+      "type": ["number", "null"],
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "PENDING_HUMAN_REVIEW",
+        "NEEDS_LEGAL_REVIEW",
+        "APPROVED_BY_HUMAN",
+        "REJECTED",
+        "UNCLASSIFIED",
+        "UNMAPPED"
+      ]
+    },
+    "is_synthetic": {
+      "type": "boolean"
+    },
+    "synthetic_notice": {
+      "type": ["string", "null"]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "verification_status"],
+        "properties": {
+          "source_id": { "type": "string" },
+          "verification_status": {
+            "type": "string",
+            "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC"]
+          },
+          "recorded_by": { "type": "string" },
+          "recorded_at": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+scheme_id: JPAIS-SCHEME-PROCEDURAL-STAGE
+dimension_code: F
+preferred_label: Tahap Beracara
+english_label: Procedural Stages
+description: Jurisdiction-specific procedural stages from investigation through execution.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

@@ -1,0 +1,1262 @@
+taxonomy_version: 1.0.0
+concepts:
+- concept_id: JPAIS-TAX-000001
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Pidana
+  english_label: Criminal Law
+  alternative_labels:
+  - Pidana
+  definition: Bidang hukum yang mengatur perbuatan yang dilarang undang-undang dengan
+    ancaman sanksi pidana.
+  scope_note: Distinguished from criminal case types and criminal procedural stages.
+  domain: criminal
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids:
+  - JPAIS-TAX-000010
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000002
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Perdata
+  english_label: Civil Law
+  alternative_labels:
+  - Perdata
+  definition: Bidang hukum yang mengatur hubungan hukum keperdataan antar subjek hukum.
+  scope_note: Covers obligations, property, family (general), and civil liability.
+  domain: civil
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000003
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Peradilan Agama
+  english_label: Religious Court Law
+  alternative_labels:
+  - Peradilan Agama
+  definition: Bidang hukum dalam kewenangan Peradilan Agama bagi warga beragama Islam.
+  scope_note: Bounded by UU Peradilan Agama.
+  domain: religious
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0006
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0006
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000004
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Tata Usaha Negara
+  english_label: Administrative Law
+  alternative_labels:
+  - Hukum Administrasi Negara
+  - TUN
+  definition: Bidang hukum yang mengatur sengketa keputusan dan tindakan administrasi
+    pemerintahan.
+  scope_note: Covers KTUN disputes.
+  domain: administrative
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0005
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0005
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000005
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Militer
+  english_label: Military Law
+  alternative_labels:
+  - Peradilan Militer
+  definition: Bidang hukum pidana dan tata usaha militer dalam lingkungan Peradilan
+    Militer.
+  scope_note: Applies to military personnel under statutory jurisdiction.
+  domain: military
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000006
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Pajak
+  english_label: Tax Law
+  alternative_labels:
+  - Perpajakan
+  definition: Bidang hukum yang mengatur sengketa perpajakan dan kepabeanan.
+  scope_note: Requires further statutory subdomain verification.
+  domain: tax
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000007
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Niaga
+  english_label: Commercial Law
+  alternative_labels:
+  - Kepailitan dan Niaga
+  definition: Bidang hukum kepailitan, PKPU, dan hak kekayaan intelektual pada Pengadilan
+    Niaga.
+  scope_note: Specialised commercial domain.
+  domain: commercial
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000008
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Persaingan Usaha
+  english_label: Competition Law
+  alternative_labels:
+  - Anti Monopoli
+  definition: Bidang hukum mengenai larangan praktik monopoli dan persaingan usaha
+    tidak sehat.
+  scope_note: Covers KPPU objection and cassation disputes.
+  domain: competition
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000009
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Tata Negara
+  english_label: Constitutional Law
+  alternative_labels:
+  - Konstitusi
+  definition: Bidang hukum yang mengatur pengujian undang-undang dan sengketa kewenangan
+    konstitusional.
+  scope_note: Covers Constitutional Court jurisdiction.
+  domain: constitutional
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0001
+  - JPAIS-SRC-0008
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0001
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+  - source_id: JPAIS-SRC-0008
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000010
+  scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+  preferred_label_id: id
+  preferred_label: Hukum Pidana Khusus
+  english_label: Special Criminal Law
+  alternative_labels:
+  - Pidana Khusus
+  - Pidsus
+  definition: Subbidang hukum pidana di luar kodifikasi umum KUHP dengan ketentuan
+    acara atau materiil khusus.
+  scope_note: Narrower concept under Hukum Pidana.
+  domain: criminal
+  concept_type: LEGAL_DOMAIN
+  broader_concept_ids:
+  - JPAIS-TAX-000001
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000011
+  scheme_id: JPAIS-SCHEME-CASE-TYPE
+  preferred_label_id: id
+  preferred_label: Perkara Pidana Biasa
+  english_label: Ordinary Criminal Case
+  alternative_labels:
+  - Pidana Biasa
+  definition: Klasifikasi perkara pidana pemeriksaan acara biasa pada peradilan umum.
+  scope_note: Original court case classification; distinct from Hukum Pidana domain.
+  domain: criminal
+  concept_type: CASE_TYPE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000001
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000012
+  scheme_id: JPAIS-SCHEME-CASE-TYPE
+  preferred_label_id: id
+  preferred_label: Perkara Perdata Gugatan
+  english_label: Civil Contentious Lawsuit
+  alternative_labels:
+  - Gugatan Perdata
+  definition: Klasifikasi perkara perdata yang mengandung sengketa antar pihak (contentiosa).
+  scope_note: Distinct from permohonan (voluntair).
+  domain: civil
+  concept_type: CASE_TYPE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000002
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000013
+  scheme_id: JPAIS-SCHEME-CASE-TYPE
+  preferred_label_id: id
+  preferred_label: Perkara Tata Usaha Negara
+  english_label: Administrative Dispute Case
+  alternative_labels:
+  - Sengketa TUN
+  definition: Klasifikasi perkara sengketa keputusan tata usaha negara pada Pengadilan
+    TUN.
+  scope_note: Court-specific case classification.
+  domain: administrative
+  concept_type: CASE_TYPE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000004
+  source_references:
+  - JPAIS-SRC-0005
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0005
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000014
+  scheme_id: JPAIS-SCHEME-LEGAL-ISSUE
+  preferred_label_id: id
+  preferred_label: Kompetensi Absolut
+  english_label: Absolute Subject-Matter Jurisdiction
+  alternative_labels:
+  - Kewenangan Mengadili Absolut
+  definition: Isu hukum mengenai kewenangan lingkungan peradilan untuk memeriksa jenis
+    perkara tertentu.
+  scope_note: Jurisdictional legal issue applicable across all court branches.
+  domain: general
+  concept_type: LEGAL_ISSUE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000015
+  scheme_id: JPAIS-SCHEME-LEGAL-ISSUE
+  preferred_label_id: id
+  preferred_label: Wanprestasi
+  english_label: Breach of Contract
+  alternative_labels:
+  - Ingkar Janji
+  definition: Isu hukum substantif mengenai tidak dipenuhinya prestasi berdasarkan
+    perjanjian yang sah.
+  scope_note: Substantive civil law issue.
+  domain: civil
+  concept_type: LEGAL_ISSUE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000002
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000016
+  scheme_id: JPAIS-SCHEME-LEGAL-ISSUE
+  preferred_label_id: id
+  preferred_label: Perbuatan Melawan Hukum
+  english_label: Unlawful Act (Tort)
+  alternative_labels:
+  - PMH
+  - Onrechtmatige Daad
+  definition: Isu hukum substantif mengenai perbuatan melanggar hukum yang menimbulkan
+    kerugian bagi pihak lain.
+  scope_note: Covers civil PMH and administrative PMH context.
+  domain: civil
+  concept_type: LEGAL_ISSUE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000002
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000017
+  scheme_id: JPAIS-SCHEME-LEGAL-PRINCIPLE
+  preferred_label_id: id
+  preferred_label: Asas Praduga Tak Bersalah
+  english_label: Presumption of Innocence
+  alternative_labels:
+  - Presumption of Innocence
+  definition: Asas hukum bahwa setiap orang yang disangka atau didakwa wajib dianggap
+    tidak bersalah sebelum ada putusan berkekuatan hukum tetap.
+  scope_note: Foundational criminal procedural principle.
+  domain: criminal
+  concept_type: LEGAL_PRINCIPLE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000018
+  scheme_id: JPAIS-SCHEME-LEGAL-PRINCIPLE
+  preferred_label_id: id
+  preferred_label: Asas Kepastian Hukum
+  english_label: Principle of Legal Certainty
+  alternative_labels:
+  - Rechtszekerheid
+  definition: Asas hukum umum yang menghendaki kejelasan, konsistensi, dan prediktabilitas
+    norma serta putusan.
+  scope_note: General legal principle across domains.
+  domain: general
+  concept_type: LEGAL_PRINCIPLE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0001
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0001
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000019
+  scheme_id: JPAIS-SCHEME-LEGISLATION
+  preferred_label_id: id
+  preferred_label: Undang-Undang
+  english_label: Statute / Act
+  alternative_labels:
+  - UU
+  definition: Instrumen peraturan perundang-undangan yang dibentuk Dewan Perwakilan
+    Rakyat dengan persetujuan bersama Presiden.
+  scope_note: Instrument category; distinct from individual statutory articles.
+  domain: general
+  concept_type: LEGISLATION_INSTRUMENT
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0001
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0001
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000020
+  scheme_id: JPAIS-SCHEME-LEGISLATION
+  preferred_label_id: id
+  preferred_label: Peraturan Mahkamah Agung
+  english_label: Supreme Court Regulation
+  alternative_labels:
+  - PERMA
+  definition: Instrumen peraturan yang ditetapkan oleh Mahkamah Agung RI untuk mengisi
+    kekosongan hukum acara atau tata laksana peradilan.
+  scope_note: Supreme Court regulatory instrument.
+  domain: general
+  concept_type: LEGISLATION_INSTRUMENT
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0007
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0007
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000021
+  scheme_id: JPAIS-SCHEME-PROCEDURAL-STAGE
+  preferred_label_id: id
+  preferred_label: Pemeriksaan Tingkat Pertama
+  english_label: First-Instance Proceedings
+  alternative_labels:
+  - Tingkat Pertama
+  definition: Tahap pemeriksaan dan pemutusan perkara pada pengadilan tingkat pertama.
+  scope_note: Applies across General, Religious, Administrative, and Military courts.
+  domain: general
+  concept_type: PROCEDURAL_STAGE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000022
+  scheme_id: JPAIS-SCHEME-PROCEDURAL-STAGE
+  preferred_label_id: id
+  preferred_label: Pemeriksaan Tingkat Banding
+  english_label: Appellate Proceedings
+  alternative_labels:
+  - Banding
+  definition: Tahap upaya hukum biasa pada pengadilan tingkat banding.
+  scope_note: Appellate review stage.
+  domain: general
+  concept_type: PROCEDURAL_STAGE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000023
+  scheme_id: JPAIS-SCHEME-PROCEDURAL-STAGE
+  preferred_label_id: id
+  preferred_label: Pemeriksaan Kasasi
+  english_label: Cassation Proceedings
+  alternative_labels:
+  - Kasasi
+  definition: Tahap upaya hukum kasasi pada Mahkamah Agung RI atas putusan pengadilan
+    tingkat banding.
+  scope_note: Cassation focuses on application of law and jurisdiction.
+  domain: general
+  concept_type: PROCEDURAL_STAGE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0007
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0007
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000024
+  scheme_id: JPAIS-SCHEME-PROCEDURAL-STAGE
+  preferred_label_id: id
+  preferred_label: Peninjauan Kembali
+  english_label: Judicial Review (PK)
+  alternative_labels:
+  - PK
+  definition: Tahap upaya hukum luar biasa terhadap putusan pengadilan yang telah
+    berkekuatan hukum tetap.
+  scope_note: Extraordinary remedy stage before Mahkamah Agung RI.
+  domain: general
+  concept_type: PROCEDURAL_STAGE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0007
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0007
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000025
+  scheme_id: JPAIS-SCHEME-EVIDENCE-TYPE
+  preferred_label_id: id
+  preferred_label: Alat Bukti Sah
+  english_label: Legally Recognized Evidence
+  alternative_labels:
+  - Alat Bukti
+  definition: Kategori umum alat bukti yang diakui dalam hukum acara Indonesia.
+  scope_note: Presence of evidence in a judgment does not automatically imply judicial
+    acceptance of its probative weight.
+  domain: general
+  concept_type: EVIDENCE_TYPE
+  broader_concept_ids: []
+  narrower_concept_ids:
+  - JPAIS-TAX-000026
+  - JPAIS-TAX-000027
+  - JPAIS-TAX-000028
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000026
+  scheme_id: JPAIS-SCHEME-EVIDENCE-TYPE
+  preferred_label_id: id
+  preferred_label: Keterangan Saksi
+  english_label: Witness Testimony
+  alternative_labels:
+  - Saksi
+  definition: Alat bukti berupa keterangan mengenai peristiwa yang dilihat, didengar,
+    atau dialami sendiri oleh saksi.
+  scope_note: Narrower evidence category under Alat Bukti Sah.
+  domain: general
+  concept_type: EVIDENCE_TYPE
+  broader_concept_ids:
+  - JPAIS-TAX-000025
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000027
+  scheme_id: JPAIS-SCHEME-EVIDENCE-TYPE
+  preferred_label_id: id
+  preferred_label: Alat Bukti Surat
+  english_label: Documentary Evidence
+  alternative_labels:
+  - Bukti Surat
+  - Dokumen
+  definition: Alat bukti berupa tulisan atau akta yang memuat keterangan untuk pembuktian
+    di persidangan.
+  scope_note: Narrower evidence category under Alat Bukti Sah.
+  domain: general
+  concept_type: EVIDENCE_TYPE
+  broader_concept_ids:
+  - JPAIS-TAX-000025
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000028
+  scheme_id: JPAIS-SCHEME-EVIDENCE-TYPE
+  preferred_label_id: id
+  preferred_label: Keterangan Ahli
+  english_label: Expert Testimony
+  alternative_labels:
+  - Ahli
+  definition: Alat bukti berupa pendapat pihak yang memiliki keahlian khusus mengenai
+    hal yang diperlukan dalam pemeriksaan perkara.
+  scope_note: Narrower evidence category under Alat Bukti Sah.
+  domain: general
+  concept_type: EVIDENCE_TYPE
+  broader_concept_ids:
+  - JPAIS-TAX-000025
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000029
+  scheme_id: JPAIS-SCHEME-JUDICIAL-REASONING
+  preferred_label_id: id
+  preferred_label: Penilaian Alat Bukti
+  english_label: Evidentiary Assessment
+  alternative_labels:
+  - Pertimbangan Pembuktian
+  definition: Kategori pertimbangan hukum hakim dalam menilai keterpenuhan dan kekuatan
+    pembuktian alat bukti.
+  scope_note: Reasoning pattern distinct from evidence type itself.
+  domain: general
+  concept_type: JUDICIAL_REASONING
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000025
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000030
+  scheme_id: JPAIS-SCHEME-JUDICIAL-REASONING
+  preferred_label_id: id
+  preferred_label: Penafsiran Undang-Undang
+  english_label: Statutory Interpretation
+  alternative_labels:
+  - Interpretasi Hukum
+  definition: Kategori pertimbangan hukum hakim dalam menafsirkan makna dan cakupan
+    norma peraturan perundang-undangan.
+  scope_note: Reasoning pattern.
+  domain: general
+  concept_type: JUDICIAL_REASONING
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000031
+  scheme_id: JPAIS-SCHEME-REMEDY-OUTCOME
+  preferred_label_id: id
+  preferred_label: Putusan Bebas
+  english_label: Acquittal (Vrijspraak)
+  alternative_labels:
+  - Vrijspraak
+  definition: Putusan pidana apabila kesalahan terdakwa atas perbuatan yang didakwakan
+    tidak terbukti secara sah dan meyakinkan.
+  scope_note: Substantive criminal outcome; distinct from Putusan Lepas (Ontslag).
+  domain: criminal
+  concept_type: REMEDY_OUTCOME
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000001
+  source_references:
+  - JPAIS-SRC-0003
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0003
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000032
+  scheme_id: JPAIS-SCHEME-REMEDY-OUTCOME
+  preferred_label_id: id
+  preferred_label: Ganti Kerugian
+  english_label: Damages / Compensation
+  alternative_labels:
+  - Ganti Rugi
+  definition: Pemulihan perdata atau administratif berupa pembayaran kompensasi atas
+    kerugian yang terbukti.
+  scope_note: Remedy distinct from liability determination.
+  domain: civil
+  concept_type: REMEDY_OUTCOME
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids:
+  - JPAIS-TAX-000002
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000033
+  scheme_id: JPAIS-SCHEME-REMEDY-OUTCOME
+  preferred_label_id: id
+  preferred_label: Gugatan Tidak Dapat Diterima
+  english_label: Claim Inadmissible (Niet Ontvankelijke Verklaard)
+  alternative_labels:
+  - 'NO'
+  - Niet Ontvankelijke Verklaard
+  definition: Putusan akhir yang menyatakan gugatan tidak dapat diterima karena cacat
+    formil atau syarat prosedural.
+  scope_note: Procedural disposition; distinct from substantive dismissal (ditolak).
+  domain: civil
+  concept_type: REMEDY_OUTCOME
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0004
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0004
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000034
+  scheme_id: JPAIS-SCHEME-COURT-JURISDICTION
+  preferred_label_id: id
+  preferred_label: Mahkamah Agung Republik Indonesia
+  english_label: Supreme Court of the Republic of Indonesia
+  alternative_labels:
+  - MA RI
+  - Mahkamah Agung
+  definition: Pengadilan negara tertinggi dari semua lingkungan peradilan di Indonesia.
+  scope_note: Apex court in the Supreme Court hierarchy.
+  domain: general
+  concept_type: COURT_JURISDICTION
+  broader_concept_ids: []
+  narrower_concept_ids:
+  - JPAIS-TAX-000035
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0001
+  - JPAIS-SRC-0007
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0001
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+  - source_id: JPAIS-SRC-0007
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000035
+  scheme_id: JPAIS-SCHEME-COURT-JURISDICTION
+  preferred_label_id: id
+  preferred_label: Pengadilan Tinggi
+  english_label: High Court (Appellate)
+  alternative_labels:
+  - PT
+  definition: Pengadilan tingkat banding pada lingkungan Peradilan Umum.
+  scope_note: Appellate court under Mahkamah Agung RI.
+  domain: general
+  concept_type: COURT_JURISDICTION
+  broader_concept_ids:
+  - JPAIS-TAX-000034
+  narrower_concept_ids:
+  - JPAIS-TAX-000036
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-000036
+  scheme_id: JPAIS-SCHEME-COURT-JURISDICTION
+  preferred_label_id: id
+  preferred_label: Pengadilan Negeri
+  english_label: District Court (First Instance)
+  alternative_labels:
+  - PN
+  definition: Pengadilan tingkat pertama pada lingkungan Peradilan Umum.
+  scope_note: First-instance court under Pengadilan Tinggi.
+  domain: general
+  concept_type: COURT_JURISDICTION
+  broader_concept_ids:
+  - JPAIS-TAX-000035
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-0002
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: PROPOSED
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: false
+  synthetic_notice: null
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-0002
+    verification_status: UNVERIFIED
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'

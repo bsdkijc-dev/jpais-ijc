@@ -1,0 +1,30 @@
+domain_id: DOMAIN-MILITARY
+preferred_label: Hukum Militer
+english_label: Military Law
+alternative_labels: []
+definition: Hukum pidana militer dan tata usaha militer yang berlaku bagi prajurit
+  TNI dalam yurisdiksi peradilan militer.
+scope_boundaries: Bounded to military criminal and administrative jurisdiction; requires
+  verified statutory mapping.
+scope_note: Initial bounded domain module. Do not invent subdomains without verified
+  statutory basis.
+subdomain_hierarchy:
+- NEEDS_LEGAL_REVIEW
+controlled_concept_ids:
+- JPAIS-TAX-000005
+source_references:
+- JPAIS-SRC-0002
+related_legal_provisions: []
+related_annotation_categories:
+- UNMAPPED (03-legal-annotation not mounted)
+mapping_rules:
+- Preserve original Indonesian court terminology.
+- Never force uncertain legacy labels; tag AMBIGUOUS or UNMAPPED.
+validation_rules:
+- Must reference at least one source_id in sources/source-registry.yaml.
+- Cannot be promoted to ACTIVE without human legal review.
+known_gaps:
+- Detailed statutory subdomain breakdown pending offline verification of official
+  JDIH PDFs.
+- Annotation category links pending 03-legal-annotation/ mount.
+review_status: PENDING_HUMAN_REVIEW

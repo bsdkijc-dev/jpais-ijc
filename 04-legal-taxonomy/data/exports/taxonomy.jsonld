@@ -1,0 +1,1125 @@
+{
+  "@context": {
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "jpais": "https://jpais-ijc.local/taxonomy/"
+  },
+  "note": "SKOS-inspired JSON-LD export (not formally W3C SHACL-validated).",
+  "@graph": [
+    {
+      "@id": "jpais:JPAIS-TAX-000001",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Pidana",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum yang mengatur perbuatan yang dilarang undang-undang dengan ancaman sanksi pidana.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Distinguished from criminal case types and criminal procedural stages.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Pidana",
+          "@language": "id"
+        }
+      ],
+      "skos:narrower": [
+        {
+          "@id": "jpais:JPAIS-TAX-000010"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000002",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Perdata",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum yang mengatur hubungan hukum keperdataan antar subjek hukum.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Covers obligations, property, family (general), and civil liability.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Perdata",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000003",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Peradilan Agama",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum dalam kewenangan Peradilan Agama bagi warga beragama Islam.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Bounded by UU Peradilan Agama.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Peradilan Agama",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000004",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Tata Usaha Negara",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum yang mengatur sengketa keputusan dan tindakan administrasi pemerintahan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Covers KTUN disputes.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Hukum Administrasi Negara",
+          "@language": "id"
+        },
+        {
+          "@value": "TUN",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000005",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Militer",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum pidana dan tata usaha militer dalam lingkungan Peradilan Militer.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Applies to military personnel under statutory jurisdiction.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Peradilan Militer",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000006",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Pajak",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum yang mengatur sengketa perpajakan dan kepabeanan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Requires further statutory subdomain verification.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Perpajakan",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000007",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Niaga",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum kepailitan, PKPU, dan hak kekayaan intelektual pada Pengadilan Niaga.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Specialised commercial domain.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Kepailitan dan Niaga",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000008",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Persaingan Usaha",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum mengenai larangan praktik monopoli dan persaingan usaha tidak sehat.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Covers KPPU objection and cassation disputes.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Anti Monopoli",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000009",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Tata Negara",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Bidang hukum yang mengatur pengujian undang-undang dan sengketa kewenangan konstitusional.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Covers Constitutional Court jurisdiction.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Konstitusi",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000010",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-DOMAIN"
+      },
+      "skos:prefLabel": {
+        "@value": "Hukum Pidana Khusus",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Subbidang hukum pidana di luar kodifikasi umum KUHP dengan ketentuan acara atau materiil khusus.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Narrower concept under Hukum Pidana.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Pidana Khusus",
+          "@language": "id"
+        },
+        {
+          "@value": "Pidsus",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000001"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000011",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-CASE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Perkara Pidana Biasa",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Klasifikasi perkara pidana pemeriksaan acara biasa pada peradilan umum.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Original court case classification; distinct from Hukum Pidana domain.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Pidana Biasa",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000012",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-CASE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Perkara Perdata Gugatan",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Klasifikasi perkara perdata yang mengandung sengketa antar pihak (contentiosa).",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Distinct from permohonan (voluntair).",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Gugatan Perdata",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000013",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-CASE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Perkara Tata Usaha Negara",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Klasifikasi perkara sengketa keputusan tata usaha negara pada Pengadilan TUN.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Court-specific case classification.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Sengketa TUN",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000014",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-ISSUE"
+      },
+      "skos:prefLabel": {
+        "@value": "Kompetensi Absolut",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Isu hukum mengenai kewenangan lingkungan peradilan untuk memeriksa jenis perkara tertentu.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Jurisdictional legal issue applicable across all court branches.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Kewenangan Mengadili Absolut",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000015",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-ISSUE"
+      },
+      "skos:prefLabel": {
+        "@value": "Wanprestasi",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Isu hukum substantif mengenai tidak dipenuhinya prestasi berdasarkan perjanjian yang sah.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Substantive civil law issue.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Ingkar Janji",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000016",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-ISSUE"
+      },
+      "skos:prefLabel": {
+        "@value": "Perbuatan Melawan Hukum",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Isu hukum substantif mengenai perbuatan melanggar hukum yang menimbulkan kerugian bagi pihak lain.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Covers civil PMH and administrative PMH context.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Onrechtmatige Daad",
+          "@language": "id"
+        },
+        {
+          "@value": "PMH",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000017",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-PRINCIPLE"
+      },
+      "skos:prefLabel": {
+        "@value": "Asas Praduga Tak Bersalah",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Asas hukum bahwa setiap orang yang disangka atau didakwa wajib dianggap tidak bersalah sebelum ada putusan berkekuatan hukum tetap.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Foundational criminal procedural principle.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Presumption of Innocence",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000018",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-PRINCIPLE"
+      },
+      "skos:prefLabel": {
+        "@value": "Asas Kepastian Hukum",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Asas hukum umum yang menghendaki kejelasan, konsistensi, dan prediktabilitas norma serta putusan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "General legal principle across domains.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Rechtszekerheid",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000019",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGISLATION"
+      },
+      "skos:prefLabel": {
+        "@value": "Undang-Undang",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Instrumen peraturan perundang-undangan yang dibentuk Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Instrument category; distinct from individual statutory articles.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "UU",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000020",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGISLATION"
+      },
+      "skos:prefLabel": {
+        "@value": "Peraturan Mahkamah Agung",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Instrumen peraturan yang ditetapkan oleh Mahkamah Agung RI untuk mengisi kekosongan hukum acara atau tata laksana peradilan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Supreme Court regulatory instrument.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "PERMA",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000021",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-PROCEDURAL-STAGE"
+      },
+      "skos:prefLabel": {
+        "@value": "Pemeriksaan Tingkat Pertama",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Tahap pemeriksaan dan pemutusan perkara pada pengadilan tingkat pertama.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Applies across General, Religious, Administrative, and Military courts.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Tingkat Pertama",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000022",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-PROCEDURAL-STAGE"
+      },
+      "skos:prefLabel": {
+        "@value": "Pemeriksaan Tingkat Banding",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Tahap upaya hukum biasa pada pengadilan tingkat banding.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Appellate review stage.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Banding",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000023",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-PROCEDURAL-STAGE"
+      },
+      "skos:prefLabel": {
+        "@value": "Pemeriksaan Kasasi",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Tahap upaya hukum kasasi pada Mahkamah Agung RI atas putusan pengadilan tingkat banding.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Cassation focuses on application of law and jurisdiction.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Kasasi",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000024",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-PROCEDURAL-STAGE"
+      },
+      "skos:prefLabel": {
+        "@value": "Peninjauan Kembali",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Tahap upaya hukum luar biasa terhadap putusan pengadilan yang telah berkekuatan hukum tetap.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Extraordinary remedy stage before Mahkamah Agung RI.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "PK",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000025",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Alat Bukti Sah",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Kategori umum alat bukti yang diakui dalam hukum acara Indonesia.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Presence of evidence in a judgment does not automatically imply judicial acceptance of its probative weight.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Alat Bukti",
+          "@language": "id"
+        }
+      ],
+      "skos:narrower": [
+        {
+          "@id": "jpais:JPAIS-TAX-000026"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000027"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000028"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "jpais:JPAIS-TAX-000029"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000026",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Keterangan Saksi",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa keterangan mengenai peristiwa yang dilihat, didengar, atau dialami sendiri oleh saksi.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Narrower evidence category under Alat Bukti Sah.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Saksi",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000027",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Alat Bukti Surat",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa tulisan atau akta yang memuat keterangan untuk pembuktian di persidangan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Narrower evidence category under Alat Bukti Sah.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Bukti Surat",
+          "@language": "id"
+        },
+        {
+          "@value": "Dokumen",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000028",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Keterangan Ahli",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa pendapat pihak yang memiliki keahlian khusus mengenai hal yang diperlukan dalam pemeriksaan perkara.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Narrower evidence category under Alat Bukti Sah.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Ahli",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000029",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-JUDICIAL-REASONING"
+      },
+      "skos:prefLabel": {
+        "@value": "Penilaian Alat Bukti",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Kategori pertimbangan hukum hakim dalam menilai keterpenuhan dan kekuatan pembuktian alat bukti.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Reasoning pattern distinct from evidence type itself.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Pertimbangan Pembuktian",
+          "@language": "id"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000030",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-JUDICIAL-REASONING"
+      },
+      "skos:prefLabel": {
+        "@value": "Penafsiran Undang-Undang",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Kategori pertimbangan hukum hakim dalam menafsirkan makna dan cakupan norma peraturan perundang-undangan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Reasoning pattern.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Interpretasi Hukum",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000031",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-REMEDY-OUTCOME"
+      },
+      "skos:prefLabel": {
+        "@value": "Putusan Bebas",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Putusan pidana apabila kesalahan terdakwa atas perbuatan yang didakwakan tidak terbukti secara sah dan meyakinkan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Substantive criminal outcome; distinct from Putusan Lepas (Ontslag).",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Vrijspraak",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000032",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-REMEDY-OUTCOME"
+      },
+      "skos:prefLabel": {
+        "@value": "Ganti Kerugian",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Pemulihan perdata atau administratif berupa pembayaran kompensasi atas kerugian yang terbukti.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Remedy distinct from liability determination.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Ganti Rugi",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000033",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-REMEDY-OUTCOME"
+      },
+      "skos:prefLabel": {
+        "@value": "Gugatan Tidak Dapat Diterima",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Putusan akhir yang menyatakan gugatan tidak dapat diterima karena cacat formil atau syarat prosedural.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Procedural disposition; distinct from substantive dismissal (ditolak).",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "NO",
+          "@language": "id"
+        },
+        {
+          "@value": "Niet Ontvankelijke Verklaard",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000034",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-COURT-JURISDICTION"
+      },
+      "skos:prefLabel": {
+        "@value": "Mahkamah Agung Republik Indonesia",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Pengadilan negara tertinggi dari semua lingkungan peradilan di Indonesia.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Apex court in the Supreme Court hierarchy.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "MA RI",
+          "@language": "id"
+        },
+        {
+          "@value": "Mahkamah Agung",
+          "@language": "id"
+        }
+      ],
+      "skos:narrower": [
+        {
+          "@id": "jpais:JPAIS-TAX-000035"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000035",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-COURT-JURISDICTION"
+      },
+      "skos:prefLabel": {
+        "@value": "Pengadilan Tinggi",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Pengadilan tingkat banding pada lingkungan Peradilan Umum.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Appellate court under Mahkamah Agung RI.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "PT",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000034"
+        }
+      ],
+      "skos:narrower": [
+        {
+          "@id": "jpais:JPAIS-TAX-000036"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000036",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-COURT-JURISDICTION"
+      },
+      "skos:prefLabel": {
+        "@value": "Pengadilan Negeri",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Pengadilan tingkat pertama pada lingkungan Peradilan Umum.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "First-instance court under Pengadilan Tinggi.",
+        "@language": "id"
+      },
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "PN",
+          "@language": "id"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000035"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-900001",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-LEGAL-ISSUE"
+      },
+      "skos:prefLabel": {
+        "@value": "SYNTHETIC — Contoh Isu Hukum Kontrak Digital",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept for offline pipeline validation.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.",
+        "@language": "id"
+      },
+      "jpais:status": "DRAFT",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Contoh Isu Sintetis",
+          "@language": "id"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-900002",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-REMEDY-OUTCOME"
+      },
+      "skos:prefLabel": {
+        "@value": "SYNTHETIC — Contoh Pemulihan Administratif",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept for remedy-outcome separation.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.",
+        "@language": "id"
+      },
+      "jpais:status": "DRAFT",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Contoh Pemulihan Sintetis",
+          "@language": "id"
+        }
+      ]
+    }
+  ]
+}

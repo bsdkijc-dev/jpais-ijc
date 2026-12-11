@@ -1,0 +1,39 @@
+notice: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION (Compatibility demonstration
+  only; real legacy workbook absent)
+mappings:
+- legacy_record_id: LEG-SYN-001
+  legacy_label: Pidana Umum
+  legacy_source: SYNTHETIC_LEGACY_WORKBOOK_SIMULATION
+  proposed_concept_id: JPAIS-TAX-000001
+  mapping_type: CLOSE_MATCH
+  mapping_rationale: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Legacy 'Pidana
+    Umum' is narrower than general Hukum Pidana.
+  mapping_confidence: 0.78
+  source_reference: JPAIS-SRC-9000
+  review_status: PENDING_HUMAN_REVIEW
+  reviewer: null
+  review_date: null
+- legacy_record_id: LEG-SYN-002
+  legacy_label: Kasasi
+  legacy_source: SYNTHETIC_LEGACY_WORKBOOK_SIMULATION
+  proposed_concept_id: JPAIS-TAX-000023
+  mapping_type: EXACT_MATCH
+  mapping_rationale: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Direct match
+    to Pemeriksaan Kasasi.
+  mapping_confidence: 0.95
+  source_reference: JPAIS-SRC-9000
+  review_status: PENDING_HUMAN_REVIEW
+  reviewer: null
+  review_date: null
+- legacy_record_id: LEG-SYN-003
+  legacy_label: Lain-lain / Campuran
+  legacy_source: SYNTHETIC_LEGACY_WORKBOOK_SIMULATION
+  proposed_concept_id: UNMAPPED
+  mapping_type: AMBIGUOUS
+  mapping_rationale: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Ambiguous legacy
+    bucket; must not be auto-mapped.
+  mapping_confidence: 0.15
+  source_reference: JPAIS-SRC-9000
+  review_status: NEEDS_LEGAL_REVIEW
+  reviewer: null
+  review_date: null

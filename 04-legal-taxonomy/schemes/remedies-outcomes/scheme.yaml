@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-REMEDY-OUTCOME
+dimension_code: I
+preferred_label: Amar Putusan dan Pemulihan
+english_label: Remedies and Outcomes
+description: Procedural dispositions, substantive outcomes, and judicial remedies
+  kept distinct.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

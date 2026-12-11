@@ -1,0 +1,208 @@
+# SKOS-inspired RDF/Turtle export for JPAIS-IJC 04-legal-taxonomy
+# Note: Not formally validated against W3C RDF/SKOS validators.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix jpais: <https://jpais-ijc.local/taxonomy/> .
+
+jpais:JPAIS-TAX-000001 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Pidana"@id ;
+    skos:narrower jpais:JPAIS-TAX-000010 ;
+    skos:definition "Bidang hukum yang mengatur perbuatan yang dilarang undang-undang dengan ancaman sanksi pidana."@id .
+
+jpais:JPAIS-TAX-000002 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Perdata"@id ;
+    skos:definition "Bidang hukum yang mengatur hubungan hukum keperdataan antar subjek hukum."@id .
+
+jpais:JPAIS-TAX-000003 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Peradilan Agama"@id ;
+    skos:definition "Bidang hukum dalam kewenangan Peradilan Agama bagi warga beragama Islam."@id .
+
+jpais:JPAIS-TAX-000004 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Tata Usaha Negara"@id ;
+    skos:definition "Bidang hukum yang mengatur sengketa keputusan dan tindakan administrasi pemerintahan."@id .
+
+jpais:JPAIS-TAX-000005 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Militer"@id ;
+    skos:definition "Bidang hukum pidana dan tata usaha militer dalam lingkungan Peradilan Militer."@id .
+
+jpais:JPAIS-TAX-000006 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Pajak"@id ;
+    skos:definition "Bidang hukum yang mengatur sengketa perpajakan dan kepabeanan."@id .
+
+jpais:JPAIS-TAX-000007 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Niaga"@id ;
+    skos:definition "Bidang hukum kepailitan, PKPU, dan hak kekayaan intelektual pada Pengadilan Niaga."@id .
+
+jpais:JPAIS-TAX-000008 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Persaingan Usaha"@id ;
+    skos:definition "Bidang hukum mengenai larangan praktik monopoli dan persaingan usaha tidak sehat."@id .
+
+jpais:JPAIS-TAX-000009 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Tata Negara"@id ;
+    skos:definition "Bidang hukum yang mengatur pengujian undang-undang dan sengketa kewenangan konstitusional."@id .
+
+jpais:JPAIS-TAX-000010 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-DOMAIN ;
+    skos:prefLabel "Hukum Pidana Khusus"@id ;
+    skos:broader jpais:JPAIS-TAX-000001 ;
+    skos:definition "Subbidang hukum pidana di luar kodifikasi umum KUHP dengan ketentuan acara atau materiil khusus."@id .
+
+jpais:JPAIS-TAX-000011 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-CASE-TYPE ;
+    skos:prefLabel "Perkara Pidana Biasa"@id ;
+    skos:definition "Klasifikasi perkara pidana pemeriksaan acara biasa pada peradilan umum."@id .
+
+jpais:JPAIS-TAX-000012 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-CASE-TYPE ;
+    skos:prefLabel "Perkara Perdata Gugatan"@id ;
+    skos:definition "Klasifikasi perkara perdata yang mengandung sengketa antar pihak (contentiosa)."@id .
+
+jpais:JPAIS-TAX-000013 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-CASE-TYPE ;
+    skos:prefLabel "Perkara Tata Usaha Negara"@id ;
+    skos:definition "Klasifikasi perkara sengketa keputusan tata usaha negara pada Pengadilan TUN."@id .
+
+jpais:JPAIS-TAX-000014 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-ISSUE ;
+    skos:prefLabel "Kompetensi Absolut"@id ;
+    skos:definition "Isu hukum mengenai kewenangan lingkungan peradilan untuk memeriksa jenis perkara tertentu."@id .
+
+jpais:JPAIS-TAX-000015 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-ISSUE ;
+    skos:prefLabel "Wanprestasi"@id ;
+    skos:definition "Isu hukum substantif mengenai tidak dipenuhinya prestasi berdasarkan perjanjian yang sah."@id .
+
+jpais:JPAIS-TAX-000016 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-ISSUE ;
+    skos:prefLabel "Perbuatan Melawan Hukum"@id ;
+    skos:definition "Isu hukum substantif mengenai perbuatan melanggar hukum yang menimbulkan kerugian bagi pihak lain."@id .
+
+jpais:JPAIS-TAX-000017 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-PRINCIPLE ;
+    skos:prefLabel "Asas Praduga Tak Bersalah"@id ;
+    skos:definition "Asas hukum bahwa setiap orang yang disangka atau didakwa wajib dianggap tidak bersalah sebelum ada putusan berkekuatan hukum tetap."@id .
+
+jpais:JPAIS-TAX-000018 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-PRINCIPLE ;
+    skos:prefLabel "Asas Kepastian Hukum"@id ;
+    skos:definition "Asas hukum umum yang menghendaki kejelasan, konsistensi, dan prediktabilitas norma serta putusan."@id .
+
+jpais:JPAIS-TAX-000019 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGISLATION ;
+    skos:prefLabel "Undang-Undang"@id ;
+    skos:definition "Instrumen peraturan perundang-undangan yang dibentuk Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden."@id .
+
+jpais:JPAIS-TAX-000020 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGISLATION ;
+    skos:prefLabel "Peraturan Mahkamah Agung"@id ;
+    skos:definition "Instrumen peraturan yang ditetapkan oleh Mahkamah Agung RI untuk mengisi kekosongan hukum acara atau tata laksana peradilan."@id .
+
+jpais:JPAIS-TAX-000021 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-PROCEDURAL-STAGE ;
+    skos:prefLabel "Pemeriksaan Tingkat Pertama"@id ;
+    skos:definition "Tahap pemeriksaan dan pemutusan perkara pada pengadilan tingkat pertama."@id .
+
+jpais:JPAIS-TAX-000022 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-PROCEDURAL-STAGE ;
+    skos:prefLabel "Pemeriksaan Tingkat Banding"@id ;
+    skos:definition "Tahap upaya hukum biasa pada pengadilan tingkat banding."@id .
+
+jpais:JPAIS-TAX-000023 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-PROCEDURAL-STAGE ;
+    skos:prefLabel "Pemeriksaan Kasasi"@id ;
+    skos:definition "Tahap upaya hukum kasasi pada Mahkamah Agung RI atas putusan pengadilan tingkat banding."@id .
+
+jpais:JPAIS-TAX-000024 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-PROCEDURAL-STAGE ;
+    skos:prefLabel "Peninjauan Kembali"@id ;
+    skos:definition "Tahap upaya hukum luar biasa terhadap putusan pengadilan yang telah berkekuatan hukum tetap."@id .
+
+jpais:JPAIS-TAX-000025 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-EVIDENCE-TYPE ;
+    skos:prefLabel "Alat Bukti Sah"@id ;
+    skos:narrower jpais:JPAIS-TAX-000026 ;
+    skos:narrower jpais:JPAIS-TAX-000027 ;
+    skos:narrower jpais:JPAIS-TAX-000028 ;
+    skos:related jpais:JPAIS-TAX-000029 ;
+    skos:definition "Kategori umum alat bukti yang diakui dalam hukum acara Indonesia."@id .
+
+jpais:JPAIS-TAX-000026 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-EVIDENCE-TYPE ;
+    skos:prefLabel "Keterangan Saksi"@id ;
+    skos:broader jpais:JPAIS-TAX-000025 ;
+    skos:definition "Alat bukti berupa keterangan mengenai peristiwa yang dilihat, didengar, atau dialami sendiri oleh saksi."@id .
+
+jpais:JPAIS-TAX-000027 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-EVIDENCE-TYPE ;
+    skos:prefLabel "Alat Bukti Surat"@id ;
+    skos:broader jpais:JPAIS-TAX-000025 ;
+    skos:definition "Alat bukti berupa tulisan atau akta yang memuat keterangan untuk pembuktian di persidangan."@id .
+
+jpais:JPAIS-TAX-000028 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-EVIDENCE-TYPE ;
+    skos:prefLabel "Keterangan Ahli"@id ;
+    skos:broader jpais:JPAIS-TAX-000025 ;
+    skos:definition "Alat bukti berupa pendapat pihak yang memiliki keahlian khusus mengenai hal yang diperlukan dalam pemeriksaan perkara."@id .
+
+jpais:JPAIS-TAX-000029 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-JUDICIAL-REASONING ;
+    skos:prefLabel "Penilaian Alat Bukti"@id ;
+    skos:related jpais:JPAIS-TAX-000025 ;
+    skos:definition "Kategori pertimbangan hukum hakim dalam menilai keterpenuhan dan kekuatan pembuktian alat bukti."@id .
+
+jpais:JPAIS-TAX-000030 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-JUDICIAL-REASONING ;
+    skos:prefLabel "Penafsiran Undang-Undang"@id ;
+    skos:definition "Kategori pertimbangan hukum hakim dalam menafsirkan makna dan cakupan norma peraturan perundang-undangan."@id .
+
+jpais:JPAIS-TAX-000031 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-REMEDY-OUTCOME ;
+    skos:prefLabel "Putusan Bebas"@id ;
+    skos:definition "Putusan pidana apabila kesalahan terdakwa atas perbuatan yang didakwakan tidak terbukti secara sah dan meyakinkan."@id .
+
+jpais:JPAIS-TAX-000032 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-REMEDY-OUTCOME ;
+    skos:prefLabel "Ganti Kerugian"@id ;
+    skos:definition "Pemulihan perdata atau administratif berupa pembayaran kompensasi atas kerugian yang terbukti."@id .
+
+jpais:JPAIS-TAX-000033 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-REMEDY-OUTCOME ;
+    skos:prefLabel "Gugatan Tidak Dapat Diterima"@id ;
+    skos:definition "Putusan akhir yang menyatakan gugatan tidak dapat diterima karena cacat formil atau syarat prosedural."@id .
+
+jpais:JPAIS-TAX-000034 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-COURT-JURISDICTION ;
+    skos:prefLabel "Mahkamah Agung Republik Indonesia"@id ;
+    skos:narrower jpais:JPAIS-TAX-000035 ;
+    skos:definition "Pengadilan negara tertinggi dari semua lingkungan peradilan di Indonesia."@id .
+
+jpais:JPAIS-TAX-000035 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-COURT-JURISDICTION ;
+    skos:prefLabel "Pengadilan Tinggi"@id ;
+    skos:broader jpais:JPAIS-TAX-000034 ;
+    skos:narrower jpais:JPAIS-TAX-000036 ;
+    skos:definition "Pengadilan tingkat banding pada lingkungan Peradilan Umum."@id .
+
+jpais:JPAIS-TAX-000036 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-COURT-JURISDICTION ;
+    skos:prefLabel "Pengadilan Negeri"@id ;
+    skos:broader jpais:JPAIS-TAX-000035 ;
+    skos:definition "Pengadilan tingkat pertama pada lingkungan Peradilan Umum."@id .
+
+jpais:JPAIS-TAX-900001 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-LEGAL-ISSUE ;
+    skos:prefLabel "SYNTHETIC — Contoh Isu Hukum Kontrak Digital"@id ;
+    skos:definition "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept for offline pipeline validation."@id .
+
+jpais:JPAIS-TAX-900002 a skos:Concept ;
+    skos:inScheme jpais:JPAIS-SCHEME-REMEDY-OUTCOME ;
+    skos:prefLabel "SYNTHETIC — Contoh Pemulihan Administratif"@id ;
+    skos:definition "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept for remedy-outcome separation."@id .

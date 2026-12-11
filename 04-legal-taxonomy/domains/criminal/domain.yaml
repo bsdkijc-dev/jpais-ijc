@@ -1,0 +1,33 @@
+domain_id: DOMAIN-CRIMINAL
+preferred_label: Hukum Pidana
+english_label: Criminal Law
+alternative_labels: []
+definition: Hukum yang mengatur perbuatan yang dilarang dan diancam dengan pidana
+  serta tata cara penegakannya.
+scope_boundaries: Includes general criminal law (KUHP), special criminal law (Tipikor,
+  Narkotika), and criminal procedure (KUHAP).
+scope_note: Initial bounded domain module. Do not invent subdomains without verified
+  statutory basis.
+subdomain_hierarchy:
+- NEEDS_LEGAL_REVIEW
+controlled_concept_ids:
+- JPAIS-TAX-000001
+- JPAIS-TAX-000011
+source_references:
+- JPAIS-SRC-0003
+related_legal_provisions:
+- JPAIS-TAX-000021
+- JPAIS-TAX-000031
+related_annotation_categories:
+- UNMAPPED (03-legal-annotation not mounted)
+mapping_rules:
+- Preserve original Indonesian court terminology.
+- Never force uncertain legacy labels; tag AMBIGUOUS or UNMAPPED.
+validation_rules:
+- Must reference at least one source_id in sources/source-registry.yaml.
+- Cannot be promoted to ACTIVE without human legal review.
+known_gaps:
+- Detailed statutory subdomain breakdown pending offline verification of official
+  JDIH PDFs.
+- Annotation category links pending 03-legal-annotation/ mount.
+review_status: PENDING_HUMAN_REVIEW

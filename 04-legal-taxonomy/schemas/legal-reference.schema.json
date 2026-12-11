@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/legal-reference.schema.json",
+  "title": "JPAIS-IJC Legal Source & Reference",
+  "type": "object",
+  "required": [
+    "source_id",
+    "source_title",
+    "issuing_institution",
+    "document_identifier",
+    "verification_status",
+    "reviewer_decision"
+  ],
+  "properties": {
+    "source_id": { "type": "string", "pattern": "^JPAIS-SRC-[0-9]{4}$" },
+    "source_title": { "type": "string", "minLength": 1 },
+    "issuing_institution": { "type": "string", "minLength": 1 },
+    "document_identifier": { "type": "string", "minLength": 1 },
+    "publication_date": { "type": ["string", "null"] },
+    "relevant_article_or_page": { "type": ["string", "null"] },
+    "source_url_or_path": { "type": ["string", "null"] },
+    "retrieval_date": { "type": ["string", "null"] },
+    "integrity_hash": { "type": ["string", "null"] },
+    "verification_status": {
+      "type": "string",
+      "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC"]
+    },
+    "reviewer_decision": {
+      "type": "string",
+      "enum": ["PENDING_HUMAN_REVIEW", "APPROVED", "REJECTED", "NEEDS_LEGAL_REVIEW"]
+    }
+  }
+}

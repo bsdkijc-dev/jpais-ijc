@@ -1,0 +1,114 @@
+version: "1.0.0"
+last_updated: "2026-12-11"
+note: >
+  Offline source registry for JPAIS-IJC 04-legal-taxonomy.
+  No legislation numbers, article numbers, or effective dates are fabricated.
+  Sources not yet verified against downloaded local official PDFs are marked UNVERIFIED / NEEDS_LEGAL_REVIEW.
+sources:
+  - source_id: "JPAIS-SRC-0001"
+    source_title: "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"
+    issuing_institution: "Majelis Permusyawaratan Rakyat Republik Indonesia"
+    document_identifier: "UUD 1945"
+    publication_date: null
+    relevant_article_or_page: "Bab IX Kekuasaan Kehakiman (Pasal 24)"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0002"
+    source_title: "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 48 Tahun 2009"
+    publication_date: "2009-10-29"
+    relevant_article_or_page: "Pasal 18, Pasal 25 (Peradilan Umum, Agama, Militer, TUN)"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0003"
+    source_title: "Kitab Undang-Undang Hukum Acara Pidana (KUHAP)"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 8 Tahun 1981"
+    publication_date: "1981-12-31"
+    relevant_article_or_page: "Pasal 184 (Alat Bukti), Pasal 191 (Putusan Bebas/Lepas)"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0004"
+    source_title: "Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek)"
+    issuing_institution: "Hindia Belanda / Berlaku berdasarkan Aturan Peralihan UUD 1945"
+    document_identifier: "KUHPerdata / BW"
+    publication_date: null
+    relevant_article_or_page: "Buku I-IV"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0005"
+    source_title: "Undang-Undang tentang Peradilan Tata Usaha Negara"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 5 Tahun 1986 jo. UU No. 51 Tahun 2009"
+    publication_date: null
+    relevant_article_or_page: "Kompetensi Peradilan TUN"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0006"
+    source_title: "Undang-Undang tentang Peradilan Agama"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 7 Tahun 1989 jo. UU No. 50 Tahun 2009"
+    publication_date: null
+    relevant_article_or_page: "Pasal 49 (Kewenangan Peradilan Agama)"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0007"
+    source_title: "Undang-Undang tentang Mahkamah Agung"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 14 Tahun 1985 jo. UU No. 3 Tahun 2009"
+    publication_date: null
+    relevant_article_or_page: "Kasasi dan Peninjauan Kembali"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-0008"
+    source_title: "Undang-Undang tentang Mahkamah Konstitusi"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 24 Tahun 2003 jo. UU No. 7 Tahun 2020"
+    publication_date: null
+    relevant_article_or_page: "Kewenangan Pengujian Undang-Undang"
+    source_url_or_path: null
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "UNVERIFIED"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+
+  - source_id: "JPAIS-SRC-9000"
+    source_title: "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION (JPAIS-IJC Test Fixture Source)"
+    issuing_institution: "JPAIS-IJC Synthetic Test Generator"
+    document_identifier: "SYNTHETIC-SRC-000"
+    publication_date: "2026-12-11"
+    relevant_article_or_page: "N/A (Synthetic)"
+    source_url_or_path: "data/synthetic-examples/"
+    retrieval_date: "2026-12-11"
+    integrity_hash: null
+    verification_status: "SYNTHETIC"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"

@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-LEGAL-DOMAIN
+dimension_code: A
+preferred_label: Bidang Hukum
+english_label: Legal Domains
+description: Substantive legal domains in Indonesian jurisprudence (distinct from
+  case type, issue, or remedy).
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

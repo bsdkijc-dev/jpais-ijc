@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-CASE-TYPE
+dimension_code: B
+preferred_label: Jenis Perkara
+english_label: Case Types
+description: Court-specific and procedural case classifications preserving original
+  Indonesian terminology.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

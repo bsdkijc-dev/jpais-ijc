@@ -1,0 +1,70 @@
+notice: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION
+concepts:
+- concept_id: JPAIS-TAX-900001
+  scheme_id: JPAIS-SCHEME-LEGAL-ISSUE
+  preferred_label_id: id
+  preferred_label: SYNTHETIC — Contoh Isu Hukum Kontrak Digital
+  english_label: SYNTHETIC — Digital Contract Issue Example
+  alternative_labels:
+  - Contoh Isu Sintetis
+  definition: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept
+    for offline pipeline validation.
+  scope_note: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.
+  domain: commercial
+  concept_type: SYNTHETIC_EXAMPLE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-9000
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: DRAFT
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: true
+  synthetic_notice: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-9000
+    verification_status: SYNTHETIC
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'
+- concept_id: JPAIS-TAX-900002
+  scheme_id: JPAIS-SCHEME-REMEDY-OUTCOME
+  preferred_label_id: id
+  preferred_label: SYNTHETIC — Contoh Pemulihan Administratif
+  english_label: SYNTHETIC — Administrative Remedy Example
+  alternative_labels:
+  - Contoh Pemulihan Sintetis
+  definition: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION. Synthetic test concept
+    for remedy-outcome separation.
+  scope_note: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.
+  domain: administrative
+  concept_type: SYNTHETIC_EXAMPLE
+  broader_concept_ids: []
+  narrower_concept_ids: []
+  related_concept_ids: []
+  source_references:
+  - JPAIS-SRC-9000
+  legal_provision_references: []
+  language: id
+  valid_from: null
+  valid_until: null
+  taxonomy_version: 1.0.0
+  status: DRAFT
+  confidence: null
+  review_status: PENDING_HUMAN_REVIEW
+  is_synthetic: true
+  synthetic_notice: SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION
+  created_at: '2026-12-11T02:45:00Z'
+  updated_at: '2026-12-11T02:45:00Z'
+  provenance:
+  - source_id: JPAIS-SRC-9000
+    verification_status: SYNTHETIC
+    recorded_by: JPAIS-IJC-MicroAgent-005
+    recorded_at: '2026-12-11T02:45:00Z'

@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-LEGISLATION
+dimension_code: E
+preferred_label: Peraturan Perundang-undangan
+english_label: Legislation and Legal Provisions
+description: Constitutional, statutory, regulatory, and Supreme Court instruments
+  separated from individual provisions.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

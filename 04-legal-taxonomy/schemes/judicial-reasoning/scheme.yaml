@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-JUDICIAL-REASONING
+dimension_code: H
+preferred_label: Pertimbangan Hukum Hakim
+english_label: Judicial Reasoning Categories
+description: Source-grounded judicial reasoning patterns (statutory interpretation,
+  fact/evidence assessment, legal qualification).
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

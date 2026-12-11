@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-EVIDENCE-TYPE
+dimension_code: G
+preferred_label: Jenis Alat Bukti
+english_label: Evidence Categories
+description: Legally recognized evidentiary categories (distinct from judicial acceptance
+  of evidentiary weight).
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

@@ -1,0 +1,43 @@
+relationships:
+- relationship_id: REL-0001
+  source_concept_id: JPAIS-TAX-000010
+  target_concept_id: JPAIS-TAX-000001
+  relationship_type: BROADER
+  rationale: Hukum Pidana Khusus is a subdomain of Hukum Pidana.
+  status: PROPOSED
+- relationship_id: REL-0002
+  source_concept_id: JPAIS-TAX-000026
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Keterangan Saksi is a statutory category of Alat Bukti Sah.
+  status: PROPOSED
+- relationship_id: REL-0003
+  source_concept_id: JPAIS-TAX-000027
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Alat Bukti Surat is a statutory category of Alat Bukti Sah.
+  status: PROPOSED
+- relationship_id: REL-0004
+  source_concept_id: JPAIS-TAX-000028
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Keterangan Ahli is a statutory category of Alat Bukti Sah.
+  status: PROPOSED
+- relationship_id: REL-0005
+  source_concept_id: JPAIS-TAX-000035
+  target_concept_id: JPAIS-TAX-000034
+  relationship_type: BROADER
+  rationale: Pengadilan Tinggi sits below Mahkamah Agung RI.
+  status: PROPOSED
+- relationship_id: REL-0006
+  source_concept_id: JPAIS-TAX-000036
+  target_concept_id: JPAIS-TAX-000035
+  relationship_type: BROADER
+  rationale: Pengadilan Negeri sits below Pengadilan Tinggi.
+  status: PROPOSED
+- relationship_id: REL-0007
+  source_concept_id: JPAIS-TAX-000029
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: RELATED
+  rationale: Evidentiary assessment evaluates legally recognized evidence.
+  status: PROPOSED

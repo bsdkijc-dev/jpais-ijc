@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/relationship.schema.json",
+  "title": "JPAIS-IJC Concept Relationship",
+  "type": "object",
+  "required": [
+    "relationship_id",
+    "source_concept_id",
+    "target_concept_id",
+    "relationship_type",
+    "status"
+  ],
+  "properties": {
+    "relationship_id": { "type": "string", "minLength": 1 },
+    "source_concept_id": { "type": "string", "pattern": "^JPAIS-TAX-[0-9]{6}$" },
+    "target_concept_id": { "type": "string", "pattern": "^JPAIS-TAX-[0-9]{6}$" },
+    "relationship_type": {
+      "type": "string",
+      "enum": ["BROADER", "NARROWER", "RELATED", "REPLACES", "REPLACED_BY", "SPLIT_INTO", "MERGED_INTO"]
+    },
+    "rationale": { "type": "string" },
+    "status": { "type": "string", "enum": ["PROPOSED", "APPROVED", "ACTIVE", "DEPRECATED"] }
+  }
+}

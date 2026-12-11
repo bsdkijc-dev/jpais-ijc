@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/taxonomy-mapping.schema.json",
+  "title": "JPAIS-IJC Legacy Taxonomy Mapping",
+  "type": "object",
+  "required": [
+    "legacy_record_id",
+    "legacy_label",
+    "legacy_source",
+    "proposed_concept_id",
+    "mapping_type",
+    "mapping_rationale",
+    "mapping_confidence",
+    "review_status"
+  ],
+  "properties": {
+    "legacy_record_id": { "type": "string", "minLength": 1 },
+    "legacy_label": { "type": "string", "minLength": 1 },
+    "legacy_source": { "type": "string", "minLength": 1 },
+    "proposed_concept_id": {
+      "type": ["string", "null"],
+      "pattern": "^(JPAIS-TAX-[0-9]{6}|UNMAPPED)$"
+    },
+    "mapping_type": {
+      "type": "string",
+      "enum": [
+        "EXACT_MATCH",
+        "CLOSE_MATCH",
+        "BROADER_MATCH",
+        "NARROWER_MATCH",
+        "RELATED_ONLY",
+        "NO_MATCH",
+        "AMBIGUOUS"
+      ]
+    },
+    "mapping_rationale": { "type": "string" },
+    "mapping_confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "source_reference": { "type": ["string", "null"] },
+    "review_status": {
+      "type": "string",
+      "enum": ["PENDING_HUMAN_REVIEW", "APPROVED", "REJECTED", "NEEDS_LEGAL_REVIEW"]
+    },
+    "reviewer": { "type": ["string", "null"] },
+    "review_date": { "type": ["string", "null"] }
+  }
+}

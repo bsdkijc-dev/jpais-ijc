@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-COURT-JURISDICTION
+dimension_code: J
+preferred_label: Lingkungan Peradilan dan Kompetensi
+english_label: Court and Jurisdiction
+description: Court levels, judicial branches, subject-matter and territorial jurisdiction,
+  and appellate structure.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0

@@ -1,0 +1,15 @@
+status: PROPOSED
+upstream_modules_present:
+  00-governance-and-standards: false
+  01-public-judgment-corpus: false
+  02-judgment-metadata: false
+  03-legal-annotation: false
+downstream_integration_targets:
+- 02-judgment-metadata/
+- 03-legal-annotation/
+- 05-case-classification/
+- 06-legal-knowledge-graph/
+- 07-sovereign-legal-memory/
+- 08-ai-evaluation/
+- 09-judicial-transparency/
+- 10-synthetic-test-datasets/

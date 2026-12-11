@@ -1,0 +1,9 @@
+scheme_id: JPAIS-SCHEME-LEGAL-ISSUE
+dimension_code: C
+preferred_label: Isu Hukum
+english_label: Legal Issues
+description: Substantive, procedural, jurisdictional, evidentiary, and constitutional
+  legal issues.
+language: id
+status: PROPOSED
+taxonomy_version: 1.0.0
