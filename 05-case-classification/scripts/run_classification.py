@@ -15,6 +15,7 @@ if str(ROOT) not in sys.path:
 from interfaces.upstream_compatibility import adapt_judgment_payload
 from src.classification_engine import ClassificationEngine
 from src.database import ClassificationDatabase
+from src.taxonomy_resolver import TaxonomyResolver
 
 
 def load_inputs(input_path: Path) -> list:
@@ -31,6 +32,7 @@ def load_inputs(input_path: Path) -> list:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run JPAIS-IJC 05-case-classification.")
     parser.add_argument("--input", default=str(ROOT / "datasets" / "synthetic" / "pilot_judgments.json"))
+    parser.add_argument("--taxonomy-path", default=None, help="Optional path to Agent 005 taxonomy.json.")
     parser.add_argument("--dry-run", action="store_true", default=False, help="Do not persist to SQLite.")
     parser.add_argument("--persist", action="store_true", default=False, help="Persist results to SQLite.")
     args = parser.parse_args()
@@ -40,7 +42,8 @@ def main() -> None:
     if db is not None:
         db.initialise()
 
-    engine = ClassificationEngine(db=db)
+    taxonomy = TaxonomyResolver(external_taxonomy_path=args.taxonomy_path, auto_discover=True)
+    engine = ClassificationEngine(db=db, taxonomy=taxonomy)
     raw_items = load_inputs(Path(args.input))
     total_cls = 0
     for raw in raw_items:
@@ -50,7 +53,7 @@ def main() -> None:
 
     print(
         f"Processed {len(raw_items)} judgments -> {total_cls} classification records "
-        f"(dry_run={dry_run})."
+        f"(dry_run={dry_run}, agent_005_connected={taxonomy.agent_005_connected})."
     )
 
 

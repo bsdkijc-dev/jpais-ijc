@@ -19,14 +19,17 @@ from src.taxonomy_resolver import TaxonomyResolver
 
 def main() -> None:
     db = ClassificationDatabase(ROOT / "database" / "classification.sqlite")
-    taxonomy = TaxonomyResolver()
+    taxonomy = TaxonomyResolver(auto_discover=True)
     eval_summary = run_pilot_evaluation()
     reporter = ReportingService(db, taxonomy, ROOT / "reports")
     generated = reporter.generate_all(eval_summary=eval_summary)
     export_path = DownstreamExporter(db).write_json_export(
         ROOT / "reports" / "downstream_export_preview.json"
     )
-    print(f"Generated {len(generated)} reports and downstream export at {export_path}.")
+    print(
+        f"Generated {len(generated)} reports and downstream export at {export_path} "
+        f"(agent_005_connected={taxonomy.agent_005_connected})."
+    )
 
 
 if __name__ == "__main__":

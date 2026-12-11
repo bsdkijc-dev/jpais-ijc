@@ -18,6 +18,32 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-001",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000001",
+      "object_label": "Criminal Law",
+      "classification_id": "JPAIS-CLS-156888",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-001",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000004",
+      "object_label": "Administrative Law",
+      "classification_id": "JPAIS-CLS-635949",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.752,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-001",
       "predicate": "HAS_CASE_TYPE",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-CTYPE-PIDANA-KHUSUS",
@@ -64,7 +90,7 @@
       "classification_id": "JPAIS-CLS-795954",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8416,
+      "confidence_score": 0.8771,
       "is_synthetic": true
     },
     {
@@ -90,7 +116,7 @@
       "classification_id": "JPAIS-CLS-646393",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7672,
+      "confidence_score": 0.8044,
       "is_synthetic": true
     },
     {
@@ -174,6 +200,19 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-001",
+      "predicate": "HAS_JUDICIAL_REASONING",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000029",
+      "object_label": "Evidentiary Assessment",
+      "classification_id": "JPAIS-CLS-970352",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-001",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-OUT-CONVICTION",
@@ -202,12 +241,12 @@
       "subject_id": "SYN-2026-001",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-OUT-INADMISSIBLE",
-      "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
-      "classification_id": "JPAIS-CLS-199306",
+      "object_id": "JPAIS-TAX-000032",
+      "object_label": "Damages / Compensation",
+      "classification_id": "JPAIS-CLS-883833",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8444,
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -259,7 +298,7 @@
       "classification_id": "JPAIS-CLS-546122",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8957,
+      "confidence_score": 0.9081,
       "is_synthetic": true
     },
     {
@@ -272,7 +311,7 @@
       "classification_id": "JPAIS-CLS-533880",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8211,
+      "confidence_score": 0.8581,
       "is_synthetic": true
     },
     {
@@ -293,12 +332,25 @@
       "subject_id": "SYN-2026-002",
       "predicate": "HAS_LEGAL_PRINCIPLE",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000017",
+      "object_label": "Presumption of Innocence",
+      "classification_id": "JPAIS-CLS-643824",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-002",
+      "predicate": "HAS_LEGAL_PRINCIPLE",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-PRI-LEGALITY",
       "object_label": "Principle of Legality (Nullum Crimen Sine Lege)",
       "classification_id": "JPAIS-CLS-878976",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8233,
+      "confidence_score": 0.8384,
       "is_synthetic": true
     },
     {
@@ -345,12 +397,12 @@
       "subject_id": "SYN-2026-002",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-EVD-EXPERT",
-      "object_label": "Expert Testimony (Keterangan Ahli)",
-      "classification_id": "JPAIS-CLS-265153",
+      "object_id": "JPAIS-TAX-000026",
+      "object_label": "Witness Testimony",
+      "classification_id": "JPAIS-CLS-487709",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9316,
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -371,12 +423,25 @@
       "subject_id": "SYN-2026-002",
       "predicate": "HAS_JUDICIAL_REASONING",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000029",
+      "object_label": "Evidentiary Assessment",
+      "classification_id": "JPAIS-CLS-260065",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-002",
+      "predicate": "HAS_JUDICIAL_REASONING",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-RSN-QUALIFICATION",
       "object_label": "Legal Qualification",
       "classification_id": "JPAIS-CLS-860862",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.849,
+      "confidence_score": 0.8754,
       "is_synthetic": true
     },
     {
@@ -397,12 +462,12 @@
       "subject_id": "SYN-2026-002",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-OUT-INADMISSIBLE",
-      "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
-      "classification_id": "JPAIS-CLS-229145",
+      "object_id": "JPAIS-TAX-000031",
+      "object_label": "Acquittal (Vrijspraak)",
+      "classification_id": "JPAIS-CLS-595921",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8444,
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -410,12 +475,12 @@
       "subject_id": "SYN-2026-002",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-OUT-DISCHARGE",
-      "object_label": "Discharge from All Charges (Lepas / Ontslag)",
-      "classification_id": "JPAIS-CLS-572884",
+      "object_id": "TAX-OUT-INADMISSIBLE",
+      "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
+      "classification_id": "JPAIS-CLS-229145",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7774,
+      "confidence_score": 0.8355,
       "is_synthetic": true
     },
     {
@@ -429,6 +494,19 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.94,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-003",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000002",
+      "object_label": "Civil Law",
+      "classification_id": "JPAIS-CLS-431818",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -468,6 +546,19 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.86,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-003",
+      "predicate": "HAS_LEGAL_ISSUE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000015",
+      "object_label": "Breach of Contract",
+      "classification_id": "JPAIS-CLS-104621",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -525,6 +616,19 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-003",
+      "predicate": "HAS_EVIDENCE_TYPE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000027",
+      "object_label": "Documentary Evidence",
+      "classification_id": "JPAIS-CLS-506565",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-003",
       "predicate": "HAS_JUDICIAL_REASONING",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-RSN-QUALIFICATION",
@@ -545,7 +649,7 @@
       "classification_id": "JPAIS-CLS-235229",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7702,
+      "confidence_score": 0.7545,
       "is_synthetic": true
     },
     {
@@ -576,6 +680,19 @@
     },
     {
       "subject_type": "Judgment",
+      "subject_id": "SYN-2026-003",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000032",
+      "object_label": "Damages / Compensation",
+      "classification_id": "JPAIS-CLS-936149",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
       "subject_id": "SYN-2026-004",
       "predicate": "HAS_LEGAL_DOMAIN",
       "object_type": "TaxonomyConcept",
@@ -598,6 +715,19 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.94,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-004",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000003",
+      "object_label": "Religious Court Law",
+      "classification_id": "JPAIS-CLS-676354",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -631,12 +761,12 @@
       "subject_id": "SYN-2026-004",
       "predicate": "HAS_LEGAL_PRINCIPLE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-PRI-AAUPB",
-      "object_label": "General Principles of Good Governance (AAUPB)",
-      "classification_id": "JPAIS-CLS-471659",
+      "object_id": "JPAIS-TAX-000018",
+      "object_label": "Principle of Legal Certainty",
+      "classification_id": "JPAIS-CLS-830007",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.3269,
+      "confidence_score": 0.3775,
       "is_synthetic": true
     },
     {
@@ -683,12 +813,12 @@
       "subject_id": "SYN-2026-004",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-EVD-EXPERT",
-      "object_label": "Expert Testimony (Keterangan Ahli)",
-      "classification_id": "JPAIS-CLS-795931",
+      "object_id": "JPAIS-TAX-000026",
+      "object_label": "Witness Testimony",
+      "classification_id": "JPAIS-CLS-743943",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9316,
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -701,7 +831,20 @@
       "classification_id": "JPAIS-CLS-828317",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9288,
+      "confidence_score": 0.9215,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-004",
+      "predicate": "HAS_JUDICIAL_REASONING",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000029",
+      "object_label": "Evidentiary Assessment",
+      "classification_id": "JPAIS-CLS-333856",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.9122,
       "is_synthetic": true
     },
     {
@@ -722,12 +865,25 @@
       "subject_id": "SYN-2026-004",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000033",
+      "object_label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "classification_id": "JPAIS-CLS-326986",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.9255,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-004",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-OUT-INADMISSIBLE",
       "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "classification_id": "JPAIS-CLS-607111",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.92,
+      "confidence_score": 0.9166,
       "is_synthetic": true
     },
     {
@@ -748,12 +904,25 @@
       "subject_id": "SYN-2026-005",
       "predicate": "HAS_LEGAL_DOMAIN",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000004",
+      "object_label": "Administrative Law",
+      "classification_id": "JPAIS-CLS-388123",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-005",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-DOM-CONSTITUTIONAL",
       "object_label": "Constitutional Law",
       "classification_id": "JPAIS-CLS-840324",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9374,
+      "confidence_score": 0.9329,
       "is_synthetic": true
     },
     {
@@ -792,7 +961,7 @@
       "classification_id": "JPAIS-CLS-931531",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8685,
+      "confidence_score": 0.8866,
       "is_synthetic": true
     },
     {
@@ -805,7 +974,7 @@
       "classification_id": "JPAIS-CLS-592845",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7962,
+      "confidence_score": 0.8189,
       "is_synthetic": true
     },
     {
@@ -844,7 +1013,7 @@
       "classification_id": "JPAIS-CLS-598167",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.5887,
+      "confidence_score": 0.5928,
       "is_synthetic": true
     },
     {
@@ -891,12 +1060,25 @@
       "subject_id": "SYN-2026-005",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000033",
+      "object_label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "classification_id": "JPAIS-CLS-966691",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.9255,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-005",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-OUT-INADMISSIBLE",
       "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "classification_id": "JPAIS-CLS-953989",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.92,
+      "confidence_score": 0.9166,
       "is_synthetic": true
     },
     {
@@ -922,7 +1104,7 @@
       "classification_id": "JPAIS-CLS-269363",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8247,
+      "confidence_score": 0.8604,
       "is_synthetic": true
     },
     {
@@ -948,7 +1130,7 @@
       "classification_id": "JPAIS-CLS-238349",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.5981,
+      "confidence_score": 0.5918,
       "is_synthetic": true
     },
     {
@@ -982,12 +1164,25 @@
       "subject_id": "SYN-2026-006",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000027",
+      "object_label": "Documentary Evidence",
+      "classification_id": "JPAIS-CLS-663401",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-006",
+      "predicate": "HAS_EVIDENCE_TYPE",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-EVD-ELECTRONIC",
       "object_label": "Electronic Information / Document",
       "classification_id": "JPAIS-CLS-335357",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8092,
+      "confidence_score": 0.8262,
       "is_synthetic": true
     },
     {
@@ -998,6 +1193,19 @@
       "object_id": "TAX-RSN-EVIDENCE",
       "object_label": "Evidence Assessment",
       "classification_id": "JPAIS-CLS-258327",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-006",
+      "predicate": "HAS_JUDICIAL_REASONING",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000029",
+      "object_label": "Evidentiary Assessment",
+      "classification_id": "JPAIS-CLS-104913",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
       "confidence_score": 0.95,
@@ -1021,12 +1229,12 @@
       "subject_id": "SYN-2026-006",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-OUT-INADMISSIBLE",
-      "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
-      "classification_id": "JPAIS-CLS-535725",
+      "object_id": "TAX-OUT-CLAIM-REJECTED",
+      "object_label": "Claim Rejected on Merits (Tolak)",
+      "classification_id": "JPAIS-CLS-843408",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8444,
+      "confidence_score": 0.8483,
       "is_synthetic": true
     },
     {
@@ -1034,12 +1242,12 @@
       "subject_id": "SYN-2026-006",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-OUT-CLAIM-REJECTED",
-      "object_label": "Claim Rejected on Merits (Tolak)",
-      "classification_id": "JPAIS-CLS-843408",
+      "object_id": "TAX-OUT-INADMISSIBLE",
+      "object_label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
+      "classification_id": "JPAIS-CLS-535725",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.811,
+      "confidence_score": 0.8355,
       "is_synthetic": true
     },
     {
@@ -1052,6 +1260,19 @@
       "classification_id": "JPAIS-CLS-116278",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-007",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000006",
+      "object_label": "Tax Law",
+      "classification_id": "JPAIS-CLS-785219",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
       "confidence_score": 0.95,
       "is_synthetic": true
     },
@@ -1112,12 +1333,25 @@
       "subject_id": "SYN-2026-007",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000027",
+      "object_label": "Documentary Evidence",
+      "classification_id": "JPAIS-CLS-120490",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-007",
+      "predicate": "HAS_EVIDENCE_TYPE",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-EVD-ELECTRONIC",
       "object_label": "Electronic Information / Document",
       "classification_id": "JPAIS-CLS-486146",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8092,
+      "confidence_score": 0.8262,
       "is_synthetic": true
     },
     {
@@ -1130,7 +1364,7 @@
       "classification_id": "JPAIS-CLS-813293",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7702,
+      "confidence_score": 0.7545,
       "is_synthetic": true
     },
     {
@@ -1148,6 +1382,19 @@
     },
     {
       "subject_type": "Judgment",
+      "subject_id": "SYN-2026-007",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "TAX-OUT-CLAIM-GRANTED",
+      "object_label": "Claim Granted (Full or Partial)",
+      "classification_id": "JPAIS-CLS-714305",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.7909,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
       "subject_id": "SYN-2026-008",
       "predicate": "HAS_LEGAL_DOMAIN",
       "object_type": "TaxonomyConcept",
@@ -1157,6 +1404,19 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.96,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-008",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000009",
+      "object_label": "Constitutional Law",
+      "classification_id": "JPAIS-CLS-121814",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -1190,12 +1450,25 @@
       "subject_id": "SYN-2026-008",
       "predicate": "HAS_LEGAL_PRINCIPLE",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000018",
+      "object_label": "Principle of Legal Certainty",
+      "classification_id": "JPAIS-CLS-354991",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-008",
+      "predicate": "HAS_LEGAL_PRINCIPLE",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-PRI-PROPORTIONALITY",
       "object_label": "Principle of Proportionality",
       "classification_id": "JPAIS-CLS-172156",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.848,
+      "confidence_score": 0.8783,
       "is_synthetic": true
     },
     {
@@ -1208,7 +1481,7 @@
       "classification_id": "JPAIS-CLS-947286",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7637,
+      "confidence_score": 0.7594,
       "is_synthetic": true
     },
     {
@@ -1247,7 +1520,7 @@
       "classification_id": "JPAIS-CLS-744139",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9352,
+      "confidence_score": 0.9423,
       "is_synthetic": true
     },
     {
@@ -1260,7 +1533,7 @@
       "classification_id": "JPAIS-CLS-391068",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8877,
+      "confidence_score": 0.8866,
       "is_synthetic": true
     },
     {
@@ -1286,7 +1559,20 @@
       "classification_id": "JPAIS-CLS-654343",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.811,
+      "confidence_score": 0.8483,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-008",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "TAX-OUT-CLAIM-GRANTED",
+      "object_label": "Claim Granted (Full or Partial)",
+      "classification_id": "JPAIS-CLS-924827",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.7909,
       "is_synthetic": true
     },
     {
@@ -1307,12 +1593,25 @@
       "subject_id": "SYN-2026-009",
       "predicate": "HAS_LEGAL_DOMAIN",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-DOM-CRIMINAL",
-      "object_label": "Criminal Law",
-      "classification_id": "JPAIS-CLS-921332",
+      "object_id": "JPAIS-TAX-000005",
+      "object_label": "Military Law",
+      "classification_id": "JPAIS-CLS-681430",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7661,
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-009",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000001",
+      "object_label": "Criminal Law",
+      "classification_id": "JPAIS-CLS-568989",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.7866,
       "is_synthetic": true
     },
     {
@@ -1372,12 +1671,12 @@
       "subject_id": "SYN-2026-009",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-EVD-EXPERT",
-      "object_label": "Expert Testimony (Keterangan Ahli)",
-      "classification_id": "JPAIS-CLS-388530",
+      "object_id": "JPAIS-TAX-000026",
+      "object_label": "Witness Testimony",
+      "classification_id": "JPAIS-CLS-523777",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9316,
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -1390,7 +1689,7 @@
       "classification_id": "JPAIS-CLS-447456",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7111,
+      "confidence_score": 0.7516,
       "is_synthetic": true
     },
     {
@@ -1422,14 +1721,27 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-010",
-      "predicate": "HAS_CASE_TYPE",
+      "predicate": "HAS_LEGAL_DOMAIN",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-CTYPE-PERDATA-PERMOHONAN",
-      "object_label": "Civil Petition",
-      "classification_id": "JPAIS-CLS-720033",
+      "object_id": "JPAIS-TAX-000008",
+      "object_label": "Competition Law",
+      "classification_id": "JPAIS-CLS-967135",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8247,
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-010",
+      "predicate": "HAS_CASE_TYPE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000013",
+      "object_label": "Administrative Dispute Case",
+      "classification_id": "JPAIS-CLS-181818",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.8614,
       "is_synthetic": true
     },
     {
@@ -1455,7 +1767,7 @@
       "classification_id": "JPAIS-CLS-878241",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8211,
+      "confidence_score": 0.8581,
       "is_synthetic": true
     },
     {
@@ -1468,7 +1780,7 @@
       "classification_id": "JPAIS-CLS-795763",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.801,
+      "confidence_score": 0.8378,
       "is_synthetic": true
     },
     {
@@ -1481,7 +1793,7 @@
       "classification_id": "JPAIS-CLS-106810",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.4306,
+      "confidence_score": 0.4589,
       "is_synthetic": true
     },
     {
@@ -1507,7 +1819,7 @@
       "classification_id": "JPAIS-CLS-837832",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.5361,
+      "confidence_score": 0.5928,
       "is_synthetic": true
     },
     {
@@ -1520,7 +1832,7 @@
       "classification_id": "JPAIS-CLS-742950",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.4748,
+      "confidence_score": 0.5041,
       "is_synthetic": true
     },
     {
@@ -1546,7 +1858,20 @@
       "classification_id": "JPAIS-CLS-742458",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8444,
+      "confidence_score": 0.8355,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-010",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000033",
+      "object_label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "classification_id": "JPAIS-CLS-953613",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.8144,
       "is_synthetic": true
     },
     {
@@ -1565,11 +1890,24 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-011",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000002",
+      "object_label": "Civil Law",
+      "classification_id": "JPAIS-CLS-739041",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.9248,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-011",
       "predicate": "HAS_CASE_TYPE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-CTYPE-PERDATA-GUGATAN",
-      "object_label": "Civil Lawsuit",
-      "classification_id": "JPAIS-CLS-481366",
+      "object_id": "JPAIS-TAX-000012",
+      "object_label": "Civil Contentious Lawsuit",
+      "classification_id": "JPAIS-CLS-870244",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
       "confidence_score": 0.88,
@@ -1586,6 +1924,32 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.86,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-011",
+      "predicate": "HAS_LEGAL_ISSUE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000015",
+      "object_label": "Breach of Contract",
+      "classification_id": "JPAIS-CLS-935594",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-011",
+      "predicate": "HAS_LEGAL_ISSUE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "TAX-ISS-UNLAWFUL-ACT",
+      "object_label": "Unlawful Act (Perbuatan Melawan Hukum)",
+      "classification_id": "JPAIS-CLS-535050",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.7531,
       "is_synthetic": true
     },
     {
@@ -1637,7 +2001,7 @@
       "classification_id": "JPAIS-CLS-468128",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7989,
+      "confidence_score": 0.806,
       "is_synthetic": true
     },
     {
@@ -1651,6 +2015,19 @@
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "RULE_CONFIDENCE",
       "confidence_score": 0.89,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-011",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000033",
+      "object_label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "classification_id": "JPAIS-CLS-852449",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
       "is_synthetic": true
     },
     {
@@ -1723,12 +2100,25 @@
       "subject_id": "SYN-2026-012",
       "predicate": "HAS_EVIDENCE_TYPE",
       "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000027",
+      "object_label": "Documentary Evidence",
+      "classification_id": "JPAIS-CLS-752359",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-012",
+      "predicate": "HAS_EVIDENCE_TYPE",
+      "object_type": "TaxonomyConcept",
       "object_id": "TAX-EVD-ELECTRONIC",
       "object_label": "Electronic Information / Document",
       "classification_id": "JPAIS-CLS-242599",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8092,
+      "confidence_score": 0.8262,
       "is_synthetic": true
     },
     {
@@ -1741,7 +2131,7 @@
       "classification_id": "JPAIS-CLS-383881",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7702,
+      "confidence_score": 0.7545,
       "is_synthetic": true
     },
     {
@@ -1767,7 +2157,20 @@
       "classification_id": "JPAIS-CLS-331050",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.8444,
+      "confidence_score": 0.8355,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-012",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000033",
+      "object_label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "classification_id": "JPAIS-CLS-901029",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.8144,
       "is_synthetic": true
     },
     {
@@ -1791,6 +2194,19 @@
       "object_id": "TAX-DOM-COMPETITION",
       "object_label": "Competition Law",
       "classification_id": "JPAIS-CLS-841517",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-013",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000008",
+      "object_label": "Competition Law",
+      "classification_id": "JPAIS-CLS-822303",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
       "confidence_score": 0.95,
@@ -1851,6 +2267,19 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-013",
+      "predicate": "HAS_LEGAL_ISSUE",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000014",
+      "object_label": "Absolute Subject-Matter Jurisdiction",
+      "classification_id": "JPAIS-CLS-986665",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-013",
       "predicate": "HAS_PROCEDURAL_STAGE",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-STG-FIRST-INSTANCE",
@@ -1871,7 +2300,7 @@
       "classification_id": "JPAIS-CLS-918633",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.7129,
+      "confidence_score": 0.7029,
       "is_synthetic": true
     },
     {
@@ -1968,6 +2397,32 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-015",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000001",
+      "object_label": "Criminal Law",
+      "classification_id": "JPAIS-CLS-228763",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-015",
+      "predicate": "HAS_LEGAL_DOMAIN",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000010",
+      "object_label": "Special Criminal Law",
+      "classification_id": "JPAIS-CLS-589810",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.8281,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-015",
       "predicate": "HAS_CASE_TYPE",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-CTYPE-PIDANA-BIASA",
@@ -1988,7 +2443,7 @@
       "classification_id": "JPAIS-CLS-400115",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.4978,
+      "confidence_score": 0.4606,
       "is_synthetic": true
     },
     {
@@ -1996,12 +2451,12 @@
       "subject_id": "SYN-2026-015",
       "predicate": "HAS_LEGAL_PRINCIPLE",
       "object_type": "TaxonomyConcept",
-      "object_id": "TAX-PRI-AAUPB",
-      "object_label": "General Principles of Good Governance (AAUPB)",
-      "classification_id": "JPAIS-CLS-535324",
+      "object_id": "JPAIS-TAX-000018",
+      "object_label": "Principle of Legal Certainty",
+      "classification_id": "JPAIS-CLS-171617",
       "review_status": "NEEDS_SOURCE_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.3269,
+      "confidence_score": 0.3775,
       "is_synthetic": true
     },
     {
@@ -2085,6 +2540,19 @@
     {
       "subject_type": "Judgment",
       "subject_id": "SYN-2026-015",
+      "predicate": "HAS_JUDICIAL_REASONING",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000029",
+      "object_label": "Evidentiary Assessment",
+      "classification_id": "JPAIS-CLS-103784",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.95,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-015",
       "predicate": "HAS_OUTCOME_REMEDY",
       "object_type": "TaxonomyConcept",
       "object_id": "TAX-OUT-DISCHARGE",
@@ -2105,7 +2573,20 @@
       "classification_id": "JPAIS-CLS-447675",
       "review_status": "PENDING_HUMAN_REVIEW",
       "confidence_type": "MODEL_ESTIMATE",
-      "confidence_score": 0.9165,
+      "confidence_score": 0.9204,
+      "is_synthetic": true
+    },
+    {
+      "subject_type": "Judgment",
+      "subject_id": "SYN-2026-015",
+      "predicate": "HAS_OUTCOME_REMEDY",
+      "object_type": "TaxonomyConcept",
+      "object_id": "JPAIS-TAX-000031",
+      "object_label": "Acquittal (Vrijspraak)",
+      "classification_id": "JPAIS-CLS-581938",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "confidence_type": "MODEL_ESTIMATE",
+      "confidence_score": 0.9204,
       "is_synthetic": true
     }
   ],
@@ -2119,6 +2600,28 @@
       "label": "Criminal Law",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-DOM-001 (v1.0.1): Metadata court register prefix indicates Criminal Law (Peradilan Umum). Matched: court_type:Pengadilan Tipikor, case_register_prefix:Pid.Sus, case_register_prefix:Pid.Sus-TPK.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-156888",
+      "judgment_id": "SYN-2026-001",
+      "metadata_id": "META-SYN-2026-001",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000001",
+      "label": "Criminal Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.0066, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-635949",
+      "judgment_id": "SYN-2026-001",
+      "metadata_id": "META-SYN-2026-001",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000004",
+      "label": "Administrative Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=3.9836, score=0.752).",
       "is_synthetic": true
     },
     {
@@ -2151,7 +2654,7 @@
       "taxonomy_concept_id": "TAX-ISS-PROCUREMENT-FRAUD",
       "label": "Public Procurement Irregularity",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=20.1519, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=22.2702, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2162,7 +2665,7 @@
       "taxonomy_concept_id": "TAX-ISS-BANKRUPTCY-DEBT-PROOF",
       "label": "Simple Proof of Due Debt in Bankruptcy/PKPU",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.2645, score=0.8416).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.9904, score=0.8771).",
       "is_synthetic": true
     },
     {
@@ -2184,7 +2687,7 @@
       "taxonomy_concept_id": "TAX-PRI-GOOD-FAITH",
       "label": "Principle of Good Faith (Itikad Baik)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.1645, score=0.7672).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.6623, score=0.8044).",
       "is_synthetic": true
     },
     {
@@ -2217,7 +2720,7 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=12.9509, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.6406, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2228,7 +2731,7 @@
       "taxonomy_concept_id": "TAX-EVD-DEFENDANT-STATEMENT",
       "label": "Defendant Statement (Keterangan Terdakwa)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.5483, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5244, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2239,7 +2742,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=12.139, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5072, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2250,7 +2753,18 @@
       "taxonomy_concept_id": "TAX-RSN-QUALIFICATION",
       "label": "Legal Qualification",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=16.1752, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=17.3624, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-970352",
+      "judgment_id": "SYN-2026-001",
+      "metadata_id": "META-SYN-2026-001",
+      "dimension": "judicial_reasoning",
+      "taxonomy_concept_id": "JPAIS-TAX-000029",
+      "label": "Evidentiary Assessment",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.0404, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2276,14 +2790,14 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-199306",
+      "classification_id": "JPAIS-CLS-883833",
       "judgment_id": "SYN-2026-001",
       "metadata_id": "META-SYN-2026-001",
       "dimension": "outcome_remedy",
-      "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
-      "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
+      "taxonomy_concept_id": "JPAIS-TAX-000032",
+      "label": "Damages / Compensation",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3151, score=0.8444).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.2116, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2327,7 +2841,7 @@
       "taxonomy_concept_id": "TAX-ISS-BANKRUPTCY-DEBT-PROOF",
       "label": "Simple Proof of Due Debt in Bankruptcy/PKPU",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=6.4584, score=0.8957).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=6.8187, score=0.9081).",
       "is_synthetic": true
     },
     {
@@ -2338,7 +2852,7 @@
       "taxonomy_concept_id": "TAX-ISS-CORRUPTION-STATE-LOSS",
       "label": "State Financial Loss in Corruption",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.9171, score=0.8211).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.5783, score=0.8581).",
       "is_synthetic": true
     },
     {
@@ -2349,7 +2863,18 @@
       "taxonomy_concept_id": "TAX-PRI-PRESUMPTION-INNOCENCE",
       "label": "Presumption of Innocence",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=19.6802, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=19.2828, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-643824",
+      "judgment_id": "SYN-2026-002",
+      "metadata_id": "META-SYN-2026-002",
+      "dimension": "legal_principle",
+      "taxonomy_concept_id": "JPAIS-TAX-000017",
+      "label": "Presumption of Innocence",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=17.9765, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2360,7 +2885,7 @@
       "taxonomy_concept_id": "TAX-PRI-LEGALITY",
       "label": "Principle of Legality (Nullum Crimen Sine Lege)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.9521, score=0.8233).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.2066, score=0.8384).",
       "is_synthetic": true
     },
     {
@@ -2382,7 +2907,7 @@
       "taxonomy_concept_id": "TAX-EVD-WITNESS",
       "label": "Witness Testimony (Keterangan Saksi)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=18.5095, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=17.9823, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2393,18 +2918,18 @@
       "taxonomy_concept_id": "TAX-EVD-DEFENDANT-STATEMENT",
       "label": "Defendant Statement (Keterangan Terdakwa)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.5483, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5244, score=0.95).",
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-265153",
+      "classification_id": "JPAIS-CLS-487709",
       "judgment_id": "SYN-2026-002",
       "metadata_id": "META-SYN-2026-002",
       "dimension": "evidence_type",
-      "taxonomy_concept_id": "TAX-EVD-EXPERT",
-      "label": "Expert Testimony (Keterangan Ahli)",
+      "taxonomy_concept_id": "JPAIS-TAX-000026",
+      "label": "Witness Testimony",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.664, score=0.9316).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=17.7775, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2415,7 +2940,18 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=12.1593, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.852, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-260065",
+      "judgment_id": "SYN-2026-002",
+      "metadata_id": "META-SYN-2026-002",
+      "dimension": "judicial_reasoning",
+      "taxonomy_concept_id": "JPAIS-TAX-000029",
+      "label": "Evidentiary Assessment",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.0224, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2426,7 +2962,7 @@
       "taxonomy_concept_id": "TAX-RSN-QUALIFICATION",
       "label": "Legal Qualification",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.4012, score=0.849).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.9514, score=0.8754).",
       "is_synthetic": true
     },
     {
@@ -2441,6 +2977,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-595921",
+      "judgment_id": "SYN-2026-002",
+      "metadata_id": "META-SYN-2026-002",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000031",
+      "label": "Acquittal (Vrijspraak)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=21.5871, score=0.95).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-229145",
       "judgment_id": "SYN-2026-002",
       "metadata_id": "META-SYN-2026-002",
@@ -2448,18 +2995,7 @@
       "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3151, score=0.8444).",
-      "is_synthetic": true
-    },
-    {
-      "classification_id": "JPAIS-CLS-572884",
-      "judgment_id": "SYN-2026-002",
-      "metadata_id": "META-SYN-2026-002",
-      "dimension": "outcome_remedy",
-      "taxonomy_concept_id": "TAX-OUT-DISCHARGE",
-      "label": "Discharge from All Charges (Lepas / Ontslag)",
-      "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.2923, score=0.7774).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.1569, score=0.8355).",
       "is_synthetic": true
     },
     {
@@ -2471,6 +3007,17 @@
       "label": "Civil Law",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-DOM-002 (v1.0.1): Metadata court register prefix indicates Civil Law (Perdata). Matched: case_register_prefix:Pdt.G.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-431818",
+      "judgment_id": "SYN-2026-003",
+      "metadata_id": "META-SYN-2026-003",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000002",
+      "label": "Civil Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=15.0168, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2507,6 +3054,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-104621",
+      "judgment_id": "SYN-2026-003",
+      "metadata_id": "META-SYN-2026-003",
+      "dimension": "legal_issue",
+      "taxonomy_concept_id": "JPAIS-TAX-000015",
+      "label": "Breach of Contract",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.8966, score=0.95).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-651648",
       "judgment_id": "SYN-2026-003",
       "metadata_id": "META-SYN-2026-003",
@@ -2536,7 +3094,7 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=13.7429, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=13.5413, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2547,7 +3105,18 @@
       "taxonomy_concept_id": "TAX-EVD-ELECTRONIC",
       "label": "Electronic Information / Document",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.2931, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.1179, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-506565",
+      "judgment_id": "SYN-2026-003",
+      "metadata_id": "META-SYN-2026-003",
+      "dimension": "evidence_type",
+      "taxonomy_concept_id": "JPAIS-TAX-000027",
+      "label": "Documentary Evidence",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=13.4309, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2558,7 +3127,7 @@
       "taxonomy_concept_id": "TAX-RSN-QUALIFICATION",
       "label": "Legal Qualification",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=8.6553, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=8.5859, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2569,7 +3138,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.201, score=0.7702).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.0129, score=0.7545).",
       "is_synthetic": true
     },
     {
@@ -2595,6 +3164,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-936149",
+      "judgment_id": "SYN-2026-003",
+      "metadata_id": "META-SYN-2026-003",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000032",
+      "label": "Damages / Compensation",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=15.6999, score=0.95).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-786139",
       "judgment_id": "SYN-2026-004",
       "metadata_id": "META-SYN-2026-004",
@@ -2614,6 +3194,17 @@
       "label": "Civil Law",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-DOM-002 (v1.0.1): Metadata court register prefix indicates Civil Law (Perdata). Matched: case_register_prefix:Pdt.G.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-676354",
+      "judgment_id": "SYN-2026-004",
+      "metadata_id": "META-SYN-2026-004",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000003",
+      "label": "Religious Court Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.9818, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2639,14 +3230,14 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-471659",
+      "classification_id": "JPAIS-CLS-830007",
       "judgment_id": "SYN-2026-004",
       "metadata_id": "META-SYN-2026-004",
       "dimension": "legal_principle",
-      "taxonomy_concept_id": "TAX-PRI-AAUPB",
-      "label": "General Principles of Good Governance (AAUPB)",
+      "taxonomy_concept_id": "JPAIS-TAX-000018",
+      "label": "Principle of Legal Certainty",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=1.1309, score=0.3269).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=1.3544, score=0.3775).",
       "is_synthetic": true
     },
     {
@@ -2668,7 +3259,7 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=13.7429, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=13.5413, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2679,18 +3270,18 @@
       "taxonomy_concept_id": "TAX-EVD-WITNESS",
       "label": "Witness Testimony (Keterangan Saksi)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.1407, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.6583, score=0.95).",
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-795931",
+      "classification_id": "JPAIS-CLS-743943",
       "judgment_id": "SYN-2026-004",
       "metadata_id": "META-SYN-2026-004",
       "dimension": "evidence_type",
-      "taxonomy_concept_id": "TAX-EVD-EXPERT",
-      "label": "Expert Testimony (Keterangan Ahli)",
+      "taxonomy_concept_id": "JPAIS-TAX-000026",
+      "label": "Witness Testimony",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.664, score=0.9316).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.1837, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2701,7 +3292,18 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.5492, score=0.9288).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.2717, score=0.9215).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-333856",
+      "judgment_id": "SYN-2026-004",
+      "metadata_id": "META-SYN-2026-004",
+      "dimension": "judicial_reasoning",
+      "taxonomy_concept_id": "JPAIS-TAX-000029",
+      "label": "Evidentiary Assessment",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=6.9494, score=0.9122).",
       "is_synthetic": true
     },
     {
@@ -2716,6 +3318,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-326986",
+      "judgment_id": "SYN-2026-004",
+      "metadata_id": "META-SYN-2026-004",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000033",
+      "label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.4187, score=0.9255).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-607111",
       "judgment_id": "SYN-2026-004",
       "metadata_id": "META-SYN-2026-004",
@@ -2723,7 +3336,7 @@
       "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.2164, score=0.92).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.0974, score=0.9166).",
       "is_synthetic": true
     },
     {
@@ -2738,6 +3351,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-388123",
+      "judgment_id": "SYN-2026-005",
+      "metadata_id": "META-SYN-2026-005",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000004",
+      "label": "Administrative Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=15.8942, score=0.95).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-840324",
       "judgment_id": "SYN-2026-005",
       "metadata_id": "META-SYN-2026-005",
@@ -2745,7 +3369,7 @@
       "taxonomy_concept_id": "TAX-DOM-CONSTITUTIONAL",
       "label": "Constitutional Law",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.9184, score=0.9374).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.7191, score=0.9329).",
       "is_synthetic": true
     },
     {
@@ -2778,7 +3402,7 @@
       "taxonomy_concept_id": "TAX-ISS-CORRUPTION-STATE-LOSS",
       "label": "State Financial Loss in Corruption",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.7964, score=0.8685).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=6.2198, score=0.8866).",
       "is_synthetic": true
     },
     {
@@ -2789,7 +3413,7 @@
       "taxonomy_concept_id": "TAX-ISS-TENDER-CONSPIRACY",
       "label": "Bid Rigging / Tender Conspiracy",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.5451, score=0.7962).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.8815, score=0.8189).",
       "is_synthetic": true
     },
     {
@@ -2822,7 +3446,7 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=2.5382, score=0.5887).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=2.5672, score=0.5928).",
       "is_synthetic": true
     },
     {
@@ -2833,7 +3457,7 @@
       "taxonomy_concept_id": "TAX-RSN-PROCEDURAL",
       "label": "Procedural Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=16.1002, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=17.6761, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2844,7 +3468,7 @@
       "taxonomy_concept_id": "TAX-RSN-ADMINISTRATIVE",
       "label": "Administrative-Law Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=14.0149, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=15.4683, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2859,6 +3483,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-966691",
+      "judgment_id": "SYN-2026-005",
+      "metadata_id": "META-SYN-2026-005",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000033",
+      "label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.4187, score=0.9255).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-953989",
       "judgment_id": "SYN-2026-005",
       "metadata_id": "META-SYN-2026-005",
@@ -2866,7 +3501,7 @@
       "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.2164, score=0.92).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.0974, score=0.9166).",
       "is_synthetic": true
     },
     {
@@ -2888,7 +3523,7 @@
       "taxonomy_concept_id": "TAX-CTYPE-PERDATA-PERMOHONAN",
       "label": "Civil Petition",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.9753, score=0.8247).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.6251, score=0.8604).",
       "is_synthetic": true
     },
     {
@@ -2910,7 +3545,7 @@
       "taxonomy_concept_id": "TAX-PRI-PRESUMPTION-INNOCENCE",
       "label": "Presumption of Innocence",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=2.6044, score=0.5981).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=2.5603, score=0.5918).",
       "is_synthetic": true
     },
     {
@@ -2932,7 +3567,18 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=10.1778, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.0734, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-663401",
+      "judgment_id": "SYN-2026-006",
+      "metadata_id": "META-SYN-2026-006",
+      "dimension": "evidence_type",
+      "taxonomy_concept_id": "JPAIS-TAX-000027",
+      "label": "Documentary Evidence",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.1722, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2943,7 +3589,7 @@
       "taxonomy_concept_id": "TAX-EVD-ELECTRONIC",
       "label": "Electronic Information / Document",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.7327, score=0.8092).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.9995, score=0.8262).",
       "is_synthetic": true
     },
     {
@@ -2954,7 +3600,18 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=10.9558, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.7546, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-104913",
+      "judgment_id": "SYN-2026-006",
+      "metadata_id": "META-SYN-2026-006",
+      "dimension": "judicial_reasoning",
+      "taxonomy_concept_id": "JPAIS-TAX-000029",
+      "label": "Evidentiary Assessment",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.0103, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -2969,17 +3626,6 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-535725",
-      "judgment_id": "SYN-2026-006",
-      "metadata_id": "META-SYN-2026-006",
-      "dimension": "outcome_remedy",
-      "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
-      "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
-      "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3151, score=0.8444).",
-      "is_synthetic": true
-    },
-    {
       "classification_id": "JPAIS-CLS-843408",
       "judgment_id": "SYN-2026-006",
       "metadata_id": "META-SYN-2026-006",
@@ -2987,7 +3633,18 @@
       "taxonomy_concept_id": "TAX-OUT-CLAIM-REJECTED",
       "label": "Claim Rejected on Merits (Tolak)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.7599, score=0.811).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.3885, score=0.8483).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-535725",
+      "judgment_id": "SYN-2026-006",
+      "metadata_id": "META-SYN-2026-006",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
+      "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.1569, score=0.8355).",
       "is_synthetic": true
     },
     {
@@ -2999,6 +3656,17 @@
       "label": "Tax Law",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-DOM-006 (v1.0.1): Metadata court_type indicates Tax Law. Matched: court_type:Pengadilan Pajak, case_register_prefix:PP.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-785219",
+      "judgment_id": "SYN-2026-007",
+      "metadata_id": "META-SYN-2026-007",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000006",
+      "label": "Tax Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.4172, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3042,7 +3710,18 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=10.1778, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.0734, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-120490",
+      "judgment_id": "SYN-2026-007",
+      "metadata_id": "META-SYN-2026-007",
+      "dimension": "evidence_type",
+      "taxonomy_concept_id": "JPAIS-TAX-000027",
+      "label": "Documentary Evidence",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.1722, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3053,7 +3732,7 @@
       "taxonomy_concept_id": "TAX-EVD-ELECTRONIC",
       "label": "Electronic Information / Document",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.7327, score=0.8092).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.9995, score=0.8262).",
       "is_synthetic": true
     },
     {
@@ -3064,7 +3743,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.201, score=0.7702).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.0129, score=0.7545).",
       "is_synthetic": true
     },
     {
@@ -3079,6 +3758,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-714305",
+      "judgment_id": "SYN-2026-007",
+      "metadata_id": "META-SYN-2026-007",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "TAX-OUT-CLAIM-GRANTED",
+      "label": "Claim Granted (Full or Partial)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.4718, score=0.7909).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-723052",
       "judgment_id": "SYN-2026-008",
       "metadata_id": "META-SYN-2026-008",
@@ -3087,6 +3777,17 @@
       "label": "Constitutional Law",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-DOM-009 (v1.0.1): Metadata court_type indicates Constitutional Law (Mahkamah Konstitusi). Matched: court_type:Mahkamah Konstitusi, case_register_prefix:PUU.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-121814",
+      "judgment_id": "SYN-2026-008",
+      "metadata_id": "META-SYN-2026-008",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000009",
+      "label": "Constitutional Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=9.8636, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3112,6 +3813,17 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-354991",
+      "judgment_id": "SYN-2026-008",
+      "metadata_id": "META-SYN-2026-008",
+      "dimension": "legal_principle",
+      "taxonomy_concept_id": "JPAIS-TAX-000018",
+      "label": "Principle of Legal Certainty",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=9.4824, score=0.95).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-172156",
       "judgment_id": "SYN-2026-008",
       "metadata_id": "META-SYN-2026-008",
@@ -3119,7 +3831,7 @@
       "taxonomy_concept_id": "TAX-PRI-PROPORTIONALITY",
       "label": "Principle of Proportionality",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3832, score=0.848).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=6.0189, score=0.8783).",
       "is_synthetic": true
     },
     {
@@ -3130,7 +3842,7 @@
       "taxonomy_concept_id": "TAX-PRI-AAUPB",
       "label": "General Principles of Good Governance (AAUPB)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.1217, score=0.7637).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.0701, score=0.7594).",
       "is_synthetic": true
     },
     {
@@ -3152,7 +3864,7 @@
       "taxonomy_concept_id": "TAX-RSN-CONSTITUTIONAL",
       "label": "Constitutional Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=16.8941, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=18.9214, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3163,7 +3875,7 @@
       "taxonomy_concept_id": "TAX-RSN-PROCEDURAL",
       "label": "Procedural Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.8203, score=0.9352).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=8.1503, score=0.9423).",
       "is_synthetic": true
     },
     {
@@ -3174,7 +3886,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=6.2479, score=0.8877).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=6.2194, score=0.8866).",
       "is_synthetic": true
     },
     {
@@ -3196,7 +3908,18 @@
       "taxonomy_concept_id": "TAX-OUT-CLAIM-REJECTED",
       "label": "Claim Rejected on Merits (Tolak)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.7599, score=0.811).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.3885, score=0.8483).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-924827",
+      "judgment_id": "SYN-2026-008",
+      "metadata_id": "META-SYN-2026-008",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "TAX-OUT-CLAIM-GRANTED",
+      "label": "Claim Granted (Full or Partial)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.4718, score=0.7909).",
       "is_synthetic": true
     },
     {
@@ -3211,14 +3934,25 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-921332",
+      "classification_id": "JPAIS-CLS-681430",
       "judgment_id": "SYN-2026-009",
       "metadata_id": "META-SYN-2026-009",
       "dimension": "legal_domain",
-      "taxonomy_concept_id": "TAX-DOM-CRIMINAL",
+      "taxonomy_concept_id": "JPAIS-TAX-000005",
+      "label": "Military Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=13.0309, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-568989",
+      "judgment_id": "SYN-2026-009",
+      "metadata_id": "META-SYN-2026-009",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000001",
       "label": "Criminal Law",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.1514, score=0.7661).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.4128, score=0.7866).",
       "is_synthetic": true
     },
     {
@@ -3251,7 +3985,7 @@
       "taxonomy_concept_id": "TAX-EVD-WITNESS",
       "label": "Witness Testimony (Keterangan Saksi)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.1407, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.6583, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3262,18 +3996,18 @@
       "taxonomy_concept_id": "TAX-EVD-DEFENDANT-STATEMENT",
       "label": "Defendant Statement (Keterangan Terdakwa)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.5483, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5244, score=0.95).",
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-388530",
+      "classification_id": "JPAIS-CLS-523777",
       "judgment_id": "SYN-2026-009",
       "metadata_id": "META-SYN-2026-009",
       "dimension": "evidence_type",
-      "taxonomy_concept_id": "TAX-EVD-EXPERT",
-      "label": "Expert Testimony (Keterangan Ahli)",
+      "taxonomy_concept_id": "JPAIS-TAX-000026",
+      "label": "Witness Testimony",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.664, score=0.9316).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.1837, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3284,7 +4018,7 @@
       "taxonomy_concept_id": "TAX-RSN-FACT",
       "label": "Fact Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=3.5472, score=0.7111).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=3.9789, score=0.7516).",
       "is_synthetic": true
     },
     {
@@ -3310,14 +4044,25 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-720033",
+      "classification_id": "JPAIS-CLS-967135",
+      "judgment_id": "SYN-2026-010",
+      "metadata_id": "META-SYN-2026-010",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000008",
+      "label": "Competition Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=14.6372, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-181818",
       "judgment_id": "SYN-2026-010",
       "metadata_id": "META-SYN-2026-010",
       "dimension": "case_type",
-      "taxonomy_concept_id": "TAX-CTYPE-PERDATA-PERMOHONAN",
-      "label": "Civil Petition",
+      "taxonomy_concept_id": "JPAIS-TAX-000013",
+      "label": "Administrative Dispute Case",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.9753, score=0.8247).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.6463, score=0.8614).",
       "is_synthetic": true
     },
     {
@@ -3339,7 +4084,7 @@
       "taxonomy_concept_id": "TAX-ISS-CORRUPTION-STATE-LOSS",
       "label": "State Financial Loss in Corruption",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.9171, score=0.8211).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.5783, score=0.8581).",
       "is_synthetic": true
     },
     {
@@ -3350,7 +4095,7 @@
       "taxonomy_concept_id": "TAX-ISS-NARCOTICS-POSSESSION",
       "label": "Narcotics Possession and Trafficking",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.6127, score=0.801).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.1972, score=0.8378).",
       "is_synthetic": true
     },
     {
@@ -3361,7 +4106,7 @@
       "taxonomy_concept_id": "TAX-PRI-LEGALITY",
       "label": "Principle of Legality (Nullum Crimen Sine Lege)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=1.609, score=0.4306).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=1.7545, score=0.4589).",
       "is_synthetic": true
     },
     {
@@ -3383,7 +4128,7 @@
       "taxonomy_concept_id": "TAX-EVD-ELECTRONIC",
       "label": "Electronic Information / Document",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=2.1945, score=0.5361).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=2.5672, score=0.5928).",
       "is_synthetic": true
     },
     {
@@ -3394,7 +4139,7 @@
       "taxonomy_concept_id": "TAX-RSN-STATUTORY",
       "label": "Statutory Interpretation",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=1.84, score=0.4748).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=2.0038, score=0.5041).",
       "is_synthetic": true
     },
     {
@@ -3416,7 +4161,18 @@
       "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3151, score=0.8444).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.1569, score=0.8355).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-953613",
+      "judgment_id": "SYN-2026-010",
+      "metadata_id": "META-SYN-2026-010",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000033",
+      "label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.8123, score=0.8144).",
       "is_synthetic": true
     },
     {
@@ -3431,12 +4187,23 @@
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-481366",
+      "classification_id": "JPAIS-CLS-739041",
+      "judgment_id": "SYN-2026-011",
+      "metadata_id": "META-SYN-2026-011",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000002",
+      "label": "Civil Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.3918, score=0.9248).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-870244",
       "judgment_id": "SYN-2026-011",
       "metadata_id": "META-SYN-2026-011",
       "dimension": "case_type",
-      "taxonomy_concept_id": "TAX-CTYPE-PERDATA-GUGATAN",
-      "label": "Civil Lawsuit",
+      "taxonomy_concept_id": "JPAIS-TAX-000012",
+      "label": "Civil Contentious Lawsuit",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Taxonomy SYNONYM match on source label 'Perdata Gugatan Banding'.",
       "is_synthetic": true
@@ -3453,6 +4220,28 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-935594",
+      "judgment_id": "SYN-2026-011",
+      "metadata_id": "META-SYN-2026-011",
+      "dimension": "legal_issue",
+      "taxonomy_concept_id": "JPAIS-TAX-000015",
+      "label": "Breach of Contract",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.8966, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-535050",
+      "judgment_id": "SYN-2026-011",
+      "metadata_id": "META-SYN-2026-011",
+      "dimension": "legal_issue",
+      "taxonomy_concept_id": "TAX-ISS-UNLAWFUL-ACT",
+      "label": "Unlawful Act (Perbuatan Melawan Hukum)",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=3.9969, score=0.7531).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-922743",
       "judgment_id": "SYN-2026-011",
       "metadata_id": "META-SYN-2026-011",
@@ -3460,7 +4249,7 @@
       "taxonomy_concept_id": "TAX-PRI-GOOD-FAITH",
       "label": "Principle of Good Faith (Itikad Baik)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=14.2581, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=15.5906, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3482,7 +4271,7 @@
       "taxonomy_concept_id": "TAX-RSN-PROCEDURAL",
       "label": "Procedural Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=14.8857, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=16.2939, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3493,7 +4282,7 @@
       "taxonomy_concept_id": "TAX-RSN-QUALIFICATION",
       "label": "Legal Qualification",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.5827, score=0.7989).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.686, score=0.806).",
       "is_synthetic": true
     },
     {
@@ -3505,6 +4294,17 @@
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
       "explanation": "Rule RULE-OUT-006 (v1.0.0): Dispositive clause indicates procedural inadmissibility (NO). Matched: tidak dapat diterima, niet ontvankelijk verklaard.",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-852449",
+      "judgment_id": "SYN-2026-011",
+      "metadata_id": "META-SYN-2026-011",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000033",
+      "label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=22.1206, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3559,7 +4359,18 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=10.1778, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.0734, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-752359",
+      "judgment_id": "SYN-2026-012",
+      "metadata_id": "META-SYN-2026-012",
+      "dimension": "evidence_type",
+      "taxonomy_concept_id": "JPAIS-TAX-000027",
+      "label": "Documentary Evidence",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.1722, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3570,7 +4381,7 @@
       "taxonomy_concept_id": "TAX-EVD-ELECTRONIC",
       "label": "Electronic Information / Document",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.7327, score=0.8092).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.9995, score=0.8262).",
       "is_synthetic": true
     },
     {
@@ -3581,7 +4392,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=4.201, score=0.7702).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.0129, score=0.7545).",
       "is_synthetic": true
     },
     {
@@ -3603,7 +4414,18 @@
       "taxonomy_concept_id": "TAX-OUT-INADMISSIBLE",
       "label": "Inadmissible / Procedural Dismissal (Niet Ontvankelijk Verklaard)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=5.3151, score=0.8444).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.1569, score=0.8355).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-901029",
+      "judgment_id": "SYN-2026-012",
+      "metadata_id": "META-SYN-2026-012",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000033",
+      "label": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=4.8123, score=0.8144).",
       "is_synthetic": true
     },
     {
@@ -3625,7 +4447,18 @@
       "taxonomy_concept_id": "TAX-DOM-COMPETITION",
       "label": "Competition Law",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=10.7888, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.8106, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-822303",
+      "judgment_id": "SYN-2026-013",
+      "metadata_id": "META-SYN-2026-013",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000008",
+      "label": "Competition Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.0935, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3669,7 +4502,18 @@
       "taxonomy_concept_id": "TAX-ISS-PROCUREMENT-FRAUD",
       "label": "Public Procurement Irregularity",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=16.3399, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=18.0497, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-986665",
+      "judgment_id": "SYN-2026-013",
+      "metadata_id": "META-SYN-2026-013",
+      "dimension": "legal_issue",
+      "taxonomy_concept_id": "JPAIS-TAX-000014",
+      "label": "Absolute Subject-Matter Jurisdiction",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.492, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3691,7 +4535,7 @@
       "taxonomy_concept_id": "TAX-EVD-DOCUMENTARY",
       "label": "Documentary Evidence (Surat)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=3.5651, score=0.7129).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=3.4679, score=0.7029).",
       "is_synthetic": true
     },
     {
@@ -3702,7 +4546,7 @@
       "taxonomy_concept_id": "TAX-RSN-JURISDICTIONAL",
       "label": "Jurisdictional Reasoning",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=9.826, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=9.5335, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3772,6 +4616,28 @@
       "is_synthetic": true
     },
     {
+      "classification_id": "JPAIS-CLS-228763",
+      "judgment_id": "SYN-2026-015",
+      "metadata_id": "META-SYN-2026-015",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000001",
+      "label": "Criminal Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=9.2324, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-589810",
+      "judgment_id": "SYN-2026-015",
+      "metadata_id": "META-SYN-2026-015",
+      "dimension": "legal_domain",
+      "taxonomy_concept_id": "JPAIS-TAX-000010",
+      "label": "Special Criminal Law",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=5.0313, score=0.8281).",
+      "is_synthetic": true
+    },
+    {
       "classification_id": "JPAIS-CLS-622046",
       "judgment_id": "SYN-2026-015",
       "metadata_id": "META-SYN-2026-015",
@@ -3790,18 +4656,18 @@
       "taxonomy_concept_id": "TAX-ISS-UNLAWFUL-ACT",
       "label": "Unlawful Act (Perbuatan Melawan Hukum)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=1.9676, score=0.4978).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=1.7635, score=0.4606).",
       "is_synthetic": true
     },
     {
-      "classification_id": "JPAIS-CLS-535324",
+      "classification_id": "JPAIS-CLS-171617",
       "judgment_id": "SYN-2026-015",
       "metadata_id": "META-SYN-2026-015",
       "dimension": "legal_principle",
-      "taxonomy_concept_id": "TAX-PRI-AAUPB",
-      "label": "General Principles of Good Governance (AAUPB)",
+      "taxonomy_concept_id": "JPAIS-TAX-000018",
+      "label": "Principle of Legal Certainty",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=1.1309, score=0.3269).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=1.3544, score=0.3775).",
       "is_synthetic": true
     },
     {
@@ -3823,7 +4689,7 @@
       "taxonomy_concept_id": "TAX-EVD-WITNESS",
       "label": "Witness Testimony (Keterangan Saksi)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.1407, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=10.6583, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3834,7 +4700,7 @@
       "taxonomy_concept_id": "TAX-EVD-DEFENDANT-STATEMENT",
       "label": "Defendant Statement (Keterangan Terdakwa)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.5483, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5244, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3845,7 +4711,7 @@
       "taxonomy_concept_id": "TAX-EVD-INDICATION",
       "label": "Circumstantial Indication (Petunjuk)",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=13.9004, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=14.1956, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3856,7 +4722,7 @@
       "taxonomy_concept_id": "TAX-RSN-EVIDENCE",
       "label": "Evidence Assessment",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=12.139, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.5072, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3867,7 +4733,18 @@
       "taxonomy_concept_id": "TAX-RSN-QUALIFICATION",
       "label": "Legal Qualification",
       "review_status": "NEEDS_SOURCE_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=11.9807, score=0.95).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=12.4958, score=0.95).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-103784",
+      "judgment_id": "SYN-2026-015",
+      "metadata_id": "META-SYN-2026-015",
+      "dimension": "judicial_reasoning",
+      "taxonomy_concept_id": "JPAIS-TAX-000029",
+      "label": "Evidentiary Assessment",
+      "review_status": "NEEDS_SOURCE_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=11.0404, score=0.95).",
       "is_synthetic": true
     },
     {
@@ -3889,7 +4766,18 @@
       "taxonomy_concept_id": "TAX-OUT-ACQUITTAL",
       "label": "Acquittal (Bebas / Vrijspraak)",
       "review_status": "PENDING_HUMAN_REVIEW",
-      "explanation": "BM25 Indonesian legal text similarity (raw=7.0945, score=0.9165).",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.2299, score=0.9204).",
+      "is_synthetic": true
+    },
+    {
+      "classification_id": "JPAIS-CLS-581938",
+      "judgment_id": "SYN-2026-015",
+      "metadata_id": "META-SYN-2026-015",
+      "dimension": "outcome_remedy",
+      "taxonomy_concept_id": "JPAIS-TAX-000031",
+      "label": "Acquittal (Vrijspraak)",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "explanation": "BM25 Indonesian legal text similarity (raw=7.2299, score=0.9204).",
       "is_synthetic": true
     }
   ]
