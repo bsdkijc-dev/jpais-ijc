@@ -1,0 +1,3 @@
+object_id,object_type,current_version,previous_version,change_summary,changed_by,review_status,release_status
+00-governance-and-standards,GOVERNANCE_FRAMEWORK,1.0.0,0.0.0,Initial proposed governance charter policies standards schemas and validation suite,JPAIS-IJC-GOV-001,PROPOSED,DRAFT
+DS-SYN-0001,DATASET,1.0.0,0.0.0,Initial synthetic S0 dataset registration example,JPAIS-IJC-GOV-001,PROPOSED,REGISTERED

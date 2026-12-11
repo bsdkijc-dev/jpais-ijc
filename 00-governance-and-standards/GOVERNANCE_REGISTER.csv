@@ -1,0 +1,5 @@
+governance_id,governance_area,document_name,owner_role,responsible_role,review_status,approval_status,effective_date,review_date,version
+GOV-CHR-001,Institutional Governance,GOVERNANCE_CHARTER.md,Project Governance Lead (TO_BE_ASSIGNED),Project Governance Lead (TO_BE_ASSIGNED),PROPOSED,PENDING_HUMAN_REVIEW,,2027-12-11,1.0.0
+GOV-PRI-001,Core Principles,GOVERNANCE_PRINCIPLES.md,Project Governance Lead (TO_BE_ASSIGNED),Data Governance Lead (TO_BE_ASSIGNED),PROPOSED,PENDING_HUMAN_REVIEW,,2027-12-11,1.0.0
+POL-DG-001,Data Lifecycle,DATA_GOVERNANCE_POLICY.md,Data Governance Lead (TO_BE_ASSIGNED),Data Steward (TO_BE_ASSIGNED),PROPOSED,PENDING_HUMAN_REVIEW,,2027-12-11,1.0.0
+REG-RSK-001,Risk Management,RISK_REGISTER.md,Project Governance Lead (TO_BE_ASSIGNED),All Role Owners (TO_BE_ASSIGNED),PROPOSED,PENDING_HUMAN_REVIEW,,2027-03-11,1.0.0

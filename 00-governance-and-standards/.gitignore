@@ -1,0 +1,54 @@
+# JPAIS-IJC Governance & Security .gitignore Recommendation
+# Never commit secrets, restricted data, unredacted judgments, or local PII logs.
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+credentials/
+*credentials*.json
+*secret*.yaml
+
+# Private, Restricted, Confidential, and Unredacted Judicial Data
+data/private/
+data/restricted/
+data/confidential/
+data/p2_internal/
+data/p3_confidential/
+data/p4_highly_restricted/
+unredacted_judgments/
+raw_judgments/
+pii_extracts/
+
+# Local Databases Containing Restricted Records
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# Backup Archives & Temporary Exports
+backups/
+*.tar.gz
+*.zip
+*.7z
+*.bak
+exports/temp/
+tmp/
+
+# Local Logs Containing Sensitive Information
+logs/
+*.log
+!reports/audit_log.jsonl
+
+# Python & IDE Artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store

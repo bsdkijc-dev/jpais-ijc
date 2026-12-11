@@ -1,0 +1,21 @@
+# JPAIS-IJC Dataset Registration Template
+# Conform to schemas/dataset.schema.json
+# Note: Do not mark legal_review_status/privacy_review_status as APPROVED without actual human review.
+
+dataset_id: "DS-SYN-0001"
+dataset_name: "Replace with descriptive dataset name"
+description: "Replace with clear, accurate description of dataset scope and synthetic/public status."
+domain: "judicial_transparency"
+source: "Synthetic Generator / Court Portal Name"
+source_url: "https://example.invalid/synthetic-source"
+collection_date: "2026-12-11"
+owner_role: "Data Governance Lead (TO_BE_ASSIGNED)"
+steward_role: "Data Steward (TO_BE_ASSIGNED)"
+classification: "P1" # Default for public source: P1; Synthetic: S0
+legal_review_status: "PENDING"
+privacy_review_status: "PENDING"
+quality_status: "PENDING"
+publication_status: "DRAFT"
+version: "0.1.0"
+provenance_reference: "PROV-SYN-0001"
+approval_reference: "APP-PENDING-0001"

@@ -1,0 +1,3 @@
+approval_id,object_type,object_id,action,submitted_by,reviewed_by,decision,conditions,evidence_reference,timestamp
+APP-PENDING-0001,STANDARD,00-governance-and-standards-v1.0.0,Initial baseline governance framework review,JPAIS-IJC-GOV-001,Project Governance Lead (TO_BE_ASSIGNED),PENDING_HUMAN_REVIEW,Awaiting formal human appointment and sign-off,reports/INITIAL_GOVERNANCE_ASSESSMENT.md,2026-12-11T04:15:00Z
+APP-SYN-0001,DATASET,DS-SYN-0001,Synthetic baseline validation registration,Data Steward (TO_BE_ASSIGNED),Publication Approver (TO_BE_ASSIGNED),PENDING_HUMAN_REVIEW,Synthetic S0 test fixture only; not for production release,examples/synthetic_dataset_record.yaml,2026-12-11T04:15:00Z

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/judgment_metadata.schema.json",
+  "title": "JPAIS-IJC Judgment Metadata Schema",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "judgment_id",
+    "source_identifier",
+    "court_name",
+    "jurisdiction",
+    "case_number",
+    "judgment_date",
+    "case_type",
+    "source_url",
+    "source_document_hash",
+    "extraction_method",
+    "classification",
+    "verification_status",
+    "provenance_reference"
+  ],
+  "properties": {
+    "judgment_id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[A-Z0-9][A-Z0-9_-]+$"
+    },
+    "source_identifier": { "type": "string", "minLength": 2 },
+    "court_name": { "type": "string", "minLength": 2 },
+    "jurisdiction": { "type": "string", "minLength": 2 },
+    "case_number": { "type": "string", "minLength": 2 },
+    "judgment_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "case_type": { "type": "string", "minLength": 2 },
+    "source_url": { "type": "string", "minLength": 1 },
+    "source_document_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "extraction_method": {
+      "type": "string",
+      "enum": ["MANUAL", "AUTOMATED_PARSER", "HYBRID", "SYNTHETIC_GENERATOR"]
+    },
+    "classification": {
+      "type": "string",
+      "enum": ["P0", "P1", "P2", "P3", "P4", "S0"]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["UNVERIFIED", "MACHINE_VERIFIED", "HUMAN_VERIFIED", "SYNTHETIC_VERIFIED"]
+    },
+    "provenance_reference": { "type": "string", "minLength": 3 },
+    "is_synthetic": { "type": "boolean" }
+  }
+}

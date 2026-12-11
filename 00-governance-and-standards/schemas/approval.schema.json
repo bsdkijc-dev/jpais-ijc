@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jpais-ijc.local/schemas/approval.schema.json",
+  "title": "JPAIS-IJC Human Approval Schema",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "approval_id",
+    "object_type",
+    "object_id",
+    "requested_action",
+    "reviewer_role",
+    "decision",
+    "conditions",
+    "decision_timestamp",
+    "evidence_reference"
+  ],
+  "properties": {
+    "approval_id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[A-Z0-9][A-Z0-9_-]+$"
+    },
+    "object_type": {
+      "type": "string",
+      "enum": ["DATASET", "STANDARD", "SCHEMA", "ANNOTATION_BATCH", "CHANGE_REQUEST", "RELEASE"]
+    },
+    "object_id": { "type": "string", "minLength": 2 },
+    "requested_action": { "type": "string", "minLength": 3 },
+    "reviewer_role": {
+      "type": "string",
+      "minLength": 2,
+      "not": {
+        "enum": ["AUTOMATED", "AI", "BOT", "SYSTEM", "AUTO_APPROVE"]
+      }
+    },
+    "decision": {
+      "type": "string",
+      "enum": ["PENDING_HUMAN_REVIEW", "APPROVED", "APPROVED_WITH_CONDITIONS", "REJECTED", "DEFERRED"]
+    },
+    "conditions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "decision_timestamp": { "type": "string", "minLength": 10 },
+    "evidence_reference": { "type": "string", "minLength": 3 }
+  }
+}

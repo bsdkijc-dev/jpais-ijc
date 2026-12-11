@@ -1,0 +1,20 @@
+# Synthetic S0 Dataset Registration Example
+# Not a real judicial dataset; for governance validation and testing only.
+
+dataset_id: "DS-SYN-0001"
+dataset_name: "JPAIS-IJC Synthetic Judicial Governance Test Dataset"
+description: "Artificial S0 test dataset containing zero real personal or court records, used to validate governance schemas and publication gates."
+domain: "judicial_transparency_synthetic"
+source: "JPAIS-IJC Synthetic Data Generator (S0)"
+source_url: "https://example.invalid/jpais-ijc/synthetic/ds-syn-0001"
+collection_date: "2026-12-11"
+owner_role: "Data Governance Lead (TO_BE_ASSIGNED)"
+steward_role: "Data Steward (TO_BE_ASSIGNED)"
+classification: "S0"
+legal_review_status: "APPROVED"
+privacy_review_status: "NOT_APPLICABLE_SYNTHETIC"
+quality_status: "PASSED"
+publication_status: "REGISTERED"
+version: "1.0.0"
+provenance_reference: "PROV-SYN-0001"
+approval_reference: "APP-SYN-0001"

@@ -1,0 +1,18 @@
+# JPAIS-IJC Judgment Metadata Template
+# Conform to schemas/judgment_metadata.schema.json
+# Never fabricate real court judgment records; use S0 synthetic identifiers for testing.
+
+judgment_id: "SYN-JDG-0001"
+source_identifier: "SYN-SRC-0001"
+court_name: "Synthetic District Court (Example)"
+jurisdiction: "Indonesia - Synthetic Test Jurisdiction"
+case_number: "SYN/001/2026"
+judgment_date: "2026-01-15"
+case_type: "SYNTHETIC_TEST"
+source_url: "https://example.invalid/synthetic-judgment/0001"
+source_document_hash: "0000000000000000000000000000000000000000000000000000000000000000"
+extraction_method: "SYNTHETIC_GENERATOR"
+classification: "S0"
+verification_status: "SYNTHETIC_VERIFIED"
+provenance_reference: "PROV-SYN-0001"
+is_synthetic: true

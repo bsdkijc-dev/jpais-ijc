@@ -1,0 +1,13 @@
+{
+  "approval_id": "APP-SYN-0001",
+  "object_type": "DATASET",
+  "object_id": "DS-SYN-0001",
+  "requested_action": "REGISTER_SYNTHETIC_TEST_FIXTURE",
+  "reviewer_role": "Publication Approver (TO_BE_ASSIGNED)",
+  "decision": "PENDING_HUMAN_REVIEW",
+  "conditions": [
+    "Synthetic S0 test fixture only; not for production release"
+  ],
+  "decision_timestamp": "2026-12-11T04:15:00Z",
+  "evidence_reference": "examples/synthetic_dataset_record.yaml"
+}

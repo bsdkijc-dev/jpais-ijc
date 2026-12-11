@@ -1,0 +1,7 @@
+classification_code,classification_name,meaning,default_treatment,republication_allowed,human_review_required,encryption_required,audit_logging_required,notes
+P0,Public Approved,Explicitly approved for public release,Publish within approved scope,true,true,false,true,Requires prior legal privacy quality and human approval
+P1,Public Source Review Required,Publicly accessible but not yet approved for republication or processing,Hold pending review,false,true,false,true,Default tier for newly collected public judgments
+P2,Internal,Internal project working materials,Restricted access,false,true,true,true,Excluded from public Git and external transmission
+P3,Confidential,Sensitive or confidential information,Strict access restrictions,false,true,true,true,Strict local isolation and access logging
+P4,Highly Restricted,Highly sensitive information or material with substantial privacy/security risks,Isolate; require specific authorisation,false,true,true,true,Isolated chmod 700 encrypted storage only
+S0,Synthetic,Artificial test data without real personal records,Publish only after validation,true,true,false,true,Must contain zero real personal or confidential records

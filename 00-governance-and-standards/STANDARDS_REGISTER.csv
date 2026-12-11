@@ -1,0 +1,18 @@
+standard_id,standard_name,scope,mandatory_or_advisory,applicable_directories,version,status,approval_reference
+STD-DC-001,DATA_CLASSIFICATION_STANDARD.md,Data classification tiers P0-P4 and S0,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-DAC-001,DATA_ACCESS_CONTROL_STANDARD.md,Least privilege and local storage segregation,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-PA-001,PRIVACY_AND_ANONYMISATION_STANDARD.md,PII minimisation and human-verified redaction,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-JC-001,JUDGMENT_COLLECTION_STANDARD.md,Public judgment acquisition and SHA-256 hashing,MANDATORY,jpais-ijc/01-*;jpais-ijc/00-governance-and-standards,1.0.0,PROPOSED,APP-PENDING-0001
+STD-MD-001,METADATA_STANDARD.md,Dataset and judgment metadata schemas,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-LA-001,LEGAL_ANNOTATION_STANDARD.md,Legal annotation fields and origin separation,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-LT-001,LEGAL_TAXONOMY_STANDARD.md,Controlled legal vocabularies and graph entities,MANDATORY,jpais-ijc/05-*;jpais-ijc/06-*;jpais-ijc/00-governance-and-standards,1.0.0,PROPOSED,APP-PENDING-0001
+STD-PT-001,PROVENANCE_AND_TRACEABILITY_STANDARD.md,Cryptographic and transformation lineage,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-DQ-001,DATA_QUALITY_STANDARD.md,Schema uniqueness and referential quality gates,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-AI-001,AI_ACCOUNTABILITY_STANDARD.md,Model prompt citation and AI disclaimer rules,MANDATORY,jpais-ijc/08-*;jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-DP-001,DATASET_PUBLICATION_STANDARD.md,9-stage release lifecycle and human gates,MANDATORY,jpais-ijc/09-*;jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-VC-001,VERSION_CONTROL_STANDARD.md,SemVer Git hygiene and backup rules,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-RR-001,RESEARCH_REPRODUCIBILITY_STANDARD.md,Deterministic local execution and pinning,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-SB-001,SECURITY_AND_BACKUP_STANDARD.md,Secret exclusion audit logs and encrypted backups,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-HRA-001,HUMAN_REVIEW_AND_APPROVAL_STANDARD.md,Human-only approval authority,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-IR-001,INCIDENT_RESPONSE_STANDARD.md,Containment and withdrawal procedures,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001
+STD-CM-001,CHANGE_MANAGEMENT_STANDARD.md,Controlled change requests and rollback plans,MANDATORY,jpais-ijc/*,1.0.0,PROPOSED,APP-PENDING-0001

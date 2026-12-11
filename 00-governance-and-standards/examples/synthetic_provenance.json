@@ -1,0 +1,25 @@
+{
+  "provenance_id": "PROV-SYN-0001",
+  "source_id": "SYN-SRC-0001",
+  "source_url": "https://example.invalid/jpais-ijc/synthetic/ds-syn-0001",
+  "source_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retrieval_timestamp": "2026-12-11T04:10:00Z",
+  "processing_method": "SYNTHETIC_GENERATION_PIPELINE",
+  "processing_version": "1.0.0",
+  "transformation_history": [
+    {
+      "step": "GENERATE_SYNTHETIC_S0_FIXTURE",
+      "timestamp": "2026-12-11T04:10:00Z",
+      "actor": "Data Steward (TO_BE_ASSIGNED)",
+      "notes": "Generated artificial S0 test record with zero real PII"
+    },
+    {
+      "step": "VALIDATE_SCHEMA_AND_HASH",
+      "timestamp": "2026-12-11T04:15:00Z",
+      "actor": "Technical Administrator (TO_BE_ASSIGNED)",
+      "notes": "Verified SHA-256 checksum and schema compliance"
+    }
+  ],
+  "dataset_version": "1.0.0",
+  "verification_status": "SYNTHETIC_VERIFIED"
+}

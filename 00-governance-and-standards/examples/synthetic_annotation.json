@@ -1,0 +1,34 @@
+{
+  "annotation_id": "ANN-SYN-0001",
+  "judgment_id": "SYN-JDG-0001",
+  "annotation_schema_version": "1.0.0",
+  "annotator_role": "Research and Annotation Reviewer (TO_BE_ASSIGNED)",
+  "annotation_timestamp": "2026-12-11T04:15:00Z",
+  "legal_issue": [
+    {
+      "issue_id": "ISS-SYN-01",
+      "summary": "Synthetic procedural notice compliance issue for schema testing.",
+      "content_origin": "HUMAN_VERIFIED"
+    },
+    {
+      "issue_id": "ISS-SYN-02",
+      "summary": "AI-suggested secondary administrative competence question (for analytical review only).",
+      "content_origin": "AI_SUGGESTED"
+    }
+  ],
+  "statutory_references": [
+    {
+      "statute_name": "Synthetic Administrative Procedure Code (Test Fixture)",
+      "article": "Article 12(1)",
+      "verification_status": "SYNTHETIC"
+    }
+  ],
+  "reasoning_summary": "Synthetic reasoning summary demonstrating origin separation between human-verified and AI-suggested elements.",
+  "decision_summary": "Synthetic disposition: procedural notice remanded for re-issuance in test fixture.",
+  "annotation_method": "AI_ASSISTED_HUMAN_REVIEWED",
+  "confidence": 0.95,
+  "review_status": "APPROVED",
+  "reviewer_role": "Research and Annotation Reviewer (TO_BE_ASSIGNED)",
+  "provenance_reference": "PROV-SYN-0001",
+  "ai_disclaimer": "Analytical assistance only — not an authoritative judicial determination."
+}

@@ -1,0 +1,25 @@
+# JPAIS-IJC Legal Annotation Template
+# Conform to schemas/annotation.schema.json
+# Always distinguish original source, machine-extracted, human-verified, researcher interpretation, and AI-suggested content.
+
+annotation_id: "ANN-SYN-0001"
+judgment_id: "SYN-JDG-0001"
+annotation_schema_version: "1.0.0"
+annotator_role: "Research and Annotation Reviewer (TO_BE_ASSIGNED)"
+annotation_timestamp: "2026-12-11T00:00:00Z"
+legal_issue:
+  - issue_id: "ISS-001"
+    summary: "Synthetic legal issue summary for template demonstration."
+    content_origin: "HUMAN_VERIFIED"
+statutory_references:
+  - statute_name: "Synthetic Statute Placeholder"
+    article: "Article 1"
+    verification_status: "SYNTHETIC"
+reasoning_summary: "Structured summary of judicial reasoning grounded in source text."
+decision_summary: "Structured summary of court disposition."
+annotation_method: "SYNTHETIC_TEMPLATE"
+confidence: 1.0
+review_status: "PENDING_REVIEW"
+reviewer_role: "Research and Annotation Reviewer (TO_BE_ASSIGNED)"
+provenance_reference: "PROV-SYN-0001"
+ai_disclaimer: "Analytical assistance only — not an authoritative judicial determination."
