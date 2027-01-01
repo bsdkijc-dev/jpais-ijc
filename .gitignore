@@ -2,3 +2,6 @@
 10-synthetic-test-datasets/datasets/large/
 10-synthetic-test-datasets/artifacts_kaggle_stage/
 **/__pycache__/
+**/.pytest_cache/
+06-legal-knowledge-graph/database/sqlite/*.db
+07-sovereign-legal-memory/database/sqlite/*.db
