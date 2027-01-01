@@ -77,8 +77,9 @@ class TaxonomyManager:
             INSERT INTO legal_sources (
                 source_id, source_title, issuing_institution, document_identifier,
                 publication_date, relevant_article_or_page, source_url_or_path,
-                retrieval_date, integrity_hash, verification_status, reviewer_decision
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                retrieval_date, integrity_hash, verification_status, reviewer_decision,
+                legal_status, replaced_by, short_title
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             ON CONFLICT(source_id) DO UPDATE SET
                 source_title=excluded.source_title,
                 issuing_institution=excluded.issuing_institution,
@@ -89,7 +90,10 @@ class TaxonomyManager:
                 retrieval_date=excluded.retrieval_date,
                 integrity_hash=excluded.integrity_hash,
                 verification_status=excluded.verification_status,
-                reviewer_decision=excluded.reviewer_decision
+                reviewer_decision=excluded.reviewer_decision,
+                legal_status=excluded.legal_status,
+                replaced_by=excluded.replaced_by,
+                short_title=excluded.short_title
             """,
             (
                 source.source_id,
@@ -103,6 +107,9 @@ class TaxonomyManager:
                 source.integrity_hash,
                 source.verification_status,
                 source.reviewer_decision,
+                source.legal_status,
+                source.replaced_by,
+                source.short_title,
             ),
         )
         self.conn.commit()
@@ -250,11 +257,11 @@ class TaxonomyManager:
             (concept_id, row["language"]),
         ).fetchone()
         src_rows = self.conn.execute(
-            "SELECT source_id FROM legal_source_references WHERE concept_id = ?",
+            "SELECT source_id FROM legal_source_references WHERE concept_id = ? ORDER BY rowid",
             (concept_id,),
         ).fetchall()
         prov_ref_rows = self.conn.execute(
-            "SELECT provision_ref FROM legal_provision_references WHERE concept_id = ?",
+            "SELECT provision_ref FROM legal_provision_references WHERE concept_id = ? ORDER BY rowid",
             (concept_id,),
         ).fetchall()
         prov_rows = self.conn.execute(

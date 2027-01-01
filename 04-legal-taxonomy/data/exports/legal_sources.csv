@@ -1,0 +1,12 @@
+source_id,document_identifier,title,legal_status,replaced_by,verification_status,checked_at,url,linked_concepts
+JPAIS-SRC-0001,UUD 1945,Undang-Undang Dasar Negara Republik Indonesia Tahun 1945,NOT_CHECKED,,UNVERIFIED,,,4
+JPAIS-SRC-0002,UU No. 48 Tahun 2009,Kekuasaan Kehakiman,IN_FORCE,,TEXT_CHECKED_BY_AI,2027-01-01,https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-pusat/undang-undang-48-tahun-2009,16
+JPAIS-SRC-0003,UU No. 8 Tahun 1981,Hukum Acara Pidana (KUHAP lama),REPEALED,JPAIS-SRC-0009,TEXT_CHECKED_BY_AI,2027-01-01,https://peraturan.bpk.go.id/Details/337302,0
+JPAIS-SRC-0004,KUHPerdata / BW,Kitab Undang-Undang Hukum Perdata,NOT_CHECKED,,SECONDARY_SOURCE_CHECKED_BY_AI,2027-01-01,https://id.wikisource.org/wiki/Kitab_Undang-Undang_Hukum_Perdata/Buku_Keempat,9
+JPAIS-SRC-0005,UU No. 5 Tahun 1986 jo. UU No. 51 Tahun 2009,Peradilan Tata Usaha Negara,NOT_CHECKED,,UNVERIFIED,,,2
+JPAIS-SRC-0006,UU No. 7 Tahun 1989 jo. UU No. 50 Tahun 2009,Peradilan Agama,NOT_CHECKED,,UNVERIFIED,,,1
+JPAIS-SRC-0007,UU No. 14 Tahun 1985 jo. UU No. 3 Tahun 2009,Mahkamah Agung,IN_FORCE,,UNVERIFIED,,https://peraturan.bpk.go.id/Details/46965,4
+JPAIS-SRC-0008,UU No. 24 Tahun 2003 jo. UU No. 7 Tahun 2020,Mahkamah Konstitusi,NOT_CHECKED,,UNVERIFIED,,,1
+JPAIS-SRC-0009,UU No. 20 Tahun 2025,Kitab Undang-Undang Hukum Acara Pidana (KUHAP),IN_FORCE,,TEXT_CHECKED_BY_AI,2027-01-01,https://peraturan.bpk.go.id/Details/337302,13
+JPAIS-SRC-0010,UU No. 1 Tahun 2023 jo. UU No. 1 Tahun 2026,Kitab Undang-Undang Hukum Pidana (KUHP),IN_FORCE,,TEXT_CHECKED_BY_AI,2027-01-01,https://peraturan.bpk.go.id/Home/Details/234935/uu-no-1,2
+JPAIS-SRC-9000,SYNTHETIC-SRC-000,Synthetic placeholder,SYNTHETIC,,SYNTHETIC,,,2

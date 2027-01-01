@@ -1,7 +1,8 @@
 # Human Review Queue
 
-**Generated:** 2026-12-11T02:57:00Z  
-**Pending Concepts:** 38  
+**Generated:** 2027-01-01T09:30:00Z  
+**Version:** 1.1.0  
+**Pending Concepts:** 43
 
 | Concept ID | Preferred Label | Scheme ID | Status | Review Status | Synthetic |
 | :--- | :--- | :--- | :--- | :--- | :---: |
@@ -41,5 +42,10 @@
 | `JPAIS-TAX-000034` | Mahkamah Agung Republik Indonesia | `JPAIS-SCHEME-COURT-JURISDICTION` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
 | `JPAIS-TAX-000035` | Pengadilan Tinggi | `JPAIS-SCHEME-COURT-JURISDICTION` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
 | `JPAIS-TAX-000036` | Pengadilan Negeri | `JPAIS-SCHEME-COURT-JURISDICTION` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
+| `JPAIS-TAX-000037` | Keterangan Terdakwa | `JPAIS-SCHEME-EVIDENCE-TYPE` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
+| `JPAIS-TAX-000038` | Barang Bukti | `JPAIS-SCHEME-EVIDENCE-TYPE` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
+| `JPAIS-TAX-000039` | Bukti Elektronik | `JPAIS-SCHEME-EVIDENCE-TYPE` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
+| `JPAIS-TAX-000040` | Pengamatan Hakim | `JPAIS-SCHEME-EVIDENCE-TYPE` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
+| `JPAIS-TAX-000041` | Alat Bukti Lain yang Sah | `JPAIS-SCHEME-EVIDENCE-TYPE` | `PROPOSED` | `PENDING_HUMAN_REVIEW` | No |
 | `JPAIS-TAX-900001` | SYNTHETIC — Contoh Isu Hukum Kontrak Digital | `JPAIS-SCHEME-LEGAL-ISSUE` | `DRAFT` | `PENDING_HUMAN_REVIEW` | Yes |
 | `JPAIS-TAX-900002` | SYNTHETIC — Contoh Pemulihan Administratif | `JPAIS-SCHEME-REMEDY-OUTCOME` | `DRAFT` | `PENDING_HUMAN_REVIEW` | Yes |

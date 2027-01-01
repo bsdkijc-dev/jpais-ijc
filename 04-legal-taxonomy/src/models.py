@@ -91,7 +91,7 @@ class ConceptModel(BaseModel):
     language: str = "id"
     valid_from: Optional[str] = None
     valid_until: Optional[str] = None
-    taxonomy_version: str = "1.0.0"
+    taxonomy_version: str = "1.1.0"
     status: str = "PROPOSED"
     confidence: Optional[float] = None
     review_status: str = "PENDING_HUMAN_REVIEW"
@@ -123,6 +123,9 @@ class LegalSourceModel(BaseModel):
     integrity_hash: Optional[str] = None
     verification_status: str = "UNVERIFIED"
     reviewer_decision: str = "PENDING_HUMAN_REVIEW"
+    legal_status: str = "NOT_CHECKED"
+    replaced_by: Optional[str] = None
+    short_title: Optional[str] = None
 
 
 class LegacyMappingModel(BaseModel):

@@ -1,12 +1,15 @@
-version: "1.0.0"
-last_updated: "2026-12-11"
+version: "1.1.0"
+last_updated: "2027-01-01"
 note: >
   Offline source registry for JPAIS-IJC 04-legal-taxonomy.
   No legislation numbers, article numbers, or effective dates are fabricated.
   Sources not yet verified against downloaded local official PDFs are marked UNVERIFIED / NEEDS_LEGAL_REVIEW.
+  TEXT_CHECKED_BY_AI and SECONDARY_SOURCE_CHECKED_BY_AI record a comparison by an AI assistant on 2027-01-01.
+  They are weaker than VERIFIED, which only a human reviewer may set, and they do not allow approval of a concept.
 sources:
   - source_id: "JPAIS-SRC-0001"
     source_title: "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"
+    short_title: "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945"
     issuing_institution: "Majelis Permusyawaratan Rakyat Republik Indonesia"
     document_identifier: "UUD 1945"
     publication_date: null
@@ -16,45 +19,57 @@ sources:
     integrity_hash: null
     verification_status: "UNVERIFIED"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "NOT_CHECKED"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0002"
     source_title: "Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman"
+    short_title: "Kekuasaan Kehakiman"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 48 Tahun 2009"
     publication_date: "2009-10-29"
     relevant_article_or_page: "Pasal 18, Pasal 25 (Peradilan Umum, Agama, Militer, TUN)"
-    source_url_or_path: null
-    retrieval_date: "2026-12-11"
+    source_url_or_path: "https://perpajakan.ddtc.co.id/sumber-hukum/peraturan-pusat/undang-undang-48-tahun-2009"
+    retrieval_date: "2027-01-01"
     integrity_hash: null
-    verification_status: "UNVERIFIED"
+    verification_status: "TEXT_CHECKED_BY_AI"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "IN_FORCE"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0003"
-    source_title: "Kitab Undang-Undang Hukum Acara Pidana (KUHAP)"
+    source_title: "Kitab Undang-Undang Hukum Acara Pidana (KUHAP lama)"
+    short_title: "Hukum Acara Pidana (KUHAP lama)"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 8 Tahun 1981"
     publication_date: "1981-12-31"
     relevant_article_or_page: "Pasal 184 (Alat Bukti), Pasal 191 (Putusan Bebas/Lepas)"
-    source_url_or_path: null
-    retrieval_date: "2026-12-11"
+    source_url_or_path: "https://peraturan.bpk.go.id/Details/337302"
+    retrieval_date: "2027-01-01"
     integrity_hash: null
-    verification_status: "UNVERIFIED"
+    verification_status: "TEXT_CHECKED_BY_AI"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "REPEALED"
+    replaced_by: "JPAIS-SRC-0009"
 
   - source_id: "JPAIS-SRC-0004"
     source_title: "Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek)"
+    short_title: "Kitab Undang-Undang Hukum Perdata"
     issuing_institution: "Hindia Belanda / Berlaku berdasarkan Aturan Peralihan UUD 1945"
     document_identifier: "KUHPerdata / BW"
     publication_date: null
     relevant_article_or_page: "Buku I-IV"
-    source_url_or_path: null
-    retrieval_date: "2026-12-11"
+    source_url_or_path: "https://id.wikisource.org/wiki/Kitab_Undang-Undang_Hukum_Perdata/Buku_Keempat"
+    retrieval_date: "2027-01-01"
     integrity_hash: null
-    verification_status: "UNVERIFIED"
+    verification_status: "SECONDARY_SOURCE_CHECKED_BY_AI"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "NOT_CHECKED"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0005"
     source_title: "Undang-Undang tentang Peradilan Tata Usaha Negara"
+    short_title: "Peradilan Tata Usaha Negara"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 5 Tahun 1986 jo. UU No. 51 Tahun 2009"
     publication_date: null
@@ -64,9 +79,12 @@ sources:
     integrity_hash: null
     verification_status: "UNVERIFIED"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "NOT_CHECKED"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0006"
     source_title: "Undang-Undang tentang Peradilan Agama"
+    short_title: "Peradilan Agama"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 7 Tahun 1989 jo. UU No. 50 Tahun 2009"
     publication_date: null
@@ -76,21 +94,27 @@ sources:
     integrity_hash: null
     verification_status: "UNVERIFIED"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "NOT_CHECKED"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0007"
     source_title: "Undang-Undang tentang Mahkamah Agung"
+    short_title: "Mahkamah Agung"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 14 Tahun 1985 jo. UU No. 3 Tahun 2009"
     publication_date: null
     relevant_article_or_page: "Kasasi dan Peninjauan Kembali"
-    source_url_or_path: null
+    source_url_or_path: "https://peraturan.bpk.go.id/Details/46965"
     retrieval_date: "2026-12-11"
     integrity_hash: null
     verification_status: "UNVERIFIED"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "IN_FORCE"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-0008"
     source_title: "Undang-Undang tentang Mahkamah Konstitusi"
+    short_title: "Mahkamah Konstitusi"
     issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
     document_identifier: "UU No. 24 Tahun 2003 jo. UU No. 7 Tahun 2020"
     publication_date: null
@@ -100,9 +124,42 @@ sources:
     integrity_hash: null
     verification_status: "UNVERIFIED"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "NOT_CHECKED"
+    replaced_by: null
+
+  - source_id: "JPAIS-SRC-0009"
+    source_title: "Undang-Undang Nomor 20 Tahun 2025 tentang Kitab Undang-Undang Hukum Acara Pidana"
+    short_title: "Kitab Undang-Undang Hukum Acara Pidana (KUHAP)"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 20 Tahun 2025"
+    publication_date: "2025-12-17"
+    relevant_article_or_page: "Pasal 1, 91, 200-234, 235-242 (Pembuktian), 244 (Putusan); berlaku 2 Januari 2026"
+    source_url_or_path: "https://peraturan.bpk.go.id/Details/337302"
+    retrieval_date: "2027-01-01"
+    integrity_hash: null
+    verification_status: "TEXT_CHECKED_BY_AI"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "IN_FORCE"
+    replaced_by: null
+
+  - source_id: "JPAIS-SRC-0010"
+    source_title: "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana"
+    short_title: "Kitab Undang-Undang Hukum Pidana (KUHP)"
+    issuing_institution: "Pemerintah Republik Indonesia & DPR RI"
+    document_identifier: "UU No. 1 Tahun 2023 jo. UU No. 1 Tahun 2026"
+    publication_date: "2023-01-02"
+    relevant_article_or_page: "Buku Kedua Bab XXXV (Tindak Pidana Khusus), Pasal 620; berlaku 2 Januari 2026"
+    source_url_or_path: "https://peraturan.bpk.go.id/Home/Details/234935/uu-no-1"
+    retrieval_date: "2027-01-01"
+    integrity_hash: null
+    verification_status: "TEXT_CHECKED_BY_AI"
+    reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "IN_FORCE"
+    replaced_by: null
 
   - source_id: "JPAIS-SRC-9000"
     source_title: "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION (JPAIS-IJC Test Fixture Source)"
+    short_title: "Synthetic placeholder"
     issuing_institution: "JPAIS-IJC Synthetic Test Generator"
     document_identifier: "SYNTHETIC-SRC-000"
     publication_date: "2026-12-11"
@@ -112,3 +169,5 @@ sources:
     integrity_hash: null
     verification_status: "SYNTHETIC"
     reviewer_decision: "PENDING_HUMAN_REVIEW"
+    legal_status: "SYNTHETIC"
+    replaced_by: null

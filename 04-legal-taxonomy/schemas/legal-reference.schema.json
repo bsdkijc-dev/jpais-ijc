@@ -23,11 +23,17 @@
     "integrity_hash": { "type": ["string", "null"] },
     "verification_status": {
       "type": "string",
-      "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC"]
+      "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC", "TEXT_CHECKED_BY_AI", "SECONDARY_SOURCE_CHECKED_BY_AI"]
     },
     "reviewer_decision": {
       "type": "string",
       "enum": ["PENDING_HUMAN_REVIEW", "APPROVED", "REJECTED", "NEEDS_LEGAL_REVIEW"]
-    }
+    },
+    "short_title": { "type": ["string", "null"] },
+    "legal_status": {
+      "type": "string",
+      "enum": ["IN_FORCE", "REPEALED", "NOT_CHECKED", "SYNTHETIC"]
+    },
+    "replaced_by": { "type": ["string", "null"], "pattern": "^JPAIS-SRC-[0-9]{4}$" }
   }
 }

@@ -14,3 +14,8 @@
 ## 2. Zero-Fabrication Rule
 - Never fabricate legislation numbers, article numbers, effective dates, or URLs.
 - If a source has not been verified offline/locally, record `verification_status: UNVERIFIED` and `review_status: NEEDS_LEGAL_REVIEW`.
+- `TEXT_CHECKED_BY_AI` and `SECONDARY_SOURCE_CHECKED_BY_AI` record an AI comparison only. They never replace `VERIFIED`.
+
+## 3. Repealed Sources
+- A repealed source stays in the registry with `legal_status: REPEALED` and `replaced_by`.
+- The validator warns (`REPEALED_LEGAL_SOURCE`) when a current concept still cites it.

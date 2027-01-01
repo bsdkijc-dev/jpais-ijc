@@ -41,3 +41,37 @@ relationships:
   relationship_type: RELATED
   rationale: Evidentiary assessment evaluates legally recognized evidence.
   status: PROPOSED
+- relationship_id: REL-0008
+  source_concept_id: JPAIS-TAX-000037
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Keterangan Terdakwa is a category of evidence in UU 20/2025 Pasal 235
+    ayat (1).
+  status: PROPOSED
+- relationship_id: REL-0009
+  source_concept_id: JPAIS-TAX-000038
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Barang Bukti is a category of evidence in UU 20/2025 Pasal 235 ayat (1).
+  status: PROPOSED
+- relationship_id: REL-0010
+  source_concept_id: JPAIS-TAX-000039
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Bukti Elektronik is a category of evidence in UU 20/2025 Pasal 235 ayat
+    (1).
+  status: PROPOSED
+- relationship_id: REL-0011
+  source_concept_id: JPAIS-TAX-000040
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Pengamatan Hakim is a category of evidence in UU 20/2025 Pasal 235 ayat
+    (1).
+  status: PROPOSED
+- relationship_id: REL-0012
+  source_concept_id: JPAIS-TAX-000041
+  target_concept_id: JPAIS-TAX-000025
+  relationship_type: BROADER
+  rationale: Alat Bukti Lain yang Sah is a category of evidence in UU 20/2025 Pasal
+    235 ayat (1).
+  status: PROPOSED

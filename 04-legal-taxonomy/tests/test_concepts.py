@@ -145,10 +145,10 @@ def test_09_human_approval_workflow_and_audit_logging(seeded_conn):
     mgr = TaxonomyManager(seeded_conn)
     # First verify source
     mgr.upsert_legal_source(LegalSourceModel(
-        source_id="JPAIS-SRC-0003",
-        source_title="KUHAP",
+        source_id="JPAIS-SRC-0010",
+        source_title="KUHP",
         issuing_institution="RI",
-        document_identifier="UU No. 8 Tahun 1981",
+        document_identifier="UU No. 1 Tahun 2023",
         verification_status="VERIFIED",
         reviewer_decision="APPROVED",
     ))
@@ -156,8 +156,8 @@ def test_09_human_approval_workflow_and_audit_logging(seeded_conn):
         "JPAIS-TAX-000001",
         reviewer_role="HUMAN_LEGAL_EXPERT",
         decision="APPROVE",
-        rationale="Verified against KUHAP.",
-        source_examined="JPAIS-SRC-0003",
+        rationale="Verified against KUHP.",
+        source_examined="JPAIS-SRC-0010",
     )
     assert approved.status == "APPROVED"
     assert approved.review_status == "APPROVED_BY_HUMAN"

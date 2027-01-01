@@ -103,7 +103,10 @@ CREATE TABLE IF NOT EXISTS legal_sources (
     retrieval_date TEXT,
     integrity_hash TEXT,
     verification_status TEXT NOT NULL,
-    reviewer_decision TEXT NOT NULL
+    reviewer_decision TEXT NOT NULL,
+    legal_status TEXT NOT NULL DEFAULT 'NOT_CHECKED',
+    replaced_by TEXT,
+    short_title TEXT
 );
 
 CREATE TABLE IF NOT EXISTS legal_source_references (

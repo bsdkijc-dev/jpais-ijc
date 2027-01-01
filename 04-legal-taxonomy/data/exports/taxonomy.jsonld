@@ -3,7 +3,7 @@
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "jpais": "https://jpais-ijc.local/taxonomy/"
   },
-  "note": "SKOS-inspired JSON-LD export (not formally W3C SHACL-validated).",
+  "note": "SKOS-inspired JSON-LD export, version 1.1.0 (not formally validated). Draft: every concept is pending human review.",
   "@graph": [
     {
       "@id": "jpais:JPAIS-TAX-000001",
@@ -21,8 +21,9 @@
       },
       "skos:scopeNote": {
         "@value": "Distinguished from criminal case types and criminal procedural stages.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Criminal Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -30,6 +31,14 @@
           "@value": "Pidana",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0010"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0010: seluruh undang-undang"
       ],
       "skos:narrower": [
         {
@@ -53,14 +62,20 @@
       },
       "skos:scopeNote": {
         "@value": "Covers obligations, property, family (general), and civil liability.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Civil Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Perdata",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
         }
       ]
     },
@@ -80,8 +95,9 @@
       },
       "skos:scopeNote": {
         "@value": "Bounded by UU Peradilan Agama.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Religious Court Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -89,6 +105,17 @@
           "@value": "Peradilan Agama",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0006"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (3)"
       ]
     },
     {
@@ -107,8 +134,9 @@
       },
       "skos:scopeNote": {
         "@value": "Covers KTUN disputes.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Administrative Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -120,6 +148,17 @@
           "@value": "TUN",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0005"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (5)"
       ]
     },
     {
@@ -138,8 +177,9 @@
       },
       "skos:scopeNote": {
         "@value": "Applies to military personnel under statutory jurisdiction.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Military Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -147,6 +187,14 @@
           "@value": "Peradilan Militer",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (4)"
       ]
     },
     {
@@ -165,14 +213,20 @@
       },
       "skos:scopeNote": {
         "@value": "Requires further statutory subdomain verification.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Tax Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Perpajakan",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
         }
       ]
     },
@@ -192,14 +246,20 @@
       },
       "skos:scopeNote": {
         "@value": "Specialised commercial domain.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Commercial Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Kepailitan dan Niaga",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
         }
       ]
     },
@@ -219,14 +279,20 @@
       },
       "skos:scopeNote": {
         "@value": "Covers KPPU objection and cassation disputes.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Competition Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Anti Monopoli",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
         }
       ]
     },
@@ -246,8 +312,9 @@
       },
       "skos:scopeNote": {
         "@value": "Covers Constitutional Court jurisdiction.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Constitutional Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -255,6 +322,20 @@
           "@value": "Konstitusi",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0001"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0008"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 29 ayat (1)"
       ]
     },
     {
@@ -268,13 +349,14 @@
         "@language": "id"
       },
       "skos:definition": {
-        "@value": "Subbidang hukum pidana di luar kodifikasi umum KUHP dengan ketentuan acara atau materiil khusus.",
+        "@value": "Subbidang hukum pidana mengenai tindak pidana berkarakter khusus, yang diatur dalam Bab Tindak Pidana Khusus KUHP dan dalam undang-undang di luar KUHP, dengan ketentuan acara atau materiil khusus.",
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Narrower concept under Hukum Pidana.",
-        "@language": "id"
+        "@value": "Narrower concept under Hukum Pidana. The KUHP chapter covers gross human rights violations, terrorism, corruption, money laundering and narcotics; sector laws continue to apply.",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Special Criminal Law",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -286,6 +368,15 @@
           "@value": "Pidsus",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0010"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0010: Buku Kedua Bab XXXV (mulai Pasal 598)",
+        "JPAIS-SRC-0010: Pasal 620"
       ],
       "skos:broader": [
         {
@@ -308,9 +399,10 @@
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Original court case classification; distinct from Hukum Pidana domain.",
-        "@language": "id"
+        "@value": "Original court case classification; distinct from Hukum Pidana domain. Not the summary (Pasal 257) or fast (Pasal 258) procedure.",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Ordinary Criminal Case",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -318,6 +410,14 @@
           "@value": "Pidana Biasa",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 200 sampai dengan Pasal 234"
       ]
     },
     {
@@ -336,14 +436,20 @@
       },
       "skos:scopeNote": {
         "@value": "Distinct from permohonan (voluntair).",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Civil Contentious Lawsuit",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Gugatan Perdata",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
         }
       ]
     },
@@ -363,14 +469,20 @@
       },
       "skos:scopeNote": {
         "@value": "Court-specific case classification.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Administrative Dispute Case",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Sengketa TUN",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0005"
         }
       ]
     },
@@ -390,8 +502,9 @@
       },
       "skos:scopeNote": {
         "@value": "Jurisdictional legal issue applicable across all court branches.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Absolute Subject-Matter Jurisdiction",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -399,6 +512,14 @@
           "@value": "Kewenangan Mengadili Absolut",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (2) sampai dengan ayat (5)"
       ]
     },
     {
@@ -417,8 +538,9 @@
       },
       "skos:scopeNote": {
         "@value": "Substantive civil law issue.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Breach of Contract",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -426,6 +548,14 @@
           "@value": "Ingkar Janji",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0004: Pasal 1243"
       ]
     },
     {
@@ -444,8 +574,9 @@
       },
       "skos:scopeNote": {
         "@value": "Covers civil PMH and administrative PMH context.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Unlawful Act (Tort)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -457,6 +588,14 @@
           "@value": "PMH",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0004: Pasal 1365"
       ]
     },
     {
@@ -474,9 +613,10 @@
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Foundational criminal procedural principle.",
-        "@language": "id"
+        "@value": "Foundational criminal procedural principle. UU 20/2025 Pasal 91 forbids investigators to create a presumption of guilt.",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Presumption of Innocence",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -484,6 +624,18 @@
           "@value": "Presumption of Innocence",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 8 ayat (1)",
+        "JPAIS-SRC-0009: Pasal 91"
       ]
     },
     {
@@ -502,14 +654,20 @@
       },
       "skos:scopeNote": {
         "@value": "General legal principle across domains.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Principle of Legal Certainty",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Rechtszekerheid",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0001"
         }
       ]
     },
@@ -529,14 +687,20 @@
       },
       "skos:scopeNote": {
         "@value": "Instrument category; distinct from individual statutory articles.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Statute / Act",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "UU",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0001"
         }
       ]
     },
@@ -556,14 +720,20 @@
       },
       "skos:scopeNote": {
         "@value": "Supreme Court regulatory instrument.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Supreme Court Regulation",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "PERMA",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0007"
         }
       ]
     },
@@ -583,14 +753,20 @@
       },
       "skos:scopeNote": {
         "@value": "Applies across General, Religious, Administrative, and Military courts.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "First-Instance Proceedings",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Tingkat Pertama",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
         }
       ]
     },
@@ -610,8 +786,9 @@
       },
       "skos:scopeNote": {
         "@value": "Appellate review stage.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Appellate Proceedings",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -619,6 +796,14 @@
           "@value": "Banding",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 26 ayat (1)"
       ]
     },
     {
@@ -637,8 +822,9 @@
       },
       "skos:scopeNote": {
         "@value": "Cassation focuses on application of law and jurisdiction.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Cassation Proceedings",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -646,6 +832,18 @@
           "@value": "Kasasi",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0007"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 20 ayat (2) huruf a",
+        "JPAIS-SRC-0002: Pasal 23"
       ]
     },
     {
@@ -664,8 +862,9 @@
       },
       "skos:scopeNote": {
         "@value": "Extraordinary remedy stage before Mahkamah Agung RI.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Reconsideration of a Final Judgment (PK)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -673,6 +872,17 @@
           "@value": "PK",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0007"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 24 ayat (1)"
       ]
     },
     {
@@ -690,9 +900,10 @@
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Presence of evidence in a judgment does not automatically imply judicial acceptance of its probative weight.",
-        "@language": "id"
+        "@value": "Presence of evidence in a judgment does not automatically imply judicial acceptance of its probative weight. Criminal and civil procedure have different lists of evidence.",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Legally Recognized Evidence",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -700,6 +911,18 @@
           "@value": "Alat Bukti",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1)",
+        "JPAIS-SRC-0004: Pasal 1866"
       ],
       "skos:narrower": [
         {
@@ -710,6 +933,21 @@
         },
         {
           "@id": "jpais:JPAIS-TAX-000028"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000037"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000038"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000039"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000040"
+        },
+        {
+          "@id": "jpais:JPAIS-TAX-000041"
         }
       ],
       "skos:related": [
@@ -729,13 +967,14 @@
         "@language": "id"
       },
       "skos:definition": {
-        "@value": "Alat bukti berupa keterangan mengenai peristiwa yang dilihat, didengar, atau dialami sendiri oleh saksi.",
+        "@value": "Alat bukti berupa keterangan saksi mengenai peristiwa yang didengar, dilihat, atau dialami sendiri, atau mengenai data atau informasi yang dimilikinya terkait perkara.",
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Narrower evidence category under Alat Bukti Sah.",
-        "@language": "id"
+        "@value": "Narrower evidence category under Alat Bukti Sah. The part on data or information follows criminal procedure (UU 20/2025); check separately for civil cases.",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Witness Testimony",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -743,6 +982,18 @@
           "@value": "Saksi",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 1 angka 47",
+        "JPAIS-SRC-0009: Pasal 1 angka 48",
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf a",
+        "JPAIS-SRC-0009: Pasal 236",
+        "JPAIS-SRC-0009: Pasal 237"
       ],
       "skos:broader": [
         {
@@ -766,8 +1017,9 @@
       },
       "skos:scopeNote": {
         "@value": "Narrower evidence category under Alat Bukti Sah.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Documentary Evidence",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -779,6 +1031,20 @@
           "@value": "Dokumen",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf c",
+        "JPAIS-SRC-0009: Pasal 239",
+        "JPAIS-SRC-0004: Pasal 1866",
+        "JPAIS-SRC-0004: Pasal 1867"
       ],
       "skos:broader": [
         {
@@ -802,8 +1068,9 @@
       },
       "skos:scopeNote": {
         "@value": "Narrower evidence category under Alat Bukti Sah.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Expert Testimony",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -811,6 +1078,17 @@
           "@value": "Ahli",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 1 angka 51",
+        "JPAIS-SRC-0009: Pasal 1 angka 52",
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf b",
+        "JPAIS-SRC-0009: Pasal 238"
       ],
       "skos:broader": [
         {
@@ -829,13 +1107,14 @@
         "@language": "id"
       },
       "skos:definition": {
-        "@value": "Kategori pertimbangan hukum hakim dalam menilai keterpenuhan dan kekuatan pembuktian alat bukti.",
+        "@value": "Kategori pertimbangan hukum hakim dalam menilai autentikasi, keabsahan perolehan, keterpenuhan, dan kekuatan pembuktian alat bukti.",
         "@language": "id"
       },
       "skos:scopeNote": {
         "@value": "Reasoning pattern distinct from evidence type itself.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Evidentiary Assessment",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -843,6 +1122,15 @@
           "@value": "Pertimbangan Pembuktian",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (3) sampai dengan ayat (5)",
+        "JPAIS-SRC-0009: Pasal 237 ayat (5)"
       ],
       "skos:related": [
         {
@@ -866,14 +1154,20 @@
       },
       "skos:scopeNote": {
         "@value": "Reasoning pattern.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Statutory Interpretation",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Interpretasi Hukum",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
         }
       ]
     },
@@ -888,13 +1182,14 @@
         "@language": "id"
       },
       "skos:definition": {
-        "@value": "Putusan pidana apabila kesalahan terdakwa atas perbuatan yang didakwakan tidak terbukti secara sah dan meyakinkan.",
+        "@value": "Putusan pidana apabila tindak pidana yang didakwakan tidak terbukti secara sah dan meyakinkan.",
         "@language": "id"
       },
       "skos:scopeNote": {
-        "@value": "Substantive criminal outcome; distinct from Putusan Lepas (Ontslag).",
-        "@language": "id"
+        "@value": "Substantive criminal outcome; distinct from Putusan Lepas (Ontslag), Pasal 244 ayat (3).",
+        "@language": "en"
       },
+      "jpais:englishLabel": "Acquittal (Vrijspraak)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -902,6 +1197,14 @@
           "@value": "Vrijspraak",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 244 ayat (2)"
       ]
     },
     {
@@ -920,8 +1223,9 @@
       },
       "skos:scopeNote": {
         "@value": "Remedy distinct from liability determination.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Damages / Compensation",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -929,6 +1233,15 @@
           "@value": "Ganti Rugi",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0004: Pasal 1243",
+        "JPAIS-SRC-0004: Pasal 1365"
       ]
     },
     {
@@ -947,8 +1260,9 @@
       },
       "skos:scopeNote": {
         "@value": "Procedural disposition; distinct from substantive dismissal (ditolak).",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Claim Inadmissible (Niet Ontvankelijke Verklaard)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -959,6 +1273,11 @@
         {
           "@value": "Niet Ontvankelijke Verklaard",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0004"
         }
       ]
     },
@@ -978,8 +1297,9 @@
       },
       "skos:scopeNote": {
         "@value": "Apex court in the Supreme Court hierarchy.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "Supreme Court of the Republic of Indonesia",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -991,6 +1311,20 @@
           "@value": "Mahkamah Agung",
           "@language": "id"
         }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0001"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0007"
+        },
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 20 ayat (1)"
       ],
       "skos:narrower": [
         {
@@ -1014,8 +1348,9 @@
       },
       "skos:scopeNote": {
         "@value": "Appellate court under Mahkamah Agung RI.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "High Court (Appellate)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -1024,14 +1359,22 @@
           "@language": "id"
         }
       ],
-      "skos:broader": [
+      "jpais:sourceReference": [
         {
-          "@id": "jpais:JPAIS-TAX-000034"
+          "@id": "jpais:JPAIS-SRC-0002"
         }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 26 ayat (1)"
       ],
       "skos:narrower": [
         {
           "@id": "jpais:JPAIS-TAX-000036"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000034"
         }
       ]
     },
@@ -1051,8 +1394,9 @@
       },
       "skos:scopeNote": {
         "@value": "First-instance court under Pengadilan Tinggi.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "District Court (First Instance)",
       "jpais:status": "PROPOSED",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
@@ -1061,9 +1405,225 @@
           "@language": "id"
         }
       ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0002"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (2)"
+      ],
       "skos:broader": [
         {
           "@id": "jpais:JPAIS-TAX-000035"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000037",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Keterangan Terdakwa",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa keterangan terdakwa di sidang pengadilan mengenai perbuatan yang dilakukan atau dialaminya sendiri.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "A statement of the defendant alone is not enough to prove guilt (Pasal 240 ayat (4)).",
+        "@language": "en"
+      },
+      "jpais:englishLabel": "Defendant Statement",
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Terdakwa",
+          "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf d",
+        "JPAIS-SRC-0009: Pasal 240"
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000038",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Barang Bukti",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa barang yang dipakai untuk melakukan tindak pidana, menjadi objek tindak pidana, atau merupakan hasil tindak pidana.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Listed as evidence in its own right since UU 20/2025; it was not in the list of UU 8/1981.",
+        "@language": "en"
+      },
+      "jpais:englishLabel": "Physical Evidence (Exhibits)",
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Benda Bukti",
+          "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf e",
+        "JPAIS-SRC-0009: Pasal 241"
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000039",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Bukti Elektronik",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa informasi elektronik, dokumen elektronik, atau sistem elektronik yang berkaitan dengan tindak pidana.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Civil and other proceedings have their own rules on electronic evidence.",
+        "@language": "en"
+      },
+      "jpais:englishLabel": "Electronic Evidence",
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Alat Bukti Elektronik",
+          "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf f",
+        "JPAIS-SRC-0009: Pasal 242"
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000040",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Pengamatan Hakim",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa hasil pengamatan hakim sendiri selama pemeriksaan di sidang pengadilan.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "The law lists it without a definition, so this definition is a working proposal. \"Petunjuk\" from UU 8/1981 is no longer in the list.",
+        "@language": "en"
+      },
+      "jpais:englishLabel": "Judge's Own Observation",
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Pengamatan Majelis Hakim",
+          "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf g"
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
+        }
+      ]
+    },
+    {
+      "@id": "jpais:JPAIS-TAX-000041",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "jpais:JPAIS-SCHEME-EVIDENCE-TYPE"
+      },
+      "skos:prefLabel": {
+        "@value": "Alat Bukti Lain yang Sah",
+        "@language": "id"
+      },
+      "skos:definition": {
+        "@value": "Alat bukti berupa segala sesuatu yang dapat digunakan untuk pembuktian di sidang pengadilan sepanjang diperoleh secara tidak melawan hukum.",
+        "@language": "id"
+      },
+      "skos:scopeNote": {
+        "@value": "Residual category for evidence that does not fit letters a to g.",
+        "@language": "en"
+      },
+      "jpais:englishLabel": "Other Lawfully Obtained Evidence",
+      "jpais:status": "PROPOSED",
+      "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
+      "skos:altLabel": [
+        {
+          "@value": "Segala Sesuatu untuk Pembuktian",
+          "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-0009"
+        }
+      ],
+      "jpais:legalProvision": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf h"
+      ],
+      "skos:broader": [
+        {
+          "@id": "jpais:JPAIS-TAX-000025"
         }
       ]
     },
@@ -1083,14 +1643,20 @@
       },
       "skos:scopeNote": {
         "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "SYNTHETIC — Digital Contract Issue Example",
       "jpais:status": "DRAFT",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Contoh Isu Sintetis",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-9000"
         }
       ]
     },
@@ -1110,14 +1676,20 @@
       },
       "skos:scopeNote": {
         "@value": "SYNTHETIC — NOT AN OFFICIAL LEGAL CLASSIFICATION.",
-        "@language": "id"
+        "@language": "en"
       },
+      "jpais:englishLabel": "SYNTHETIC — Administrative Remedy Example",
       "jpais:status": "DRAFT",
       "jpais:reviewStatus": "PENDING_HUMAN_REVIEW",
       "skos:altLabel": [
         {
           "@value": "Contoh Pemulihan Sintetis",
           "@language": "id"
+        }
+      ],
+      "jpais:sourceReference": [
+        {
+          "@id": "jpais:JPAIS-SRC-9000"
         }
       ]
     }

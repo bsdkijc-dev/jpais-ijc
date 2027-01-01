@@ -1,8 +1,11 @@
 # Taxonomy Validation Report
 
-**Generated:** 2026-12-11T02:57:00Z  
+**Generated:** 2027-01-01T09:30:00Z  
+**Version:** 1.1.0  
 **Blocking Errors:** 0  
-**Warnings:** 28  
+**Warnings:** 28
+
+Checks: unique IDs, all links exist and are mirrored, no concept cites a repealed source, every article reference belongs to a cited source.
 
 | Severity | Validator | Code | Concept ID | Message |
 | :--- | :--- | :--- | :--- | :--- |

@@ -41,6 +41,8 @@ def main() -> int:
         else:
             p = exp.export_turtle(args.out_dir / "taxonomy.ttl")
         print(f"Exported {fmt}: {p}")
+    if args.format == "all":
+        print(f"Exported legal_sources: {exp.export_legal_sources(args.out_dir / 'legal_sources.csv')}")
     return 0
 
 

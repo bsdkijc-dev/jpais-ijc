@@ -161,7 +161,7 @@
           "source_id": { "type": "string" },
           "verification_status": {
             "type": "string",
-            "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC"]
+            "enum": ["VERIFIED", "UNVERIFIED", "NEEDS_LEGAL_REVIEW", "SYNTHETIC", "TEXT_CHECKED_BY_AI", "SECONDARY_SOURCE_CHECKED_BY_AI"]
           },
           "recorded_by": { "type": "string" },
           "recorded_at": { "type": "string" }

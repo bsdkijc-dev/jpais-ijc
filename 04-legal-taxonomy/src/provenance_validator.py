@@ -21,7 +21,7 @@ def validate_provenance(conn: sqlite3.Connection) -> List[ValidationIssue]:
         ).fetchall()
         src_rows = conn.execute(
             """
-            SELECT ls.source_id, ls.verification_status
+            SELECT ls.source_id, ls.verification_status, ls.legal_status, ls.replaced_by
             FROM legal_source_references lsr
             JOIN legal_sources ls ON lsr.source_id = ls.source_id
             WHERE lsr.concept_id = ?
@@ -40,6 +40,15 @@ def validate_provenance(conn: sqlite3.Connection) -> List[ValidationIssue]:
                 severity="WARNING", validator="provenance_validator", code="MISSING_LEGAL_SOURCE_REF",
                 concept_id=cid, message=f"Concept '{cid}' has no linked legal source in source-registry."
             ))
+
+        if status not in {"SUPERSEDED", "DEPRECATED", "WITHDRAWN"}:
+            for r in src_rows:
+                if r["legal_status"] == "REPEALED":
+                    issues.append(ValidationIssue(
+                        severity="WARNING", validator="provenance_validator", code="REPEALED_LEGAL_SOURCE",
+                        concept_id=cid,
+                        message=f"Concept '{cid}' cites repealed source '{r['source_id']}' (replaced by {r['replaced_by'] or 'not recorded'}).",
+                    ))
 
         if status in {"APPROVED", "ACTIVE"}:
             has_verified = any(r["verification_status"] == "VERIFIED" for r in src_rows)

@@ -7,6 +7,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 MOD_DIR="${REPO_ROOT}/04-legal-taxonomy"
 KAGGLE_STAGE="/tmp/jpais-04-kaggle-stage"
+VERSION="$(cat "${MOD_DIR}/VERSION")"
 
 echo "==> 1. Running offline validation & tests before publish..."
 cd "${MOD_DIR}"
@@ -25,7 +26,7 @@ fi
 git config user.name "Cecep Mustafa"
 git config user.email "cecepmustafa97@gmail.com"
 git add 04-legal-taxonomy/
-git commit -m "feat(04-legal-taxonomy): add Indonesian legal taxonomy MVP v1.0.0" || echo "No changes to commit on main."
+git commit -m "feat(04-legal-taxonomy): add Indonesian legal taxonomy MVP v${VERSION}" || echo "No changes to commit on main."
 git push -u origin main
 
 echo "==> 3. Publishing reports to GitHub Pages (gh-pages -> docs/04-legal-taxonomy-reports/)..."
@@ -47,16 +48,16 @@ git add docs/04-legal-taxonomy-reports/
 git commit -m "docs(04-legal-taxonomy): publish validation and inventory reports" || echo "No changes on gh-pages."
 git push -u origin gh-pages
 
-echo "==> 4. Pushing private Kaggle dataset (judicialcollege/jpais-ijc-04-legal-taxonomy)..."
+echo "==> 4. Pushing public Kaggle dataset (judicialcollege/jpais-ijc-04-legal-taxonomy)..."
 rm -rf "${KAGGLE_STAGE}"
 mkdir -p "${KAGGLE_STAGE}"
 cp "${MOD_DIR}/kaggle/dataset-metadata.json" "${KAGGLE_STAGE}/"
 cp -r "${MOD_DIR}/data/exports" "${KAGGLE_STAGE}/exports"
 cp -r "${MOD_DIR}/reports" "${KAGGLE_STAGE}/reports"
-cp "${MOD_DIR}/README.md" "${KAGGLE_STAGE}/"
+cp "${MOD_DIR}/README.md" "${MOD_DIR}/CHANGELOG.md" "${KAGGLE_STAGE}/"
 
 if kaggle datasets status judicialcollege/jpais-ijc-04-legal-taxonomy >/dev/null 2>&1; then
-  kaggle datasets version -p "${KAGGLE_STAGE}" -m "v1.0.0 automated update" --dir-mode zip
+  kaggle datasets version -p "${KAGGLE_STAGE}" -m "v${VERSION} automated update" --dir-mode zip
 else
   kaggle datasets create -p "${KAGGLE_STAGE}" --dir-mode zip
 fi

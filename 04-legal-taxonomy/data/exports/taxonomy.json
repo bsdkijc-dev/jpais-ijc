@@ -1,6 +1,6 @@
 {
-  "taxonomy_version": "1.0.0",
-  "exported_at": "2026-12-11T02:56:59Z",
+  "taxonomy_version": "1.1.0",
+  "exported_at": "2027-01-01T09:30:00Z",
   "concepts": [
     {
       "concept_id": "JPAIS-TAX-000001",
@@ -21,26 +21,28 @@
       ],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0010"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0010: seluruh undang-undang"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0010",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -67,7 +69,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -101,26 +103,35 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0006"
+        "JPAIS-SRC-0006",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (3)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0006",
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -142,26 +153,35 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0005"
+        "JPAIS-SRC-0005",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (5)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0005",
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -184,24 +204,26 @@
       "source_references": [
         "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (4)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -228,7 +250,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -268,7 +290,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -308,7 +330,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -343,20 +365,23 @@
       "related_concept_ids": [],
       "source_references": [
         "JPAIS-SRC-0001",
-        "JPAIS-SRC-0008"
+        "JPAIS-SRC-0008",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 29 ayat (1)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0001",
@@ -369,6 +394,12 @@
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -382,8 +413,8 @@
         "Pidana Khusus",
         "Pidsus"
       ],
-      "definition": "Subbidang hukum pidana di luar kodifikasi umum KUHP dengan ketentuan acara atau materiil khusus.",
-      "scope_note": "Narrower concept under Hukum Pidana.",
+      "definition": "Subbidang hukum pidana mengenai tindak pidana berkarakter khusus, yang diatur dalam Bab Tindak Pidana Khusus KUHP dan dalam undang-undang di luar KUHP, dengan ketentuan acara atau materiil khusus.",
+      "scope_note": "Narrower concept under Hukum Pidana. The KUHP chapter covers gross human rights violations, terrorism, corruption, money laundering and narcotics; sector laws continue to apply.",
       "domain": "criminal",
       "concept_type": "LEGAL_DOMAIN",
       "broader_concept_ids": [
@@ -392,26 +423,29 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0010"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0010: Buku Kedua Bab XXXV (mulai Pasal 598)",
+        "JPAIS-SRC-0010: Pasal 620"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0010",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -425,33 +459,35 @@
         "Pidana Biasa"
       ],
       "definition": "Klasifikasi perkara pidana pemeriksaan acara biasa pada peradilan umum.",
-      "scope_note": "Original court case classification; distinct from Hukum Pidana domain.",
+      "scope_note": "Original court case classification; distinct from Hukum Pidana domain. Not the summary (Pasal 257) or fast (Pasal 258) procedure.",
       "domain": "criminal",
       "concept_type": "CASE_TYPE",
       "broader_concept_ids": [],
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 200 sampai dengan Pasal 234"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -478,7 +514,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -518,7 +554,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -554,24 +590,26 @@
       "source_references": [
         "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (2) sampai dengan ayat (5)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -594,24 +632,26 @@
       "source_references": [
         "JPAIS-SRC-0004"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0004: Pasal 1243"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0004",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "SECONDARY_SOURCE_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -635,24 +675,26 @@
       "source_references": [
         "JPAIS-SRC-0004"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0004: Pasal 1365"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0004",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "SECONDARY_SOURCE_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -666,7 +708,7 @@
         "Presumption of Innocence"
       ],
       "definition": "Asas hukum bahwa setiap orang yang disangka atau didakwa wajib dianggap tidak bersalah sebelum ada putusan berkekuatan hukum tetap.",
-      "scope_note": "Foundational criminal procedural principle.",
+      "scope_note": "Foundational criminal procedural principle. UU 20/2025 Pasal 91 forbids investigators to create a presumption of guilt.",
       "domain": "criminal",
       "concept_type": "LEGAL_PRINCIPLE",
       "broader_concept_ids": [],
@@ -674,32 +716,35 @@
       "related_concept_ids": [],
       "source_references": [
         "JPAIS-SRC-0002",
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 8 ayat (1)",
+        "JPAIS-SRC-0009: Pasal 91"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         },
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -726,7 +771,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -766,7 +811,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -806,7 +851,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -846,7 +891,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -882,24 +927,26 @@
       "source_references": [
         "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 26 ayat (1)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -920,26 +967,36 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0007"
+        "JPAIS-SRC-0007",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 20 ayat (2) huruf a",
+        "JPAIS-SRC-0002: Pasal 23"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0007",
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -948,7 +1005,7 @@
       "scheme_id": "JPAIS-SCHEME-PROCEDURAL-STAGE",
       "preferred_label_id": "id",
       "preferred_label": "Peninjauan Kembali",
-      "english_label": "Judicial Review (PK)",
+      "english_label": "Reconsideration of a Final Judgment (PK)",
       "alternative_labels": [
         "PK"
       ],
@@ -960,26 +1017,35 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0007"
+        "JPAIS-SRC-0007",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 24 ayat (1)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0007",
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -993,39 +1059,54 @@
         "Alat Bukti"
       ],
       "definition": "Kategori umum alat bukti yang diakui dalam hukum acara Indonesia.",
-      "scope_note": "Presence of evidence in a judgment does not automatically imply judicial acceptance of its probative weight.",
+      "scope_note": "Presence of evidence in a judgment does not automatically imply judicial acceptance of its probative weight. Criminal and civil procedure have different lists of evidence.",
       "domain": "general",
       "concept_type": "EVIDENCE_TYPE",
       "broader_concept_ids": [],
       "narrower_concept_ids": [
         "JPAIS-TAX-000026",
         "JPAIS-TAX-000027",
-        "JPAIS-TAX-000028"
+        "JPAIS-TAX-000028",
+        "JPAIS-TAX-000037",
+        "JPAIS-TAX-000038",
+        "JPAIS-TAX-000039",
+        "JPAIS-TAX-000040",
+        "JPAIS-TAX-000041"
       ],
       "related_concept_ids": [
         "JPAIS-TAX-000029"
       ],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009",
+        "JPAIS-SRC-0004"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1)",
+        "JPAIS-SRC-0004: Pasal 1866"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0004",
+          "verification_status": "SECONDARY_SOURCE_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1038,8 +1119,8 @@
       "alternative_labels": [
         "Saksi"
       ],
-      "definition": "Alat bukti berupa keterangan mengenai peristiwa yang dilihat, didengar, atau dialami sendiri oleh saksi.",
-      "scope_note": "Narrower evidence category under Alat Bukti Sah.",
+      "definition": "Alat bukti berupa keterangan saksi mengenai peristiwa yang didengar, dilihat, atau dialami sendiri, atau mengenai data atau informasi yang dimilikinya terkait perkara.",
+      "scope_note": "Narrower evidence category under Alat Bukti Sah. The part on data or information follows criminal procedure (UU 20/2025); check separately for civil cases.",
       "domain": "general",
       "concept_type": "EVIDENCE_TYPE",
       "broader_concept_ids": [
@@ -1048,26 +1129,32 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 1 angka 47",
+        "JPAIS-SRC-0009: Pasal 1 angka 48",
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf a",
+        "JPAIS-SRC-0009: Pasal 236",
+        "JPAIS-SRC-0009: Pasal 237"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1091,33 +1178,38 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003",
+        "JPAIS-SRC-0009",
         "JPAIS-SRC-0004"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf c",
+        "JPAIS-SRC-0009: Pasal 239",
+        "JPAIS-SRC-0004: Pasal 1866",
+        "JPAIS-SRC-0004: Pasal 1867"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         },
         {
           "source_id": "JPAIS-SRC-0004",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "SECONDARY_SOURCE_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1140,26 +1232,31 @@
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 1 angka 51",
+        "JPAIS-SRC-0009: Pasal 1 angka 52",
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf b",
+        "JPAIS-SRC-0009: Pasal 238"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1172,7 +1269,7 @@
       "alternative_labels": [
         "Pertimbangan Pembuktian"
       ],
-      "definition": "Kategori pertimbangan hukum hakim dalam menilai keterpenuhan dan kekuatan pembuktian alat bukti.",
+      "definition": "Kategori pertimbangan hukum hakim dalam menilai autentikasi, keabsahan perolehan, keterpenuhan, dan kekuatan pembuktian alat bukti.",
       "scope_note": "Reasoning pattern distinct from evidence type itself.",
       "domain": "general",
       "concept_type": "JUDICIAL_REASONING",
@@ -1182,26 +1279,29 @@
         "JPAIS-TAX-000025"
       ],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (3) sampai dengan ayat (5)",
+        "JPAIS-SRC-0009: Pasal 237 ayat (5)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1228,7 +1328,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -1254,34 +1354,36 @@
       "alternative_labels": [
         "Vrijspraak"
       ],
-      "definition": "Putusan pidana apabila kesalahan terdakwa atas perbuatan yang didakwakan tidak terbukti secara sah dan meyakinkan.",
-      "scope_note": "Substantive criminal outcome; distinct from Putusan Lepas (Ontslag).",
+      "definition": "Putusan pidana apabila tindak pidana yang didakwakan tidak terbukti secara sah dan meyakinkan.",
+      "scope_note": "Substantive criminal outcome; distinct from Putusan Lepas (Ontslag), Pasal 244 ayat (3).",
       "domain": "criminal",
       "concept_type": "REMEDY_OUTCOME",
       "broader_concept_ids": [],
       "narrower_concept_ids": [],
       "related_concept_ids": [],
       "source_references": [
-        "JPAIS-SRC-0003"
+        "JPAIS-SRC-0009"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 244 ayat (2)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
-          "source_id": "JPAIS-SRC-0003",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1304,24 +1406,27 @@
       "source_references": [
         "JPAIS-SRC-0004"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0004: Pasal 1243",
+        "JPAIS-SRC-0004: Pasal 1365"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0004",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "SECONDARY_SOURCE_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1349,7 +1454,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -1387,20 +1492,23 @@
       "related_concept_ids": [],
       "source_references": [
         "JPAIS-SRC-0001",
-        "JPAIS-SRC-0007"
+        "JPAIS-SRC-0007",
+        "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 20 ayat (1)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0001",
@@ -1413,6 +1521,12 @@
           "verification_status": "UNVERIFIED",
           "recorded_by": "JPAIS-IJC-MicroAgent-005",
           "recorded_at": "2026-12-11T02:45:00Z"
+        },
+        {
+          "source_id": "JPAIS-SRC-0002",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1439,24 +1553,26 @@
       "source_references": [
         "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 26 ayat (1)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1481,24 +1597,249 @@
       "source_references": [
         "JPAIS-SRC-0002"
       ],
-      "legal_provision_references": [],
+      "legal_provision_references": [
+        "JPAIS-SRC-0002: Pasal 25 ayat (2)"
+      ],
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "PROPOSED",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
       "is_synthetic": false,
       "synthetic_notice": null,
       "created_at": "2026-12-11T02:45:00Z",
-      "updated_at": "2026-12-11T02:45:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
       "provenance": [
         {
           "source_id": "JPAIS-SRC-0002",
-          "verification_status": "UNVERIFIED",
-          "recorded_by": "JPAIS-IJC-MicroAgent-005",
-          "recorded_at": "2026-12-11T02:45:00Z"
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "JPAIS-TAX-000037",
+      "scheme_id": "JPAIS-SCHEME-EVIDENCE-TYPE",
+      "preferred_label_id": "id",
+      "preferred_label": "Keterangan Terdakwa",
+      "english_label": "Defendant Statement",
+      "alternative_labels": [
+        "Terdakwa"
+      ],
+      "definition": "Alat bukti berupa keterangan terdakwa di sidang pengadilan mengenai perbuatan yang dilakukan atau dialaminya sendiri.",
+      "scope_note": "A statement of the defendant alone is not enough to prove guilt (Pasal 240 ayat (4)).",
+      "domain": "criminal",
+      "concept_type": "EVIDENCE_TYPE",
+      "broader_concept_ids": [
+        "JPAIS-TAX-000025"
+      ],
+      "narrower_concept_ids": [],
+      "related_concept_ids": [],
+      "source_references": [
+        "JPAIS-SRC-0009"
+      ],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf d",
+        "JPAIS-SRC-0009: Pasal 240"
+      ],
+      "language": "id",
+      "valid_from": "2026-01-02",
+      "valid_until": null,
+      "taxonomy_version": "1.1.0",
+      "status": "PROPOSED",
+      "confidence": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "is_synthetic": false,
+      "synthetic_notice": null,
+      "created_at": "2027-01-01T09:30:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
+      "provenance": [
+        {
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "JPAIS-TAX-000038",
+      "scheme_id": "JPAIS-SCHEME-EVIDENCE-TYPE",
+      "preferred_label_id": "id",
+      "preferred_label": "Barang Bukti",
+      "english_label": "Physical Evidence (Exhibits)",
+      "alternative_labels": [
+        "Benda Bukti"
+      ],
+      "definition": "Alat bukti berupa barang yang dipakai untuk melakukan tindak pidana, menjadi objek tindak pidana, atau merupakan hasil tindak pidana.",
+      "scope_note": "Listed as evidence in its own right since UU 20/2025; it was not in the list of UU 8/1981.",
+      "domain": "criminal",
+      "concept_type": "EVIDENCE_TYPE",
+      "broader_concept_ids": [
+        "JPAIS-TAX-000025"
+      ],
+      "narrower_concept_ids": [],
+      "related_concept_ids": [],
+      "source_references": [
+        "JPAIS-SRC-0009"
+      ],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf e",
+        "JPAIS-SRC-0009: Pasal 241"
+      ],
+      "language": "id",
+      "valid_from": "2026-01-02",
+      "valid_until": null,
+      "taxonomy_version": "1.1.0",
+      "status": "PROPOSED",
+      "confidence": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "is_synthetic": false,
+      "synthetic_notice": null,
+      "created_at": "2027-01-01T09:30:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
+      "provenance": [
+        {
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "JPAIS-TAX-000039",
+      "scheme_id": "JPAIS-SCHEME-EVIDENCE-TYPE",
+      "preferred_label_id": "id",
+      "preferred_label": "Bukti Elektronik",
+      "english_label": "Electronic Evidence",
+      "alternative_labels": [
+        "Alat Bukti Elektronik"
+      ],
+      "definition": "Alat bukti berupa informasi elektronik, dokumen elektronik, atau sistem elektronik yang berkaitan dengan tindak pidana.",
+      "scope_note": "Civil and other proceedings have their own rules on electronic evidence.",
+      "domain": "criminal",
+      "concept_type": "EVIDENCE_TYPE",
+      "broader_concept_ids": [
+        "JPAIS-TAX-000025"
+      ],
+      "narrower_concept_ids": [],
+      "related_concept_ids": [],
+      "source_references": [
+        "JPAIS-SRC-0009"
+      ],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf f",
+        "JPAIS-SRC-0009: Pasal 242"
+      ],
+      "language": "id",
+      "valid_from": "2026-01-02",
+      "valid_until": null,
+      "taxonomy_version": "1.1.0",
+      "status": "PROPOSED",
+      "confidence": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "is_synthetic": false,
+      "synthetic_notice": null,
+      "created_at": "2027-01-01T09:30:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
+      "provenance": [
+        {
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "JPAIS-TAX-000040",
+      "scheme_id": "JPAIS-SCHEME-EVIDENCE-TYPE",
+      "preferred_label_id": "id",
+      "preferred_label": "Pengamatan Hakim",
+      "english_label": "Judge's Own Observation",
+      "alternative_labels": [
+        "Pengamatan Majelis Hakim"
+      ],
+      "definition": "Alat bukti berupa hasil pengamatan hakim sendiri selama pemeriksaan di sidang pengadilan.",
+      "scope_note": "The law lists it without a definition, so this definition is a working proposal. \"Petunjuk\" from UU 8/1981 is no longer in the list.",
+      "domain": "criminal",
+      "concept_type": "EVIDENCE_TYPE",
+      "broader_concept_ids": [
+        "JPAIS-TAX-000025"
+      ],
+      "narrower_concept_ids": [],
+      "related_concept_ids": [],
+      "source_references": [
+        "JPAIS-SRC-0009"
+      ],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf g"
+      ],
+      "language": "id",
+      "valid_from": "2026-01-02",
+      "valid_until": null,
+      "taxonomy_version": "1.1.0",
+      "status": "PROPOSED",
+      "confidence": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "is_synthetic": false,
+      "synthetic_notice": null,
+      "created_at": "2027-01-01T09:30:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
+      "provenance": [
+        {
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "concept_id": "JPAIS-TAX-000041",
+      "scheme_id": "JPAIS-SCHEME-EVIDENCE-TYPE",
+      "preferred_label_id": "id",
+      "preferred_label": "Alat Bukti Lain yang Sah",
+      "english_label": "Other Lawfully Obtained Evidence",
+      "alternative_labels": [
+        "Segala Sesuatu untuk Pembuktian"
+      ],
+      "definition": "Alat bukti berupa segala sesuatu yang dapat digunakan untuk pembuktian di sidang pengadilan sepanjang diperoleh secara tidak melawan hukum.",
+      "scope_note": "Residual category for evidence that does not fit letters a to g.",
+      "domain": "criminal",
+      "concept_type": "EVIDENCE_TYPE",
+      "broader_concept_ids": [
+        "JPAIS-TAX-000025"
+      ],
+      "narrower_concept_ids": [],
+      "related_concept_ids": [],
+      "source_references": [
+        "JPAIS-SRC-0009"
+      ],
+      "legal_provision_references": [
+        "JPAIS-SRC-0009: Pasal 235 ayat (1) huruf h"
+      ],
+      "language": "id",
+      "valid_from": "2026-01-02",
+      "valid_until": null,
+      "taxonomy_version": "1.1.0",
+      "status": "PROPOSED",
+      "confidence": null,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "is_synthetic": false,
+      "synthetic_notice": null,
+      "created_at": "2027-01-01T09:30:00Z",
+      "updated_at": "2027-01-01T09:30:00Z",
+      "provenance": [
+        {
+          "source_id": "JPAIS-SRC-0009",
+          "verification_status": "TEXT_CHECKED_BY_AI",
+          "recorded_by": "Claude (AI assistant)",
+          "recorded_at": "2027-01-01T09:30:00Z"
         }
       ]
     },
@@ -1525,7 +1866,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "DRAFT",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",
@@ -1565,7 +1906,7 @@
       "language": "id",
       "valid_from": null,
       "valid_until": null,
-      "taxonomy_version": "1.0.0",
+      "taxonomy_version": "1.1.0",
       "status": "DRAFT",
       "confidence": null,
       "review_status": "PENDING_HUMAN_REVIEW",

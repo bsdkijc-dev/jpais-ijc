@@ -36,7 +36,7 @@ def test_agent005_canonical_id_resolution():
     assert m.concept_id == "JPAIS-TAX-000001"
     assert m.indonesian_label == "Hukum Pidana"
     assert m.label == "Criminal Law"
-    assert m.taxonomy_version == "1.0.0"
+    assert m.taxonomy_version == "1.1.0"
 
 
 def test_agent005_preserves_pending_human_review_status():

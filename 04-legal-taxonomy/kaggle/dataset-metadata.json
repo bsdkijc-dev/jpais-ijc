@@ -1,7 +1,7 @@
 {
   "title": "JPAIS-IJC 04 Legal Taxonomy MVP",
   "id": "judicialcollege/jpais-ijc-04-legal-taxonomy",
-  "subtitle": "Indonesian legal taxonomy MVP, schemas, and synthetic fixtures",
+  "subtitle": "Draft Indonesian legal taxonomy: 43 concepts, 10 schemes, not yet reviewed",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -14,5 +14,5 @@
     "legal",
     "taxonomy"
   ],
-  "isPrivate": true
+  "isPrivate": false
 }

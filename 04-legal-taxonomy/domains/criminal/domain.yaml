@@ -14,7 +14,8 @@ controlled_concept_ids:
 - JPAIS-TAX-000001
 - JPAIS-TAX-000011
 source_references:
-- JPAIS-SRC-0003
+- JPAIS-SRC-0009
+- JPAIS-SRC-0010
 related_legal_provisions:
 - JPAIS-TAX-000021
 - JPAIS-TAX-000031

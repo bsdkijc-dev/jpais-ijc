@@ -21,7 +21,7 @@ def test_27_json_export(seeded_conn, tmp_path: Path):
     exp = TaxonomyExporter(seeded_conn)
     p = exp.export_json(tmp_path / "out.json")
     data = json.loads(p.read_text(encoding="utf-8"))
-    assert len(data["concepts"]) == 38
+    assert len(data["concepts"]) == 43
 
 
 def test_28_csv_export(seeded_conn, tmp_path: Path):
@@ -29,14 +29,14 @@ def test_28_csv_export(seeded_conn, tmp_path: Path):
     p = exp.export_csv(tmp_path / "out.csv")
     with p.open("r", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    assert len(rows) == 38
+    assert len(rows) == 43
 
 
 def test_29_yaml_export(seeded_conn, tmp_path: Path):
     exp = TaxonomyExporter(seeded_conn)
     p = exp.export_yaml(tmp_path / "out.yaml")
     data = yaml.safe_load(p.read_text(encoding="utf-8"))
-    assert len(data["concepts"]) == 38
+    assert len(data["concepts"]) == 43
 
 
 def test_30_jsonld_and_turtle_exports(seeded_conn, tmp_path: Path):
@@ -59,9 +59,9 @@ def test_31_import_validation_roundtrip(empty_conn, seeded_conn, tmp_path: Path)
 
     imp = TaxonomyImporter(empty_conn)
     dry = imp.import_file(jpath, dry_run=True)
-    assert dry["imported"] == 38
+    assert dry["imported"] == 43
     real = imp.import_file(jpath, dry_run=False)
-    assert real["imported"] == 38
+    assert real["imported"] == 43
     assert real["errors"] == []
 
 
