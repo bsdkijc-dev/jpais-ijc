@@ -1,5 +1,7 @@
 # JPAIS-IJC
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866816.svg)](https://doi.org/10.5281/zenodo.25866816)
+
 Research prototype for building and testing an Indonesian judicial corpus. It covers governance standards, corpus registration, judgment metadata, legal annotation, legal taxonomy, case classification, a knowledge graph, legal memory, AI evaluation and synthetic test data.
 
 ## Limits
@@ -27,6 +29,12 @@ Research prototype for building and testing an Indonesian judicial corpus. It co
 ## Tests
 
 Run `PYTHONPATH=.:src python -m pytest` inside each module folder.
+
+## How to cite
+
+Mustafa, C. (2027). JPAIS-IJC: Research Software for an Indonesian Judicial Corpus (modules 00-08 and 10) (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25866816
+
+This DOI covers all versions. Version 1.0.0 alone: https://doi.org/10.5281/zenodo.25866817
 
 ## Author and licence
 

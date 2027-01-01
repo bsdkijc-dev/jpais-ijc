@@ -4,7 +4,16 @@ type: software
 title: "JPAIS-IJC: Research Software for an Indonesian Judicial Corpus (modules 00-08 and 10)"
 version: "1.0.0"
 license: MIT
+doi: 10.5281/zenodo.25866816
+date-released: "2027-01-01"
 repository-code: "https://github.com/bsdkijc-dev/jpais-ijc"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25866816
+    description: "All versions"
+  - type: doi
+    value: 10.5281/zenodo.25866817
+    description: "Version 1.0.0"
 authors:
   - family-names: Mustafa
     given-names: Cecep
