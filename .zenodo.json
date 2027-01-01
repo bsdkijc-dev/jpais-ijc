@@ -1,0 +1,89 @@
+{
+  "title": "JPAIS-IJC: Research Software for an Indonesian Judicial Corpus (modules 00-08 and 10)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Mustafa, Cecep",
+      "affiliation": "Indonesian Judicial College (IJC), Mahkamah Agung RI",
+      "orcid": "0000-0003-0037-497X"
+    }
+  ],
+  "description": "<p>Research prototype for building and testing an Indonesian judicial corpus. It covers governance standards, corpus registration, judgment metadata, legal annotation, legal taxonomy, case classification, a knowledge graph, legal memory, AI evaluation and synthetic test data.</p><p><strong>Limits</strong></p><ul><li>The judgments, parties and cases are synthetic. The corpus register holds no real judgments.</li><li>The legal taxonomy is a draft. All 43 concepts are waiting for review by legal experts.</li><li>Ten governance documents are ratified by the author at project level. The other eleven are proposals.</li><li>This is independent research. It is not an official system of the Supreme Court of Indonesia, and automated classifications are not legal findings.</li><li>Module 09 (judicial transparency) is in a separate repository.</li></ul>",
+  "keywords": [
+    "Indonesia",
+    "judiciary",
+    "legal informatics",
+    "legal taxonomy",
+    "case classification",
+    "knowledge graph",
+    "AI evaluation",
+    "synthetic data"
+  ],
+  "notes": "The MIT licence covers the code. Data files keep the licence stated on their Kaggle page.",
+  "related_identifiers": [
+    {
+      "identifier": "10.34740/kaggle/dsv/23941038",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23940119",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23939131",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23938189",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/25606595",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23937414",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23288488",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23287169",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/ds/13919332",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.34740/kaggle/dsv/23277600",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}
