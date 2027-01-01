@@ -2,6 +2,11 @@
 
 All notable changes to `jpais-ijc/00-governance-and-standards/` are documented in this file.
 
+## Status update — 2027-01-01
+
+- The author confirmed the ratification of the 10 documents in `registers/governance_register.csv`. Their headers, `GOVERNANCE_REGISTER.csv`, `STANDARDS_REGISTER.csv` and `APPROVAL_REGISTER.csv` (`APP-RAT-0001`) now say the same.
+- The other 11 documents stay `PROPOSED`. The rules did not change.
+
 ## [1.0.0] — 2026-12-11 (`PROPOSED`)
 
 ### Added

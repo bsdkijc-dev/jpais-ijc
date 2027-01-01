@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "JPAIS-IJC Micro-Agent 009: AI Evaluation, Reliability, Safety & Benchmarking Framework for the Indonesia Judicial Corpus"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Apache-2.0" }
+license = { text = "MIT" }
 dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",

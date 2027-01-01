@@ -106,56 +106,56 @@
     {
       "agent_name": "001-governance-and-standards",
       "upstream_dirname": "00-governance-and-standards",
-      "target_path": "/home/ai/jpais-ijc/00-governance-and-standards",
+      "target_path": "00-governance-and-standards",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "002-public-judgment-corpus",
       "upstream_dirname": "01-public-judgment-corpus",
-      "target_path": "/home/ai/jpais-ijc/01-public-judgment-corpus",
+      "target_path": "01-public-judgment-corpus",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "003-judgment-metadata",
       "upstream_dirname": "02-judgment-metadata",
-      "target_path": "/home/ai/jpais-ijc/02-judgment-metadata",
+      "target_path": "02-judgment-metadata",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "004-legal-annotation",
       "upstream_dirname": "03-legal-annotation",
-      "target_path": "/home/ai/jpais-ijc/03-legal-annotation",
+      "target_path": "03-legal-annotation",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "005-legal-taxonomy",
       "upstream_dirname": "04-legal-taxonomy",
-      "target_path": "/home/ai/jpais-ijc/04-legal-taxonomy",
+      "target_path": "04-legal-taxonomy",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "006-case-classification",
       "upstream_dirname": "05-case-classification",
-      "target_path": "/home/ai/jpais-ijc/05-case-classification",
+      "target_path": "05-case-classification",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "007-legal-knowledge-graph",
       "upstream_dirname": "06-legal-knowledge-graph",
-      "target_path": "/home/ai/jpais-ijc/06-legal-knowledge-graph",
+      "target_path": "06-legal-knowledge-graph",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     },
     {
       "agent_name": "010-judicial-transparency",
       "upstream_dirname": "09-judicial-transparency",
-      "target_path": "/home/ai/jpais-ijc/09-judicial-transparency",
+      "target_path": "09-judicial-transparency",
       "is_live_available": false,
       "adapter_mode": "synthetic_placeholder"
     }

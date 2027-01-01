@@ -2,7 +2,7 @@
 
 - **Document ID**: `STD-DP-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Publication Approver (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Annual
 
@@ -65,4 +65,4 @@ Reviewed annually.
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial Dataset Publication Standard | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial Dataset Publication Standard | `JPAIS-IJC-GOV-001` |

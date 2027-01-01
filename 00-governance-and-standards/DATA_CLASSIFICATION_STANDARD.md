@@ -2,7 +2,7 @@
 
 - **Document ID**: `STD-DC-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Data Governance Lead (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Annual
 
@@ -66,4 +66,4 @@ Reviewed annually or upon discovery of unclassified data.
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial 6-tier Data Classification Standard | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial 6-tier Data Classification Standard | `JPAIS-IJC-GOV-001` |

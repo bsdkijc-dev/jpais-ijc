@@ -2,7 +2,7 @@
 
 - **Document ID**: `STD-SB-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Technical Administrator (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Semi-Annual
 
@@ -56,4 +56,4 @@ Reviewed semi-annually.
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial Security and Backup Standard | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial Security and Backup Standard | `JPAIS-IJC-GOV-001` |

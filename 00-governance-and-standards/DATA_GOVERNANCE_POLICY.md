@@ -2,7 +2,7 @@
 
 - **Document ID**: `POL-DG-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Data Governance Lead (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Annual
 
@@ -70,4 +70,4 @@ Reviewed annually by the Data Governance Lead.
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial 12-stage Data Governance Policy | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial 12-stage Data Governance Policy | `JPAIS-IJC-GOV-001` |

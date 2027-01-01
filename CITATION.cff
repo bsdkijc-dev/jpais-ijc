@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "JPAIS-IJC: Research Software for an Indonesian Judicial Corpus (modules 00-08 and 10)"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/bsdkijc-dev/jpais-ijc"
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
+abstract: "Research prototype for building and testing an Indonesian judicial corpus. It covers governance standards, corpus registration, judgment metadata, legal annotation, legal taxonomy, case classification, a knowledge graph, legal memory, AI evaluation and synthetic test data. The judgments, parties and cases are synthetic. The corpus register holds no real judgments. The legal taxonomy is a draft. All 43 concepts are waiting for review by legal experts. Ten governance documents are ratified by the author at project level. The other eleven are proposals. This is independent research. It is not an official system of the Supreme Court of Indonesia, and automated classifications are not legal findings. Module 09 (judicial transparency) is in a separate repository."
+keywords:
+  - "Indonesia"
+  - "judiciary"
+  - "legal informatics"
+  - "legal taxonomy"
+  - "case classification"
+  - "knowledge graph"
+  - "AI evaluation"
+  - "synthetic data"

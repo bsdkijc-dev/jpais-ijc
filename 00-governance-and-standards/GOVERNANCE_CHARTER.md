@@ -2,7 +2,7 @@
 
 - **Document ID**: `GOV-CHR-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Project Governance Lead (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Annual or upon major institutional, legal, or architectural change
 
@@ -83,4 +83,4 @@ Reviewed annually, or immediately following any regulatory change, security inci
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial baseline Governance Charter drafted for human review | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial baseline Governance Charter drafted for human review | `JPAIS-IJC-GOV-001` |

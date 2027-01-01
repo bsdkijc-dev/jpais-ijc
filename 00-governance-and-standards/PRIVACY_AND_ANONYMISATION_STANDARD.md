@@ -2,7 +2,7 @@
 
 - **Document ID**: `STD-PA-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: `RATIFIED` (project author, 2026-12-11)
 - **Owner Role**: Privacy Reviewer (`TO_BE_ASSIGNED`)
 - **Review Cycle**: Annual
 
@@ -59,4 +59,4 @@ Reviewed annually or after any privacy incident.
 
 | Version | Date | Status | Summary | Author |
 | :--- | :--- | :--- | :--- | :--- |
-| `1.0.0` | `2026-12-11` | `PROPOSED` | Initial Privacy and Anonymisation Standard | `JPAIS-IJC-GOV-001` |
+| `1.0.0` | `2026-12-11` | `RATIFIED` | Initial Privacy and Anonymisation Standard | `JPAIS-IJC-GOV-001` |

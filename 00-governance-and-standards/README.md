@@ -2,7 +2,7 @@
 
 - **Document ID**: `DOC-README-001`
 - **Version**: `1.0.0`
-- **Status**: `PROPOSED`
+- **Status**: 10 documents `RATIFIED`, 11 documents `PROPOSED`
 - **Agent ID**: `JPAIS-IJC-GOV-001`
 - **Operating Principle**: Sovereign, evidence-based, privacy-preserving, open-standard, human-governed judicial data infrastructure.
 
@@ -12,7 +12,7 @@
 
 This module establishes the foundational institutional, data, classification, annotation, AI accountability, privacy, security, provenance, and publication governance framework for **JPAIS-IJC**.
 
-> **Important Notice**: All governance documents and registers are currently in `PROPOSED` or `PENDING_HUMAN_REVIEW` status, and all functional governance roles are marked `TO_BE_ASSIGNED`. No real judicial data is stored in this repository; all validation fixtures use `S0` synthetic data.
+> **Important Notice**: Ten documents are `RATIFIED` by the project author (see `registers/governance_register.csv`); this is not an act of Mahkamah Agung RI. The other 11 documents are `PROPOSED`. All functional governance roles are marked `TO_BE_ASSIGNED`. No real judicial data is stored in this repository; all validation fixtures use `S0` synthetic data.
 
 ## 2. Directory Overview
 
